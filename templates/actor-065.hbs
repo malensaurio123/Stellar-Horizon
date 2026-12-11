@@ -3,7 +3,7 @@
   <header class="he-header {{#if avatar}}he-avatar-header{{/if}} {{#if real}}he-real-header{{/if}} {{#if creature}}he-real-header he-creature-header{{/if}}">
     <div class="he-identity">
       <button type="button" class="he-portrait-button" data-action="hePortrait" title="{{#if editable}}{{localize 'HE.Text.T7b02bc6b0e2a'}}{{else}}{{localize 'HE.Text.Tf2e0c4eb139b'}}{{/if}}" aria-label="{{#if editable}}{{localize 'HE.Text.T7b02bc6b0e2a'}}{{else}}{{localize 'HE.Text.Tf2e0c4eb139b'}}{{/if}}"><img class="he-portrait" src="{{img}}" alt="{{localize 'HE.Text.T67fb78ecf024'}}"><i class="fa-solid {{#if editable}}fa-pen{{else}}fa-expand{{/if}}"></i></button>
-      <div class="he-name"><span class="he-kicker">TCD · STELLAR HORIZON / {{type}}</span><input class="he-title" aria-label="{{localize 'HE.Text.Te68491e91c7c'}}" type="text" data-he-path="name" value="{{name}}" {{#unless editable}}disabled{{/unless}}><span class="he-subtitle">{{#if creature}}{{localize 'HE.Text.T2c7f3a1893f0'}} {{challenge}} · {{/if}} 1.0.1</span></div>
+      <div class="he-name"><span class="he-kicker">TCD · STELLAR HORIZON / {{type}}</span><input class="he-title" aria-label="{{localize 'HE.Text.Te68491e91c7c'}}" type="text" data-he-path="name" value="{{#if editable}}{{name}}{{else}}{{heText name}}{{/if}}" {{#unless editable}}disabled{{/unless}}><span class="he-subtitle">{{#if creature}}{{localize 'HE.Text.T2c7f3a1893f0'}} {{challenge}} · {{/if}} 1.0.1</span></div>
     </div>
     {{#if avatar}}
     <div class="he-six-indicators">

@@ -115,3 +115,7 @@ Foundry Virtual Tabletop is a separate product and is required to run this syste
 ---
 
 *Thirty galaxies. Countless worlds. Your story begins beyond the horizon.*
+
+### Community translations
+
+Stellar Horizon uses Foundry’s native localization API. The bundled `lang/en.json` and `lang/es.json` dictionaries contain system UI and catalog display translations. Other language modules can provide the same keys in their own locale files; missing translations fall back to English where available. Core-only language packs do not translate system-specific lore or arbitrary document text. Catalog identifiers, document data and gameplay values are independent of the display language.
