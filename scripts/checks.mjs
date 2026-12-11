@@ -62,8 +62,8 @@ function freeChatCard(p,groups,total,repeated){
 /* --- Presentación de chat --- */
 export function decorateChat(message,html){
  if(!message.isContentVisible)return;
- const data=message.getFlag?.('horizonte-estelar','check');if(!data)return;
+ const data=message.getFlag?.('stellar-horizon','check');if(!data)return;
  const root=html?.querySelector?html:html?.[0];const content=root?.querySelector?.('.message-content');if(!content)return;
  /* --- Compatibilidad de dados --- */
- try{if(!content.querySelector('.he-roll-card'))content.prepend(chatFragment(chatCard(data.params,data.groups,data.total,data.repeated)));content.classList.add('he-native-check');bindDamagePanel(message,content);}catch(e){console.warn('Horizonte Estelar | presentación de tirada',e);}
+ try{if(!content.querySelector('.he-roll-card'))content.prepend(chatFragment(chatCard(data.params,data.groups,data.total,data.repeated)));content.classList.add('he-native-check');bindDamagePanel(message,content);}catch(e){console.warn('Stellar Horizon | presentación de tirada',e);}
 }

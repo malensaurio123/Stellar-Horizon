@@ -15,10 +15,10 @@ assert.deepEqual(spendXP(s,'ether_psy',6),{'system.etherPurchased.psy':6,'system
 assert.throws(()=>spendXP(s,'ether_per',1));assert.throws(()=>spendXP(s,'life',11));assert.throws(()=>spendXP({...s,generalXP:5},'life',1));assert.throws(()=>spendXP(s,'vit',0));assert.throws(()=>spendXP(s,'bad',1));
 assert.equal(etherState('avatar',{...s,etherPurchased:{psy:2}}).max,etherState('avatar',s).max+2);
 assert.equal(restChanges(s,.2)['system.health.value'],8);assert.equal(restChanges(s,.5)['system.health.value'],13);assert.equal(restChanges(s,1)['system.health.value'],18);assert.equal(restChanges(s,1)['system.ether.psy'],etherState('avatar',s).pools[0].max);assert.ok(!('system.kinetic.value' in restChanges(s,1)));assert.throws(()=>restChanges({...s,health:{value:0,max:18}},1));assert.equal(restChanges({...s,etherMode:'manual',etherPool:{value:1,max:10}},.5)['system.etherPool.value'],6);
-const race={type:'race',name:'Avarin',uuid:'Compendium.horizonte-estelar.razas.Item.abc',img:'test.webp',system:{description:'<script>',details:{propiedades:{Rasgo:'Texto'}}}};
+const race={type:'race',name:'Avarin',uuid:'Compendium.stellar-horizon.razas.Item.abc',img:'test.webp',system:{description:'<script>',details:{propiedades:{Rasgo:'Texto'}}}};
 assert.deepEqual(identityChanges('species',race),{'system.species':'Avarin','system.speciesUuid':race.uuid});assert.throws(()=>identityChanges('job',race));assert.match(identityPreview(race),/&lt;script&gt;/);assert.match(identityPreview(race),/Rasgo/);
 const pack={async getDocuments(){return [race]},async getIndex(){return [{_id:'abc',name:'Avarin'}]},async getDocument(){return race}};
-globalThis.game={packs:new Map([['horizonte-estelar.razas',pack]]),i18n:{localize:k=>k}};globalThis.fromUuid=async()=>null;
+globalThis.game={packs:new Map([['stellar-horizon.razas',pack]]),i18n:{localize:k=>k}};globalThis.fromUuid=async()=>null;
 assert.equal(await getIdentity('species','old','Avarin'),race);
 const api={DialogV2:{async wait(o){assert.match(o.content,/test.webp/);assert.match(o.content,/Rasgo/);assert.equal(o.buttons[0].label,'Aceptar');return race.uuid;}}};assert.equal(await pickIdentity(api,'species',''),race);
 class DocumentSheetV2{};globalThis.foundry={applications:{api:{...api,DocumentSheetV2,HandlebarsApplicationMixin:base=>class extends base{}}}};

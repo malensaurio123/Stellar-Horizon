@@ -7,7 +7,7 @@ for meta in idx:
  for d in a:
   assert re.fullmatch('[a-zA-Z0-9]{16}',d['_id']) and d['_id'] not in ids;ids.add(d['_id']);counter[meta['type']]+=1
   if 'img' in d:
-   image=d['img'].removeprefix('systems/horizonte-estelar/');assert image.startswith('icons/') or (R/image).is_file(),image;portraits.add(image)
+   image=d['img'].removeprefix('systems/stellar-horizon/');assert image.startswith('icons/') or (R/image).is_file(),image;portraits.add(image)
   if meta['type'] in ('Item','Actor'):assert d['type'] in s['documentTypes'][meta['type']]
   if meta['type']=='Actor':
    z=d['system'];cap=[2,3,5,7,9,10,12,14,16,18,20][z['challenge']] if d['type']=='creature' else 5 if d['type']=='real' else 10

@@ -3,7 +3,7 @@
   <header class="he-header {{#if avatar}}he-avatar-header{{/if}}">
     <div class="he-identity">
       <button type="button" class="he-portrait-button" data-action="hePortrait" title="{{#if editable}}Elegir imagen de perfil{{else}}Ver retrato{{/if}}" aria-label="{{#if editable}}Elegir imagen de perfil{{else}}Ver retrato{{/if}}"><img class="he-portrait" src="{{img}}" alt="Retrato"><i class="fa-solid {{#if editable}}fa-pen{{else}}fa-expand{{/if}}"></i></button>
-      <div class="he-name"><span class="he-kicker">TCD · HORIZONTE ESTELAR / {{type}}</span><input class="he-title" aria-label="Nombre" type="text" data-he-path="name" value="{{name}}" {{#unless editable}}disabled{{/unless}}><span class="he-subtitle">{{#if creature}}VD {{challenge}} · {{/if}} ALFA / 0.1.17</span></div>
+      <div class="he-name"><span class="he-kicker">TCD · STELLAR HORIZON / {{type}}</span><input class="he-title" aria-label="Nombre" type="text" data-he-path="name" value="{{name}}" {{#unless editable}}disabled{{/unless}}><span class="he-subtitle">{{#if creature}}VD {{challenge}} · {{/if}} ALFA / 0.1.17</span></div>
     </div>
     {{#if avatar}}
     <div class="he-six-indicators">
@@ -23,7 +23,7 @@
     <div class="he-head-right">{{#if resources}}<div class="he-resources">{{#each resources}}<div class="he-resource {{color}}"><label>{{label}}</label><div class="he-meter"><span style="width:{{pct}}%"></span></div><div class="he-pool">{{value}} / {{max}}</div></div>{{/each}}</div>{{/if}}</div>
     {{/if}}
   </header>
-  <div class="he-main"><nav class="he-index" aria-label="Pestañas"><div class="he-index-label">ÍNDICE // ACTOR</div>{{#each tabs}}<button type="button" data-action="heTab" data-he-tab="{{id}}" class="{{#if active}}he-active{{/if}}" aria-selected="{{active}}"><i class="fa-solid {{icon}}"></i><span>{{label}}</span></button>{{/each}}<div class="he-orbit he-company-brand"><img class="he-company-logo" src="systems/horizonte-estelar/assets/ashlarot-isotipo.svg" alt="" aria-hidden="true"><small><strong>ASHLAROT</strong><span>ENTERTAINMENT</span><span class="he-brand-context">TERMINAL PERSONAL</span></small></div></nav>
+  <div class="he-main"><nav class="he-index" aria-label="Pestañas"><div class="he-index-label">ÍNDICE // ACTOR</div>{{#each tabs}}<button type="button" data-action="heTab" data-he-tab="{{id}}" class="{{#if active}}he-active{{/if}}" aria-selected="{{active}}"><i class="fa-solid {{icon}}"></i><span>{{label}}</span></button>{{/each}}<div class="he-orbit he-company-brand"><img class="he-company-logo" src="systems/stellar-horizon/assets/ashlarot-isotipo.svg" alt="" aria-hidden="true"><small><strong>ASHLAROT</strong><span>ENTERTAINMENT</span><span class="he-brand-context">TERMINAL PERSONAL</span></small></div></nav>
   <main class="he-content">
   {{#each panels}}<section data-he-panel="{{id}}" {{#unless active}}hidden{{/unless}}><h2><i class="fa-solid {{icon}}"></i> {{label}} <small> // {{../type}}</small></h2>
     {{#if principal}}
@@ -47,5 +47,5 @@
     {{#if rows}}<div class="he-panel"><h3>Registro de {{label}}</h3><dl class="he-record">{{#each rows}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/each}}</dl></div>{{/if}}
     {{#if notes}}<div class="he-panel"><h3>Descripción e historial</h3><label>Descripción<textarea data-he-path="system.description" rows="5" {{#unless ../editable}}disabled{{/unless}}>{{../system.description}}</textarea></label><label>Notas<textarea data-he-path="system.notes" rows="5" {{#unless ../editable}}disabled{{/unless}}>{{../system.notes}}</textarea></label><label>Ruta de imagen<input data-he-path="img" value="{{../img}}" {{#unless ../editable}}disabled{{/unless}}></label>{{#if ../humanoid}}<label>UUID de ficha vinculada<input data-he-path="system.linkedActor" value="{{../system.linkedActor}}" {{#unless ../editable}}disabled{{/unless}}></label>{{/if}}</div><details class="he-panel"><summary>Datos avanzados del perfil (JSON)</summary><textarea class="he-code" rows="12" data-he-path="system.details" {{#unless ../editable}}disabled{{/unless}}>{{../detailsJSON}}</textarea></details>{{/if}}
   </section>{{/each}}
-  </main></div><footer class="he-footer"><span>ASHLAROT // HORIZONTE ESTELAR</span><span>{{#if canEdit}}<button type="button" class="he-mode-toggle {{#if editMode}}he-edit-on{{else}}he-edit-off{{/if}}" data-action="heToggleEdit">{{#if editMode}}MODO EDICIÓN{{else}}BLOQUEADO{{/if}}</button>{{else}}CONSULTA{{/if}}</span></footer>
+  </main></div><footer class="he-footer"><span>ASHLAROT // STELLAR HORIZON</span><span>{{#if canEdit}}<button type="button" class="he-mode-toggle {{#if editMode}}he-edit-on{{else}}he-edit-off{{/if}}" data-action="heToggleEdit">{{#if editMode}}MODO EDICIÓN{{else}}BLOQUEADO{{/if}}</button>{{else}}CONSULTA{{/if}}</span></footer>
 </section>

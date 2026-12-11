@@ -24,6 +24,6 @@ export async function refreshRacialBonuses(actor,item){
 function avatars(){const a=[...Array.from(game.actors??[])];for(const scene of game.scenes??[])for(const token of scene.tokens??[])if(!token.actorLink&&token.actor)a.push(token.actor);return [...new Map(a.filter(x=>x.type==='avatar').map(x=>[x.uuid,x])).values()];}
 const activeGM=()=>!!game.user?.isGM&&(!game.users?.activeGM||game.users.activeGM.id===game.user.id);
 export function registerRacialBonuses(hooks){
- hooks.on('updateItem',(item)=>{if(item.type!=='race'||item.parent||!activeGM())return;void (async()=>{for(const actor of avatars())try{await refreshRacialBonuses(actor,item);}catch(e){console.error('Horizonte Estelar | Bono racial',e);}})();});
- hooks.once('ready',async()=>{if(!activeGM())return;for(const actor of avatars()){const uuid=actor.system.speciesUuid;if(!uuid)continue;try{const item=await fromUuid(uuid);if(item?.type==='race')await refreshRacialBonuses(actor,item);}catch(e){console.warn('Horizonte Estelar | Raza no resuelta',uuid,e);}}});
+ hooks.on('updateItem',(item)=>{if(item.type!=='race'||item.parent||!activeGM())return;void (async()=>{for(const actor of avatars())try{await refreshRacialBonuses(actor,item);}catch(e){console.error('Stellar Horizon | Bono racial',e);}})();});
+ hooks.once('ready',async()=>{if(!activeGM())return;for(const actor of avatars()){const uuid=actor.system.speciesUuid;if(!uuid)continue;try{const item=await fromUuid(uuid);if(item?.type==='race')await refreshRacialBonuses(actor,item);}catch(e){console.warn('Stellar Horizon | Raza no resuelta',uuid,e);}}});
 }

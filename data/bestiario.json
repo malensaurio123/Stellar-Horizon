@@ -3,7 +3,7 @@
     "_id": "8ee4861cfabd3ead",
     "name": "Ciervo de vidrio",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/8ee4861cfabd3ead.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/8ee4861cfabd3ead.webp",
     "system": {
       "description": "Herbívoro de cornamenta translúcida que dispersa luz entre los árboles.",
       "attributes": {
@@ -115,7 +115,7 @@
     "prototypeToken": {
       "name": "Ciervo de vidrio",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/8ee4861cfabd3ead.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/8ee4861cfabd3ead.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -125,7 +125,7 @@
     "_id": "10a4f37ce6f0fb7f",
     "name": "Lobo gris",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/10a4f37ce6f0fb7f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/10a4f37ce6f0fb7f.webp",
     "system": {
       "description": "Cazador social que se comunica mediante aullidos y rastrea por olor.",
       "attributes": {
@@ -237,7 +237,7 @@
     "prototypeToken": {
       "name": "Lobo gris",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/10a4f37ce6f0fb7f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/10a4f37ce6f0fb7f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -247,7 +247,7 @@
     "_id": "fa0a6f8ebb45347d",
     "name": "Zorro de bruma",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/fa0a6f8ebb45347d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/fa0a6f8ebb45347d.webp",
     "system": {
       "description": "Pequeño cánido que se confunde con la niebla del amanecer.",
       "attributes": {
@@ -359,7 +359,7 @@
     "prototypeToken": {
       "name": "Zorro de bruma",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/fa0a6f8ebb45347d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/fa0a6f8ebb45347d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -369,7 +369,7 @@
     "_id": "55998dd486e6a0db",
     "name": "Oso musgoso",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/55998dd486e6a0db.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/55998dd486e6a0db.webp",
     "system": {
       "description": "Plantas simbióticas cubren su lomo y amortiguan impactos.",
       "attributes": {
@@ -481,7 +481,7 @@
     "prototypeToken": {
       "name": "Oso musgoso",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/55998dd486e6a0db.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/55998dd486e6a0db.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -491,7 +491,7 @@
     "_id": "44ac261bb1ece333",
     "name": "Jabalí de raíz",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/44ac261bb1ece333.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/44ac261bb1ece333.webp",
     "system": {
       "description": "Remueve tierra con colmillos duros y dispersa semillas.",
       "attributes": {
@@ -603,7 +603,7 @@
     "prototypeToken": {
       "name": "Jabalí de raíz",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/44ac261bb1ece333.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/44ac261bb1ece333.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -613,7 +613,7 @@
     "_id": "87685e70568ee4c4",
     "name": "Lechuza prismática",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/87685e70568ee4c4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/87685e70568ee4c4.webp",
     "system": {
       "description": "Ave de ojos múltiples que distingue destellos energéticos.",
       "attributes": {
@@ -726,7 +726,7 @@
     "prototypeToken": {
       "name": "Lechuza prismática",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/87685e70568ee4c4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/87685e70568ee4c4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -736,7 +736,7 @@
     "_id": "c954f719175877b4",
     "name": "Ciervo coraza",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/c954f719175877b4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/c954f719175877b4.webp",
     "system": {
       "description": "Ungulado de placas óseas que protege a las crías.",
       "attributes": {
@@ -848,7 +848,7 @@
     "prototypeToken": {
       "name": "Ciervo coraza",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/c954f719175877b4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/c954f719175877b4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -858,7 +858,7 @@
     "_id": "99897e4393f61c8f",
     "name": "Ent de la umbría",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/99897e4393f61c8f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/99897e4393f61c8f.webp",
     "system": {
       "description": "Árbol ambulante que protege claros antiguos.",
       "attributes": {
@@ -971,7 +971,7 @@
     "prototypeToken": {
       "name": "Ent de la umbría",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/99897e4393f61c8f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/99897e4393f61c8f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -981,7 +981,7 @@
     "_id": "e136ef8e471873a8",
     "name": "Araña de seda lunar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e136ef8e471873a8.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e136ef8e471873a8.webp",
     "system": {
       "description": "Teje redes luminosas entre ramas altas.",
       "attributes": {
@@ -1093,7 +1093,7 @@
     "prototypeToken": {
       "name": "Araña de seda lunar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e136ef8e471873a8.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e136ef8e471873a8.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1103,7 +1103,7 @@
     "_id": "8e6eb015aa182289",
     "name": "Coloso de raíces",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/8e6eb015aa182289.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/8e6eb015aa182289.webp",
     "system": {
       "description": "Masa forestal ambulante cuyo núcleo comunica raíces distantes.",
       "attributes": {
@@ -1216,7 +1216,7 @@
     "prototypeToken": {
       "name": "Coloso de raíces",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/8e6eb015aa182289.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/8e6eb015aa182289.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1226,7 +1226,7 @@
     "_id": "744682355c1a69da",
     "name": "Liebre nival",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/744682355c1a69da.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/744682355c1a69da.webp",
     "system": {
       "description": "Excava galerías aislantes bajo nieve compacta.",
       "attributes": {
@@ -1338,7 +1338,7 @@
     "prototypeToken": {
       "name": "Liebre nival",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/744682355c1a69da.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/744682355c1a69da.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1348,7 +1348,7 @@
     "_id": "c31aa79b359ca4d9",
     "name": "Foca de cristal",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/c31aa79b359ca4d9.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/c31aa79b359ca4d9.webp",
     "system": {
       "description": "Mamífero acuático que rompe hielo delgado con su hocico.",
       "attributes": {
@@ -1461,7 +1461,7 @@
     "prototypeToken": {
       "name": "Foca de cristal",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/c31aa79b359ca4d9.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/c31aa79b359ca4d9.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1471,7 +1471,7 @@
     "_id": "e3eb8507a34b1ac2",
     "name": "Reno auroral",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e3eb8507a34b1ac2.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e3eb8507a34b1ac2.webp",
     "system": {
       "description": "Sus astas sensibles orientan manadas bajo auroras.",
       "attributes": {
@@ -1583,7 +1583,7 @@
     "prototypeToken": {
       "name": "Reno auroral",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e3eb8507a34b1ac2.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e3eb8507a34b1ac2.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1593,7 +1593,7 @@
     "_id": "7aec54d271fbce09",
     "name": "Lobo de escarcha",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/7aec54d271fbce09.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/7aec54d271fbce09.webp",
     "system": {
       "description": "Respira vapor helado y rastrea calor corporal.",
       "attributes": {
@@ -1705,7 +1705,7 @@
     "prototypeToken": {
       "name": "Lobo de escarcha",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/7aec54d271fbce09.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/7aec54d271fbce09.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1715,7 +1715,7 @@
     "_id": "1993605defbd6449",
     "name": "Escarabajo criolita",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/1993605defbd6449.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/1993605defbd6449.webp",
     "system": {
       "description": "Insecto que se alimenta de sales bajo hielo.",
       "attributes": {
@@ -1827,7 +1827,7 @@
     "prototypeToken": {
       "name": "Escarabajo criolita",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/1993605defbd6449.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/1993605defbd6449.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1837,7 +1837,7 @@
     "_id": "c426f0b495c22183",
     "name": "Mamut de ventisca",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/c426f0b495c22183.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/c426f0b495c22183.webp",
     "system": {
       "description": "Enorme herbívoro que abre caminos durante tormentas.",
       "attributes": {
@@ -1949,7 +1949,7 @@
     "prototypeToken": {
       "name": "Mamut de ventisca",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/c426f0b495c22183.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/c426f0b495c22183.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1959,7 +1959,7 @@
     "_id": "e7a2d9ca57d583c3",
     "name": "Serpiente de hielo",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e7a2d9ca57d583c3.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e7a2d9ca57d583c3.webp",
     "system": {
       "description": "Se mueve bajo lagos congelados y emerge al detectar vibraciones.",
       "attributes": {
@@ -2072,7 +2072,7 @@
     "prototypeToken": {
       "name": "Serpiente de hielo",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e7a2d9ca57d583c3.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e7a2d9ca57d583c3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2082,7 +2082,7 @@
     "_id": "5c0950ca6e729bb7",
     "name": "Gólem de permafrost",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/5c0950ca6e729bb7.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/5c0950ca6e729bb7.webp",
     "system": {
       "description": "Masa mineral animada por un núcleo criogénico.",
       "attributes": {
@@ -2195,7 +2195,7 @@
     "prototypeToken": {
       "name": "Gólem de permafrost",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/5c0950ca6e729bb7.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/5c0950ca6e729bb7.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2205,7 +2205,7 @@
     "_id": "1a2edd2871e37a3c",
     "name": "Vyrak astral",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/criatura.webp",
+    "img": "systems/stellar-horizon/assets/retratos/criatura.webp",
     "system": {
       "description": "Dragón de hielo luminoso que planea sobre cordilleras orbitales.",
       "attributes": {
@@ -2318,7 +2318,7 @@
     "prototypeToken": {
       "name": "Vyrak astral",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/criatura.webp"
+        "src": "systems/stellar-horizon/assets/retratos/criatura.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2328,7 +2328,7 @@
     "_id": "c4775822594e968a",
     "name": "Leviatán boreal",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/c4775822594e968a.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/c4775822594e968a.webp",
     "system": {
       "description": "Gigante submarino cuyos cantos alteran plataformas glaciares.",
       "attributes": {
@@ -2441,7 +2441,7 @@
     "prototypeToken": {
       "name": "Leviatán boreal",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/c4775822594e968a.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/c4775822594e968a.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2451,7 +2451,7 @@
     "_id": "edc20f243e151567",
     "name": "Lagarto de arena",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/edc20f243e151567.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/edc20f243e151567.webp",
     "system": {
       "description": "Reptil pequeño que se entierra al mediodía.",
       "attributes": {
@@ -2564,7 +2564,7 @@
     "prototypeToken": {
       "name": "Lagarto de arena",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/edc20f243e151567.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/edc20f243e151567.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2574,7 +2574,7 @@
     "_id": "40bf61ec2b8bd66d",
     "name": "Zancudo solar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/40bf61ec2b8bd66d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/40bf61ec2b8bd66d.webp",
     "system": {
       "description": "Ave de patas largas que recoge semillas entre dunas.",
       "attributes": {
@@ -2687,7 +2687,7 @@
     "prototypeToken": {
       "name": "Zancudo solar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/40bf61ec2b8bd66d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/40bf61ec2b8bd66d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2697,7 +2697,7 @@
     "_id": "f4e4cc8b8be98160",
     "name": "Camélido de cuarzo",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/f4e4cc8b8be98160.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/f4e4cc8b8be98160.webp",
     "system": {
       "description": "Almacena agua en tejidos resistentes a la sequedad.",
       "attributes": {
@@ -2809,7 +2809,7 @@
     "prototypeToken": {
       "name": "Camélido de cuarzo",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/f4e4cc8b8be98160.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/f4e4cc8b8be98160.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2819,7 +2819,7 @@
     "_id": "b0d0639c00cf38bb",
     "name": "Escorpión de bronce",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/b0d0639c00cf38bb.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/b0d0639c00cf38bb.webp",
     "system": {
       "description": "Artrópodo de pinzas metálicas que se oculta bajo piedras.",
       "attributes": {
@@ -2931,7 +2931,7 @@
     "prototypeToken": {
       "name": "Escorpión de bronce",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/b0d0639c00cf38bb.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/b0d0639c00cf38bb.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2941,7 +2941,7 @@
     "_id": "ca69fcf878bd4cea",
     "name": "Gusano de sílice",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/ca69fcf878bd4cea.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/ca69fcf878bd4cea.webp",
     "system": {
       "description": "Excava galerías al percibir pasos en la arena.",
       "attributes": {
@@ -3054,7 +3054,7 @@
     "prototypeToken": {
       "name": "Gusano de sílice",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/ca69fcf878bd4cea.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/ca69fcf878bd4cea.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3064,7 +3064,7 @@
     "_id": "17ebfd8cc77875b6",
     "name": "Mantis solar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/17ebfd8cc77875b6.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/17ebfd8cc77875b6.webp",
     "system": {
       "description": "Cazadora de extremidades reflectantes.",
       "attributes": {
@@ -3176,7 +3176,7 @@
     "prototypeToken": {
       "name": "Mantis solar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/17ebfd8cc77875b6.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/17ebfd8cc77875b6.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3186,7 +3186,7 @@
     "_id": "462aa6efbea5ed65",
     "name": "Fénix de arena",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/462aa6efbea5ed65.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/462aa6efbea5ed65.webp",
     "system": {
       "description": "Ave energética que levanta corrientes calientes.",
       "attributes": {
@@ -3299,7 +3299,7 @@
     "prototypeToken": {
       "name": "Fénix de arena",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/462aa6efbea5ed65.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/462aa6efbea5ed65.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3309,7 +3309,7 @@
     "_id": "6cc189e31efc153e",
     "name": "Titán de dunas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/6cc189e31efc153e.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/6cc189e31efc153e.webp",
     "system": {
       "description": "Entidad mineral que se desplaza como una colina.",
       "attributes": {
@@ -3422,7 +3422,7 @@
     "prototypeToken": {
       "name": "Titán de dunas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/6cc189e31efc153e.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/6cc189e31efc153e.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3432,7 +3432,7 @@
     "_id": "13c4926d32fe6899",
     "name": "Dromón de obsidiana",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/13c4926d32fe6899.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/13c4926d32fe6899.webp",
     "system": {
       "description": "Reptil blindado de llanuras volcánicas secas.",
       "attributes": {
@@ -3545,7 +3545,7 @@
     "prototypeToken": {
       "name": "Dromón de obsidiana",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/13c4926d32fe6899.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/13c4926d32fe6899.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3555,7 +3555,7 @@
     "_id": "eea00e6d1b352426",
     "name": "Devorador de oasis",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/eea00e6d1b352426.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/eea00e6d1b352426.webp",
     "system": {
       "description": "Organismo subterráneo que altera acuíferos completos.",
       "attributes": {
@@ -3668,7 +3668,7 @@
     "prototypeToken": {
       "name": "Devorador de oasis",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/eea00e6d1b352426.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/eea00e6d1b352426.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3678,7 +3678,7 @@
     "_id": "230cd6fda6fb5941",
     "name": "Mariposa de neón",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/230cd6fda6fb5941.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/230cd6fda6fb5941.webp",
     "system": {
       "description": "Polinizador de flores bioluminiscentes.",
       "attributes": {
@@ -3791,7 +3791,7 @@
     "prototypeToken": {
       "name": "Mariposa de neón",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/230cd6fda6fb5941.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/230cd6fda6fb5941.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3801,7 +3801,7 @@
     "_id": "0bbb2fdb11a00ef2",
     "name": "Mono de lianas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/0bbb2fdb11a00ef2.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/0bbb2fdb11a00ef2.webp",
     "system": {
       "description": "Primate que utiliza ramas como herramientas simples.",
       "attributes": {
@@ -3913,7 +3913,7 @@
     "prototypeToken": {
       "name": "Mono de lianas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/0bbb2fdb11a00ef2.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/0bbb2fdb11a00ef2.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3923,7 +3923,7 @@
     "_id": "2a116ed85c88508d",
     "name": "Felino esmeralda",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/2a116ed85c88508d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/2a116ed85c88508d.webp",
     "system": {
       "description": "Cazador arbóreo de pelaje verde oscuro.",
       "attributes": {
@@ -4035,7 +4035,7 @@
     "prototypeToken": {
       "name": "Felino esmeralda",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/2a116ed85c88508d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/2a116ed85c88508d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4045,7 +4045,7 @@
     "_id": "925fa8733af6a6b6",
     "name": "Rana de esporas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/925fa8733af6a6b6.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/925fa8733af6a6b6.webp",
     "system": {
       "description": "Anfibio que aloja hongos en su piel.",
       "attributes": {
@@ -4157,7 +4157,7 @@
     "prototypeToken": {
       "name": "Rana de esporas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/925fa8733af6a6b6.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/925fa8733af6a6b6.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4167,7 +4167,7 @@
     "_id": "e3c6ca8b038311df",
     "name": "Escarabajo titán",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e3c6ca8b038311df.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e3c6ca8b038311df.webp",
     "system": {
       "description": "Insecto grande que transporta troncos caídos.",
       "attributes": {
@@ -4279,7 +4279,7 @@
     "prototypeToken": {
       "name": "Escarabajo titán",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e3c6ca8b038311df.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e3c6ca8b038311df.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4289,7 +4289,7 @@
     "_id": "896e954ce146df8a",
     "name": "Serpiente orquídea",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/896e954ce146df8a.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/896e954ce146df8a.webp",
     "system": {
       "description": "Se oculta entre flores imitando pétalos.",
       "attributes": {
@@ -4402,7 +4402,7 @@
     "prototypeToken": {
       "name": "Serpiente orquídea",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/896e954ce146df8a.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/896e954ce146df8a.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4412,7 +4412,7 @@
     "_id": "0e24f60f4cab6e34",
     "name": "Hidra de manglar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/0e24f60f4cab6e34.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/0e24f60f4cab6e34.webp",
     "system": {
       "description": "Reptil de varios cuellos que custodia aguas profundas.",
       "attributes": {
@@ -4525,7 +4525,7 @@
     "prototypeToken": {
       "name": "Hidra de manglar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/0e24f60f4cab6e34.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/0e24f60f4cab6e34.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4535,7 +4535,7 @@
     "_id": "3df87eca614aed9e",
     "name": "Orquídea cazadora",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/3df87eca614aed9e.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/3df87eca614aed9e.webp",
     "system": {
       "description": "Planta móvil que atrapa presas pequeñas.",
       "attributes": {
@@ -4648,7 +4648,7 @@
     "prototypeToken": {
       "name": "Orquídea cazadora",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/3df87eca614aed9e.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/3df87eca614aed9e.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4658,7 +4658,7 @@
     "_id": "420bb55c83e1cd12",
     "name": "Reina de colmena verde",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/420bb55c83e1cd12.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/420bb55c83e1cd12.webp",
     "system": {
       "description": "Organismo central de una colonia de insectos constructores.",
       "attributes": {
@@ -4770,7 +4770,7 @@
     "prototypeToken": {
       "name": "Reina de colmena verde",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/420bb55c83e1cd12.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/420bb55c83e1cd12.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4780,7 +4780,7 @@
     "_id": "6cc7318f8b4414ef",
     "name": "Corazón de la selva",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/6cc7318f8b4414ef.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/6cc7318f8b4414ef.webp",
     "system": {
       "description": "Red vegetal titánica que comparte señales a escala regional.",
       "attributes": {
@@ -4893,7 +4893,7 @@
     "prototypeToken": {
       "name": "Corazón de la selva",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/6cc7318f8b4414ef.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/6cc7318f8b4414ef.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -4903,7 +4903,7 @@
     "_id": "551abac330340d19",
     "name": "Caracol de filtro",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/551abac330340d19.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/551abac330340d19.webp",
     "system": {
       "description": "Filtra microorganismos compatibles de aguas parasitarias.",
       "attributes": {
@@ -5015,7 +5015,7 @@
     "prototypeToken": {
       "name": "Caracol de filtro",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/551abac330340d19.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/551abac330340d19.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5025,7 +5025,7 @@
     "_id": "dc53801a62665501",
     "name": "Mosquito ámbar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/dc53801a62665501.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/dc53801a62665501.webp",
     "system": {
       "description": "Insecto de humedales con caparazón brillante.",
       "attributes": {
@@ -5137,7 +5137,7 @@
     "prototypeToken": {
       "name": "Mosquito ámbar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/dc53801a62665501.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/dc53801a62665501.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5147,7 +5147,7 @@
     "_id": "4ad1b47df70db01f",
     "name": "Sapo de gas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/4ad1b47df70db01f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/4ad1b47df70db01f.webp",
     "system": {
       "description": "Anfibio que tolera nieblas tóxicas.",
       "attributes": {
@@ -5259,7 +5259,7 @@
     "prototypeToken": {
       "name": "Sapo de gas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/4ad1b47df70db01f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/4ad1b47df70db01f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5269,7 +5269,7 @@
     "_id": "3893cf250a18b1dd",
     "name": "Anguila parasol",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/3893cf250a18b1dd.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/3893cf250a18b1dd.webp",
     "system": {
       "description": "Organismo acuático que atrae pequeños parásitos para alimentarse.",
       "attributes": {
@@ -5382,7 +5382,7 @@
     "prototypeToken": {
       "name": "Anguila parasol",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/3893cf250a18b1dd.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/3893cf250a18b1dd.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5392,7 +5392,7 @@
     "_id": "5f72de5b70ebdc35",
     "name": "Caimán ferruginoso",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/5f72de5b70ebdc35.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/5f72de5b70ebdc35.webp",
     "system": {
       "description": "Reptil con depósitos minerales en la espalda.",
       "attributes": {
@@ -5505,7 +5505,7 @@
     "prototypeToken": {
       "name": "Caimán ferruginoso",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/5f72de5b70ebdc35.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/5f72de5b70ebdc35.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5515,7 +5515,7 @@
     "_id": "2af8bc86816c0d32",
     "name": "Hongo caminante",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/2af8bc86816c0d32.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/2af8bc86816c0d32.webp",
     "system": {
       "description": "Colonia fúngica que se desplaza mediante filamentos.",
       "attributes": {
@@ -5628,7 +5628,7 @@
     "prototypeToken": {
       "name": "Hongo caminante",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/2af8bc86816c0d32.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/2af8bc86816c0d32.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5638,7 +5638,7 @@
     "_id": "2da1874d757e91e4",
     "name": "Sierpe de fango",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/2da1874d757e91e4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/2da1874d757e91e4.webp",
     "system": {
       "description": "Animal anfibio que altera canales de barro.",
       "attributes": {
@@ -5751,7 +5751,7 @@
     "prototypeToken": {
       "name": "Sierpe de fango",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/2da1874d757e91e4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/2da1874d757e91e4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5761,7 +5761,7 @@
     "_id": "806205a266e27032",
     "name": "Mímico de turbera",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/806205a266e27032.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/806205a266e27032.webp",
     "system": {
       "description": "Imita troncos flotantes para acercarse a presas.",
       "attributes": {
@@ -5874,7 +5874,7 @@
     "prototypeToken": {
       "name": "Mímico de turbera",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/806205a266e27032.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/806205a266e27032.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -5884,7 +5884,7 @@
     "_id": "4d58a796cf95fff6",
     "name": "Reina micelial",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/4d58a796cf95fff6.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/4d58a796cf95fff6.webp",
     "system": {
       "description": "Red fúngica que protege colonias simbióticas.",
       "attributes": {
@@ -5997,7 +5997,7 @@
     "prototypeToken": {
       "name": "Reina micelial",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/4d58a796cf95fff6.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/4d58a796cf95fff6.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6007,7 +6007,7 @@
     "_id": "0cb38dec94e16e81",
     "name": "Leviatán de Nethyra",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/0cb38dec94e16e81.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/0cb38dec94e16e81.webp",
     "system": {
       "description": "Gigante anfibio adaptado a aguas incompatibles con humanos.",
       "attributes": {
@@ -6120,7 +6120,7 @@
     "prototypeToken": {
       "name": "Leviatán de Nethyra",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/0cb38dec94e16e81.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/0cb38dec94e16e81.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6130,7 +6130,7 @@
     "_id": "823edcb21d79a877",
     "name": "Pez linterna",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/823edcb21d79a877.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/823edcb21d79a877.webp",
     "system": {
       "description": "Pequeño pez que utiliza luz para agruparse.",
       "attributes": {
@@ -6243,7 +6243,7 @@
     "prototypeToken": {
       "name": "Pez linterna",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/823edcb21d79a877.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/823edcb21d79a877.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6253,7 +6253,7 @@
     "_id": "ded85a67aa83a18d",
     "name": "Tortuga de arrecife",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/ded85a67aa83a18d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/ded85a67aa83a18d.webp",
     "system": {
       "description": "Alberga organismos coralinos sobre su concha.",
       "attributes": {
@@ -6366,7 +6366,7 @@
     "prototypeToken": {
       "name": "Tortuga de arrecife",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/ded85a67aa83a18d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/ded85a67aa83a18d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6376,7 +6376,7 @@
     "_id": "400429c0bf621be9",
     "name": "Delfín de eco",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/400429c0bf621be9.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/400429c0bf621be9.webp",
     "system": {
       "description": "Cetáceo que se comunica mediante pulsos sónicos.",
       "attributes": {
@@ -6489,7 +6489,7 @@
     "prototypeToken": {
       "name": "Delfín de eco",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/400429c0bf621be9.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/400429c0bf621be9.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6499,7 +6499,7 @@
     "_id": "b5e80a3f4a2673de",
     "name": "Medusa prismal",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/b5e80a3f4a2673de.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/b5e80a3f4a2673de.webp",
     "system": {
       "description": "Organismo gelatinoso de tentáculos luminosos.",
       "attributes": {
@@ -6612,7 +6612,7 @@
     "prototypeToken": {
       "name": "Medusa prismal",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/b5e80a3f4a2673de.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/b5e80a3f4a2673de.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6622,7 +6622,7 @@
     "_id": "fb0c5d2e10362364",
     "name": "Tiburón de riel",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/fb0c5d2e10362364.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/fb0c5d2e10362364.webp",
     "system": {
       "description": "Pez de placas longitudinales y gran velocidad.",
       "attributes": {
@@ -6735,7 +6735,7 @@
     "prototypeToken": {
       "name": "Tiburón de riel",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/fb0c5d2e10362364.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/fb0c5d2e10362364.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6745,7 +6745,7 @@
     "_id": "ce3fc1765c008900",
     "name": "Manta de corriente",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/ce3fc1765c008900.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/ce3fc1765c008900.webp",
     "system": {
       "description": "Planea bajo el agua aprovechando corrientes cálidas.",
       "attributes": {
@@ -6858,7 +6858,7 @@
     "prototypeToken": {
       "name": "Manta de corriente",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/ce3fc1765c008900.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/ce3fc1765c008900.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6868,7 +6868,7 @@
     "_id": "54b2b9dd41ecb6f3",
     "name": "Pulpo abisal",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/54b2b9dd41ecb6f3.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/54b2b9dd41ecb6f3.webp",
     "system": {
       "description": "Cefalópodo inteligente que construye refugios.",
       "attributes": {
@@ -6981,7 +6981,7 @@
     "prototypeToken": {
       "name": "Pulpo abisal",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/54b2b9dd41ecb6f3.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/54b2b9dd41ecb6f3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -6991,7 +6991,7 @@
     "_id": "fc9665c8b2ce2ea9",
     "name": "Cangrejo de presión",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/fc9665c8b2ce2ea9.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/fc9665c8b2ce2ea9.webp",
     "system": {
       "description": "Crustáceo de fosas profundas con blindaje mineral.",
       "attributes": {
@@ -7103,7 +7103,7 @@
     "prototypeToken": {
       "name": "Cangrejo de presión",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/fc9665c8b2ce2ea9.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/fc9665c8b2ce2ea9.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7113,7 +7113,7 @@
     "_id": "28213d5434883c34",
     "name": "Dragón de mareas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/28213d5434883c34.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/28213d5434883c34.webp",
     "system": {
       "description": "Gran reptil marino que cambia las corrientes cercanas.",
       "attributes": {
@@ -7226,7 +7226,7 @@
     "prototypeToken": {
       "name": "Dragón de mareas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/28213d5434883c34.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/28213d5434883c34.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7236,7 +7236,7 @@
     "_id": "19a483660567be2b",
     "name": "Kraken de las fosas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/19a483660567be2b.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/19a483660567be2b.webp",
     "system": {
       "description": "Cefalópodo titánico que ocupa una red de cañones.",
       "attributes": {
@@ -7349,7 +7349,7 @@
     "prototypeToken": {
       "name": "Kraken de las fosas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/19a483660567be2b.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/19a483660567be2b.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7359,7 +7359,7 @@
     "_id": "5d4da4ff3368963f",
     "name": "Salamandra de ceniza",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/5d4da4ff3368963f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/5d4da4ff3368963f.webp",
     "system": {
       "description": "Pequeño reptil de grietas calientes.",
       "attributes": {
@@ -7472,7 +7472,7 @@
     "prototypeToken": {
       "name": "Salamandra de ceniza",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/5d4da4ff3368963f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/5d4da4ff3368963f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7482,7 +7482,7 @@
     "_id": "2d196eb1e4be9afc",
     "name": "Polilla de lava",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/2d196eb1e4be9afc.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/2d196eb1e4be9afc.webp",
     "system": {
       "description": "Polinizador de líquenes termófilos.",
       "attributes": {
@@ -7595,7 +7595,7 @@
     "prototypeToken": {
       "name": "Polilla de lava",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/2d196eb1e4be9afc.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/2d196eb1e4be9afc.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7605,7 +7605,7 @@
     "_id": "0e884191626fe39f",
     "name": "Cabra de basalto",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/0e884191626fe39f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/0e884191626fe39f.webp",
     "system": {
       "description": "Ungulado de pezuñas resistentes a roca irregular.",
       "attributes": {
@@ -7717,7 +7717,7 @@
     "prototypeToken": {
       "name": "Cabra de basalto",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/0e884191626fe39f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/0e884191626fe39f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7727,7 +7727,7 @@
     "_id": "9b16b813edb6541d",
     "name": "Perro de azufre",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/9b16b813edb6541d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/9b16b813edb6541d.webp",
     "system": {
       "description": "Cánido adaptado a gases irritantes de fumarolas.",
       "attributes": {
@@ -7839,7 +7839,7 @@
     "prototypeToken": {
       "name": "Perro de azufre",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/9b16b813edb6541d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/9b16b813edb6541d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7849,7 +7849,7 @@
     "_id": "23e03661bb0bc825",
     "name": "Elemental de brasas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/23e03661bb0bc825.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/23e03661bb0bc825.webp",
     "system": {
       "description": "Concentración móvil de energía térmica.",
       "attributes": {
@@ -7962,7 +7962,7 @@
     "prototypeToken": {
       "name": "Elemental de brasas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/23e03661bb0bc825.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/23e03661bb0bc825.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -7972,7 +7972,7 @@
     "_id": "116f478697b8c27c",
     "name": "Saurio de magma",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/116f478697b8c27c.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/116f478697b8c27c.webp",
     "system": {
       "description": "Reptil acorazado que descansa en roca caliente.",
       "attributes": {
@@ -8085,7 +8085,7 @@
     "prototypeToken": {
       "name": "Saurio de magma",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/116f478697b8c27c.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/116f478697b8c27c.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8095,7 +8095,7 @@
     "_id": "2635164a7b4921b4",
     "name": "Gólem de forja",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/2635164a7b4921b4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/2635164a7b4921b4.webp",
     "system": {
       "description": "Constructo natural de metal y basalto.",
       "attributes": {
@@ -8208,7 +8208,7 @@
     "prototypeToken": {
       "name": "Gólem de forja",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/2635164a7b4921b4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/2635164a7b4921b4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8218,7 +8218,7 @@
     "_id": "df108958d9d8a8a2",
     "name": "Fénix ígneo",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/df108958d9d8a8a2.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/df108958d9d8a8a2.webp",
     "system": {
       "description": "Ave energética cuya forma se renueva en calor intenso.",
       "attributes": {
@@ -8331,7 +8331,7 @@
     "prototypeToken": {
       "name": "Fénix ígneo",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/df108958d9d8a8a2.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/df108958d9d8a8a2.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8341,7 +8341,7 @@
     "_id": "93c2e2230ec18fb4",
     "name": "Dragón de caldera",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/93c2e2230ec18fb4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/93c2e2230ec18fb4.webp",
     "system": {
       "description": "Gran bestia alada que vigila lagos de magma.",
       "attributes": {
@@ -8454,7 +8454,7 @@
     "prototypeToken": {
       "name": "Dragón de caldera",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/93c2e2230ec18fb4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/93c2e2230ec18fb4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8464,7 +8464,7 @@
     "_id": "7772610bde6eda06",
     "name": "Titán del manto",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/7772610bde6eda06.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/7772610bde6eda06.webp",
     "system": {
       "description": "Masa mineral titánica vinculada a actividad geotérmica.",
       "attributes": {
@@ -8577,7 +8577,7 @@
     "prototypeToken": {
       "name": "Titán del manto",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/7772610bde6eda06.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/7772610bde6eda06.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8587,7 +8587,7 @@
     "_id": "3fba72f76da0a7fc",
     "name": "Murciélago de eco",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/3fba72f76da0a7fc.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/3fba72f76da0a7fc.webp",
     "system": {
       "description": "Pequeño volador que navega sin luz.",
       "attributes": {
@@ -8700,7 +8700,7 @@
     "prototypeToken": {
       "name": "Murciélago de eco",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/3fba72f76da0a7fc.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/3fba72f76da0a7fc.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8710,7 +8710,7 @@
     "_id": "1f497f3f1cdf8f8a",
     "name": "Topo cristalino",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/1f497f3f1cdf8f8a.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/1f497f3f1cdf8f8a.webp",
     "system": {
       "description": "Excava túneles y se alimenta de raíces profundas.",
       "attributes": {
@@ -8822,7 +8822,7 @@
     "prototypeToken": {
       "name": "Topo cristalino",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/1f497f3f1cdf8f8a.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/1f497f3f1cdf8f8a.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8832,7 +8832,7 @@
     "_id": "1f3cdf63d4b16814",
     "name": "Cabra de cumbre",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/1f3cdf63d4b16814.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/1f3cdf63d4b16814.webp",
     "system": {
       "description": "Animal de patas precisas en laderas escarpadas.",
       "attributes": {
@@ -8944,7 +8944,7 @@
     "prototypeToken": {
       "name": "Cabra de cumbre",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/1f3cdf63d4b16814.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/1f3cdf63d4b16814.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -8954,7 +8954,7 @@
     "_id": "468fdb3db24be092",
     "name": "Grifo de altiplano",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/468fdb3db24be092.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/468fdb3db24be092.webp",
     "system": {
       "description": "Bestia alada que anida en riscos de gran altura.",
       "attributes": {
@@ -9067,7 +9067,7 @@
     "prototypeToken": {
       "name": "Grifo de altiplano",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/468fdb3db24be092.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/468fdb3db24be092.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9077,7 +9077,7 @@
     "_id": "c967627e06453451",
     "name": "Basilisco cavernario",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/c967627e06453451.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/c967627e06453451.webp",
     "system": {
       "description": "Reptil de ojos sensibles y movimientos pausados.",
       "attributes": {
@@ -9190,7 +9190,7 @@
     "prototypeToken": {
       "name": "Basilisco cavernario",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/c967627e06453451.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/c967627e06453451.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9200,7 +9200,7 @@
     "_id": "76edd5be8b408cec",
     "name": "Araña geoda",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/76edd5be8b408cec.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/76edd5be8b408cec.webp",
     "system": {
       "description": "Artrópodo que recubre sus refugios con cristales.",
       "attributes": {
@@ -9312,7 +9312,7 @@
     "prototypeToken": {
       "name": "Araña geoda",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/76edd5be8b408cec.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/76edd5be8b408cec.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9322,7 +9322,7 @@
     "_id": "01df622374e66527",
     "name": "Troll de granito",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/01df622374e66527.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/01df622374e66527.webp",
     "system": {
       "description": "Humanoide bestial que usa rocas como herramientas.",
       "attributes": {
@@ -9434,7 +9434,7 @@
     "prototypeToken": {
       "name": "Troll de granito",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/01df622374e66527.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/01df622374e66527.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9444,7 +9444,7 @@
     "_id": "a794763c1391e2f5",
     "name": "Planeador de tormentas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/a794763c1391e2f5.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/a794763c1391e2f5.webp",
     "system": {
       "description": "Ave colosal de alas eléctricas y vuelo en tormentas.",
       "attributes": {
@@ -9557,7 +9557,7 @@
     "prototypeToken": {
       "name": "Planeador de tormentas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/a794763c1391e2f5.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/a794763c1391e2f5.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9567,7 +9567,7 @@
     "_id": "87b76608fceba4b6",
     "name": "Serpiente tectónica",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/87b76608fceba4b6.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/87b76608fceba4b6.webp",
     "system": {
       "description": "Organismo mineralizado que abre enormes galerías.",
       "attributes": {
@@ -9680,7 +9680,7 @@
     "prototypeToken": {
       "name": "Serpiente tectónica",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/87b76608fceba4b6.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/87b76608fceba4b6.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9690,7 +9690,7 @@
     "_id": "deb396f7f43f6ef1",
     "name": "Coloso de cordillera",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/deb396f7f43f6ef1.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/deb396f7f43f6ef1.webp",
     "system": {
       "description": "Entidad de piedra móvil comparable a una fortaleza.",
       "attributes": {
@@ -9803,7 +9803,7 @@
     "prototypeToken": {
       "name": "Coloso de cordillera",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/deb396f7f43f6ef1.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/deb396f7f43f6ef1.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9813,7 +9813,7 @@
     "_id": "8b4f6de26380b172",
     "name": "Polvo errante",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/8b4f6de26380b172.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/8b4f6de26380b172.webp",
     "system": {
       "description": "Pequeña agrupación de partículas luminosas.",
       "attributes": {
@@ -9926,7 +9926,7 @@
     "prototypeToken": {
       "name": "Polvo errante",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/8b4f6de26380b172.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/8b4f6de26380b172.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -9936,7 +9936,7 @@
     "_id": "30dd7590c441e5a5",
     "name": "Medusa orbital",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/30dd7590c441e5a5.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/30dd7590c441e5a5.webp",
     "system": {
       "description": "Organismo que se desplaza mediante membranas de energía.",
       "attributes": {
@@ -10049,7 +10049,7 @@
     "prototypeToken": {
       "name": "Medusa orbital",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/30dd7590c441e5a5.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/30dd7590c441e5a5.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10059,7 +10059,7 @@
     "_id": "624a4d4988b6add7",
     "name": "Escarabajo de casco",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/624a4d4988b6add7.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/624a4d4988b6add7.webp",
     "system": {
       "description": "Se alimenta de residuos minerales en chatarra espacial.",
       "attributes": {
@@ -10171,7 +10171,7 @@
     "prototypeToken": {
       "name": "Escarabajo de casco",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/624a4d4988b6add7.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/624a4d4988b6add7.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10181,7 +10181,7 @@
     "_id": "bdae67624292bdce",
     "name": "Manta solar",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/bdae67624292bdce.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/bdae67624292bdce.webp",
     "system": {
       "description": "Gran organismo de membranas que aprovecha radiación.",
       "attributes": {
@@ -10294,7 +10294,7 @@
     "prototypeToken": {
       "name": "Manta solar",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/bdae67624292bdce.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/bdae67624292bdce.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10304,7 +10304,7 @@
     "_id": "ed347d21b6c5bd4d",
     "name": "Espectro de radio",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/ed347d21b6c5bd4d.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/ed347d21b6c5bd4d.webp",
     "system": {
       "description": "Presencia energética asociada a señales perdidas.",
       "attributes": {
@@ -10417,7 +10417,7 @@
     "prototypeToken": {
       "name": "Espectro de radio",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/ed347d21b6c5bd4d.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/ed347d21b6c5bd4d.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10427,7 +10427,7 @@
     "_id": "db902739005836db",
     "name": "Cazador de cometas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/db902739005836db.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/db902739005836db.webp",
     "system": {
       "description": "Bestia veloz que se oculta en campos de hielo.",
       "attributes": {
@@ -10539,7 +10539,7 @@
     "prototypeToken": {
       "name": "Cazador de cometas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/db902739005836db.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/db902739005836db.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10549,7 +10549,7 @@
     "_id": "4918c9ae13d78fe7",
     "name": "Guardían de vacío",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/4918c9ae13d78fe7.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/4918c9ae13d78fe7.webp",
     "system": {
       "description": "Constructo abandonado que vigila una estación.",
       "attributes": {
@@ -10662,7 +10662,7 @@
     "prototypeToken": {
       "name": "Guardían de vacío",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/4918c9ae13d78fe7.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/4918c9ae13d78fe7.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10672,7 +10672,7 @@
     "_id": "4e49a62b2a7a6ce3",
     "name": "Serafín gravitacional",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/4e49a62b2a7a6ce3.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/4e49a62b2a7a6ce3.webp",
     "system": {
       "description": "Entidad alada de campos gravitacionales variables.",
       "attributes": {
@@ -10785,7 +10785,7 @@
     "prototypeToken": {
       "name": "Serafín gravitacional",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/4e49a62b2a7a6ce3.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/4e49a62b2a7a6ce3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10795,7 +10795,7 @@
     "_id": "34aa5e89def92af3",
     "name": "Leviatán de anillos",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/34aa5e89def92af3.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/34aa5e89def92af3.webp",
     "system": {
       "description": "Organismo colosal que migra por anillos planetarios.",
       "attributes": {
@@ -10908,7 +10908,7 @@
     "prototypeToken": {
       "name": "Leviatán de anillos",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/34aa5e89def92af3.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/34aa5e89def92af3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -10918,7 +10918,7 @@
     "_id": "6750b550632be619",
     "name": "Devorador de estrellas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/6750b550632be619.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/6750b550632be619.webp",
     "system": {
       "description": "Entidad capital que absorbe energía en regiones fronterizas.",
       "attributes": {
@@ -11031,7 +11031,7 @@
     "prototypeToken": {
       "name": "Devorador de estrellas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/6750b550632be619.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/6750b550632be619.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11041,7 +11041,7 @@
     "_id": "e18d3f0e4105a601",
     "name": "Autómata de jardín",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e18d3f0e4105a601.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e18d3f0e4105a601.webp",
     "system": {
       "description": "Pequeño robot que mantiene cultivos y jardines.",
       "attributes": {
@@ -11154,7 +11154,7 @@
     "prototypeToken": {
       "name": "Autómata de jardín",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e18d3f0e4105a601.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e18d3f0e4105a601.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11164,7 +11164,7 @@
     "_id": "897404d479cb999f",
     "name": "Gólem de arcilla",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/897404d479cb999f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/897404d479cb999f.webp",
     "system": {
       "description": "Constructo de barro animado para transportar objetos.",
       "attributes": {
@@ -11277,7 +11277,7 @@
     "prototypeToken": {
       "name": "Gólem de arcilla",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/897404d479cb999f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/897404d479cb999f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11287,7 +11287,7 @@
     "_id": "e04de64d555dd8c0",
     "name": "Sabueso mecánico",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/e04de64d555dd8c0.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/e04de64d555dd8c0.webp",
     "system": {
       "description": "Cuadrúpedo construido para búsqueda y vigilancia.",
       "attributes": {
@@ -11400,7 +11400,7 @@
     "prototypeToken": {
       "name": "Sabueso mecánico",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/e04de64d555dd8c0.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/e04de64d555dd8c0.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11410,7 +11410,7 @@
     "_id": "1dec0f0daa80fc48",
     "name": "Centinela de ruinas",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/1dec0f0daa80fc48.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/1dec0f0daa80fc48.webp",
     "system": {
       "description": "Robot antiguo con protocolos de custodia.",
       "attributes": {
@@ -11523,7 +11523,7 @@
     "prototypeToken": {
       "name": "Centinela de ruinas",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/1dec0f0daa80fc48.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/1dec0f0daa80fc48.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11533,7 +11533,7 @@
     "_id": "d036f09dd5b2a569",
     "name": "Esfera de reconocimiento",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/d036f09dd5b2a569.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/d036f09dd5b2a569.webp",
     "system": {
       "description": "Dron flotante equipado para cartografía.",
       "attributes": {
@@ -11646,7 +11646,7 @@
     "prototypeToken": {
       "name": "Esfera de reconocimiento",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/d036f09dd5b2a569.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/d036f09dd5b2a569.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11656,7 +11656,7 @@
     "_id": "bfe23154fa2c8873",
     "name": "Gólem de cristal",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/bfe23154fa2c8873.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/bfe23154fa2c8873.webp",
     "system": {
       "description": "Constructo ensamblado con cristales resonantes.",
       "attributes": {
@@ -11769,7 +11769,7 @@
     "prototypeToken": {
       "name": "Gólem de cristal",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/bfe23154fa2c8873.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/bfe23154fa2c8873.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11779,7 +11779,7 @@
     "_id": "752e4ad9642dbcb1",
     "name": "Quimera de laboratorio",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/752e4ad9642dbcb1.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/752e4ad9642dbcb1.webp",
     "system": {
       "description": "Organismo artificial de extremidades adaptativas.",
       "attributes": {
@@ -11891,7 +11891,7 @@
     "prototypeToken": {
       "name": "Quimera de laboratorio",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/752e4ad9642dbcb1.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/752e4ad9642dbcb1.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -11901,7 +11901,7 @@
     "_id": "5e82453d6239e65f",
     "name": "Espectro de memoria",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/5e82453d6239e65f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/5e82453d6239e65f.webp",
     "system": {
       "description": "Entidad que reproduce ecos de acontecimientos antiguos.",
       "attributes": {
@@ -12014,7 +12014,7 @@
     "prototypeToken": {
       "name": "Espectro de memoria",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/5e82453d6239e65f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/5e82453d6239e65f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -12024,7 +12024,7 @@
     "_id": "b85f2d1e47d8d22f",
     "name": "Custodio del umbral",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/b85f2d1e47d8d22f.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/b85f2d1e47d8d22f.webp",
     "system": {
       "description": "Máquina de defensa que protege un acceso abandonado.",
       "attributes": {
@@ -12137,7 +12137,7 @@
     "prototypeToken": {
       "name": "Custodio del umbral",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/b85f2d1e47d8d22f.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/b85f2d1e47d8d22f.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -12147,7 +12147,7 @@
     "_id": "90fec8c192ef43d4",
     "name": "Arca viviente",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/arte/bestiario/90fec8c192ef43d4.webp",
+    "img": "systems/stellar-horizon/assets/arte/bestiario/90fec8c192ef43d4.webp",
     "system": {
       "description": "Estructura móvil de escala capital con sistemas autónomos.",
       "attributes": {
@@ -12260,7 +12260,7 @@
     "prototypeToken": {
       "name": "Arca viviente",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/arte/bestiario/90fec8c192ef43d4.webp"
+        "src": "systems/stellar-horizon/assets/arte/bestiario/90fec8c192ef43d4.webp"
       },
       "actorLink": false,
       "disposition": 0

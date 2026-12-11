@@ -3,7 +3,7 @@
     "_id": "3ca921e9f72e8573",
     "name": "ORIÓN v4.3",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-orion-v4-3.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-orion-v4-3.webp",
     "system": {
       "description": "Asistente artificial. Navegación y coordinación. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -93,7 +93,7 @@
     "prototypeToken": {
       "name": "ORIÓN v4.3",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-orion-v4-3.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-orion-v4-3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -103,7 +103,7 @@
     "_id": "8b077d98e21738c5",
     "name": "LUMEN-S",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-lumen-s.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-lumen-s.webp",
     "system": {
       "description": "Asistente artificial. Diagnóstico y sensores. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -193,7 +193,7 @@
     "prototypeToken": {
       "name": "LUMEN-S",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-lumen-s.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-lumen-s.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -203,7 +203,7 @@
     "_id": "869e0b97c3b87771",
     "name": "VIGÍA-2",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-vigia-2.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-vigia-2.webp",
     "system": {
       "description": "Asistente artificial. Defensa de estación compatible. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -293,7 +293,7 @@
     "prototypeToken": {
       "name": "VIGÍA-2",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-vigia-2.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-vigia-2.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -303,7 +303,7 @@
     "_id": "951fb867bb0f329b",
     "name": "MÉTRICA-7",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-metrica-7.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-metrica-7.webp",
     "system": {
       "description": "Asistente artificial. Administración logística. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -393,7 +393,7 @@
     "prototypeToken": {
       "name": "MÉTRICA-7",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-metrica-7.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-metrica-7.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -403,7 +403,7 @@
     "_id": "87b63a44ec16b5df",
     "name": "ROB-01 Técnico",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-rob-01-tecnico.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-rob-01-tecnico.webp",
     "system": {
       "description": "Asistente artificial. Reparación y mantenimiento. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -493,7 +493,7 @@
     "prototypeToken": {
       "name": "ROB-01 Técnico",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-rob-01-tecnico.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-rob-01-tecnico.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -503,7 +503,7 @@
     "_id": "25f750a8a63fdce6",
     "name": "ROB-02 Logi",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-rob-02-logi.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-rob-02-logi.webp",
     "system": {
       "description": "Asistente artificial. Carga y almacenamiento. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -593,7 +593,7 @@
     "prototypeToken": {
       "name": "ROB-02 Logi",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-rob-02-logi.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-rob-02-logi.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -603,7 +603,7 @@
     "_id": "d04761dc8afd7956",
     "name": "MED-3",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-med-3.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-med-3.webp",
     "system": {
       "description": "Asistente artificial. Asistencia clínica. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -693,7 +693,7 @@
     "prototypeToken": {
       "name": "MED-3",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-med-3.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-med-3.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -703,7 +703,7 @@
     "_id": "e60bc66788432bf8",
     "name": "DRN-4",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-drn-4.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-drn-4.webp",
     "system": {
       "description": "Asistente artificial. Cartografía de exploración. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -793,7 +793,7 @@
     "prototypeToken": {
       "name": "DRN-4",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-drn-4.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-drn-4.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -803,7 +803,7 @@
     "_id": "424bcad1f4625d3c",
     "name": "SENT-5",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-sent-5.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-sent-5.webp",
     "system": {
       "description": "Asistente artificial. Vigilancia de perímetro. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -893,7 +893,7 @@
     "prototypeToken": {
       "name": "SENT-5",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-sent-5.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-sent-5.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -903,7 +903,7 @@
     "_id": "869dd02224659985",
     "name": "MULA-6",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-mula-6.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-mula-6.webp",
     "system": {
       "description": "Asistente artificial. Transporte de mercancías. No obtiene acciones extra sin estación y energía compatibles.",
       "attributes": {
@@ -993,7 +993,7 @@
     "prototypeToken": {
       "name": "MULA-6",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-mula-6.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-mula-6.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1003,7 +1003,7 @@
     "_id": "3e8d4427dea46aad",
     "name": "ATLAS",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-atlas.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-atlas.webp",
     "system": {
       "description": "Asistente IA especializado en planificación de rutas estelares. Requiere mapas vigentes y sensores autorizados.",
       "attributes": {
@@ -1128,7 +1128,7 @@
     "prototypeToken": {
       "name": "ATLAS",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-atlas.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-atlas.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1138,7 +1138,7 @@
     "_id": "1e3caae70751d551",
     "name": "ÍRIS",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-iris.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-iris.webp",
     "system": {
       "description": "Asistente IA especializado en interpretación multilingüe. Traduce idiomas registrados; no conoce lenguas inéditas.",
       "attributes": {
@@ -1263,7 +1263,7 @@
     "prototypeToken": {
       "name": "ÍRIS",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-iris.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-iris.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1273,7 +1273,7 @@
     "_id": "394479c64cbfa38b",
     "name": "MNEMOS",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-mnemos.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-mnemos.webp",
     "system": {
       "description": "Asistente IA especializado en archivo y búsqueda documental. Solo consulta archivos con permiso.",
       "attributes": {
@@ -1398,7 +1398,7 @@
     "prototypeToken": {
       "name": "MNEMOS",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-mnemos.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-mnemos.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1408,7 +1408,7 @@
     "_id": "7d936653aecc4710",
     "name": "PRISMA",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-prisma.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-prisma.webp",
     "system": {
       "description": "Asistente IA especializado en análisis científico de muestras. Requiere instrumentos y muestras compatibles.",
       "attributes": {
@@ -1533,7 +1533,7 @@
     "prototypeToken": {
       "name": "PRISMA",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-prisma.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-prisma.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1543,7 +1543,7 @@
     "_id": "006f7e999f416b9e",
     "name": "NEXO",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-nexo.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-nexo.webp",
     "system": {
       "description": "Asistente IA especializado en coordinación de comunicaciones. Depende de cobertura y terminal compatible.",
       "attributes": {
@@ -1668,7 +1668,7 @@
     "prototypeToken": {
       "name": "NEXO",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-nexo.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-nexo.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1678,7 +1678,7 @@
     "_id": "18d6750e6ae3ed04",
     "name": "AURA",
     "type": "npc",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-aura.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-aura.webp",
     "system": {
       "description": "Asistente IA especializado en supervisión de soporte vital. No cura por sí misma ni sustituye personal clínico.",
       "attributes": {
@@ -1803,7 +1803,7 @@
     "prototypeToken": {
       "name": "AURA",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-aura.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-aura.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1813,7 +1813,7 @@
     "_id": "b9132450aaf86eb8",
     "name": "FORJA-8",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-forja-8.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-forja-8.webp",
     "system": {
       "description": "Robot físico especializado en soldadura y ensamblaje industrial. Requiere materiales, herramientas y planos.",
       "attributes": {
@@ -1929,7 +1929,7 @@
     "prototypeToken": {
       "name": "FORJA-8",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-forja-8.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-forja-8.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -1939,7 +1939,7 @@
     "_id": "3dcd281a5afbae86",
     "name": "MIN-9",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-min-9.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-min-9.webp",
     "system": {
       "description": "Robot físico especializado en extracción y prospección mineral. No atraviesa roca sin herramientas compatibles.",
       "attributes": {
@@ -2055,7 +2055,7 @@
     "prototypeToken": {
       "name": "MIN-9",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-min-9.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-min-9.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2065,7 +2065,7 @@
     "_id": "472a043e0e145334",
     "name": "VERDE-10",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-verde-10.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-verde-10.webp",
     "system": {
       "description": "Robot físico especializado en cultivo y mantenimiento de jardines. Necesita agua, insumos y programas de cultivo.",
       "attributes": {
@@ -2181,7 +2181,7 @@
     "prototypeToken": {
       "name": "VERDE-10",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-verde-10.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-verde-10.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2191,7 +2191,7 @@
     "_id": "c91f19b4da926b5e",
     "name": "ABIS-11",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-abis-11.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-abis-11.webp",
     "system": {
       "description": "Robot físico especializado en exploración y muestreo submarino. Profundidad y presión limitadas por el chasis.",
       "attributes": {
@@ -2307,7 +2307,7 @@
     "prototypeToken": {
       "name": "ABIS-11",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-abis-11.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-abis-11.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2317,7 +2317,7 @@
     "_id": "a342a4b63ec74c74",
     "name": "NIVAL-12",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-nival-12.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-nival-12.webp",
     "system": {
       "description": "Robot físico especializado en reconocimiento y mantenimiento polar. Requiere recarga y revisión de sellos térmicos.",
       "attributes": {
@@ -2433,7 +2433,7 @@
     "prototypeToken": {
       "name": "NIVAL-12",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-nival-12.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-nival-12.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2443,7 +2443,7 @@
     "_id": "24e806cb694ae07e",
     "name": "BRASA-13",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-brasa-13.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-brasa-13.webp",
     "system": {
       "description": "Robot físico especializado en inspección de zonas geotérmicas. Su chasis térmico no concede inmunidad al daño de fuego.",
       "attributes": {
@@ -2559,7 +2559,7 @@
     "prototypeToken": {
       "name": "BRASA-13",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-brasa-13.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-brasa-13.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2569,7 +2569,7 @@
     "_id": "27fb3da540fcff25",
     "name": "RESCATE-14",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-rescate-14.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-rescate-14.webp",
     "system": {
       "description": "Robot físico especializado en evacuación y transporte de heridos. Requiere acceso físico y suministros; no revive.",
       "attributes": {
@@ -2685,7 +2685,7 @@
     "prototypeToken": {
       "name": "RESCATE-14",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-rescate-14.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-rescate-14.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2695,7 +2695,7 @@
     "_id": "8db00135d9fe8f9b",
     "name": "SUTURA-15",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-sutura-15.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-sutura-15.webp",
     "system": {
       "description": "Robot físico especializado en asistencia quirúrgica de precisión. Requiere instrumental estéril y supervisión autorizada.",
       "attributes": {
@@ -2811,7 +2811,7 @@
     "prototypeToken": {
       "name": "SUTURA-15",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-sutura-15.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-sutura-15.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2821,7 +2821,7 @@
     "_id": "eb4f6573f95d7263",
     "name": "CUSTODIO-16",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-custodio-16.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-custodio-16.webp",
     "system": {
       "description": "Robot físico especializado en protección de personas y perímetros. No concede defensas adicionales fuera de las reglas.",
       "attributes": {
@@ -2937,7 +2937,7 @@
     "prototypeToken": {
       "name": "CUSTODIO-16",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-custodio-16.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-custodio-16.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -2947,7 +2947,7 @@
     "_id": "ee2237f4f33be245",
     "name": "PULSO-17",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-pulso-17.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-pulso-17.webp",
     "system": {
       "description": "Robot físico especializado en inspección de redes eléctricas. Requiere acceso autorizado y herramientas aisladas.",
       "attributes": {
@@ -3063,7 +3063,7 @@
     "prototypeToken": {
       "name": "PULSO-17",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-pulso-17.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-pulso-17.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3073,7 +3073,7 @@
     "_id": "acf81a49bc178d10",
     "name": "TELA-18",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-tela-18.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-tela-18.webp",
     "system": {
       "description": "Robot físico especializado en confección y reparación textil. Requiere fibras, patrones y suministros.",
       "attributes": {
@@ -3189,7 +3189,7 @@
     "prototypeToken": {
       "name": "TELA-18",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-tela-18.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-tela-18.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3199,7 +3199,7 @@
     "_id": "84f82d6f2c408ac2",
     "name": "COC-19",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-coc-19.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-coc-19.webp",
     "system": {
       "description": "Robot físico especializado en preparación y conservación de alimentos. No genera ingredientes; respeta recetas conocidas.",
       "attributes": {
@@ -3315,7 +3315,7 @@
     "prototypeToken": {
       "name": "COC-19",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-coc-19.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-coc-19.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3325,7 +3325,7 @@
     "_id": "01edacd300abdd06",
     "name": "ECO-20",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-eco-20.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-eco-20.webp",
     "system": {
       "description": "Robot físico especializado en muestreo y registro de biodiversidad. Requiere recipientes y protocolos de muestreo.",
       "attributes": {
@@ -3441,7 +3441,7 @@
     "prototypeToken": {
       "name": "ECO-20",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-eco-20.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-eco-20.webp"
       },
       "actorLink": false,
       "disposition": 0
@@ -3451,7 +3451,7 @@
     "_id": "65f0656cb4380e11",
     "name": "MENSAJERO-21",
     "type": "creature",
-    "img": "systems/horizonte-estelar/assets/retratos/robot-mensajero-21.webp",
+    "img": "systems/stellar-horizon/assets/retratos/robot-mensajero-21.webp",
     "system": {
       "description": "Robot físico especializado en entrega de correspondencia y paquetes. Carga y autonomía limitadas por el chasis.",
       "attributes": {
@@ -3567,7 +3567,7 @@
     "prototypeToken": {
       "name": "MENSAJERO-21",
       "texture": {
-        "src": "systems/horizonte-estelar/assets/retratos/robot-mensajero-21.webp"
+        "src": "systems/stellar-horizon/assets/retratos/robot-mensajero-21.webp"
       },
       "actorLink": false,
       "disposition": 0

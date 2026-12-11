@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {initialProfessionTrait} from '../scripts/training.mjs';
 import {traitChoices,combatParams,weaponProfile,combatDialogHTML} from '../scripts/combat.mjs';
 import {learnedTraits,checkParams} from '../scripts/checks.mjs';
-const jobs=JSON.parse(fs.readFileSync('data/profesiones.json')).map(d=>({...d,uuid:`Compendium.horizonte-estelar.profesiones.Item.${d._id}`}));
+const jobs=JSON.parse(fs.readFileSync('data/profesiones.json')).map(d=>({...d,uuid:`Compendium.stellar-horizon.profesiones.Item.${d._id}`}));
 const actor={type:'avatar',system:{jobUuid:'',job:''},items:[]};
 const keys=['fue','des','vit','agi','int','car','ast','sue','weapon','bloqueo','iniciativa','parada','esquiva'];
 for(const job of jobs){actor.system.jobUuid=job.uuid;actor.system.job=job.name;assert.equal(keys.map(k=>initialProfessionTrait(actor,k,job)).filter(Boolean).length,1,job.name);}

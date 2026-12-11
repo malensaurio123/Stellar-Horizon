@@ -1,4 +1,4 @@
-const ID = 'horizonte-estelar';
+const ID = 'stellar-horizon';
 
 /* --- Configuración del sistema --- */
 export const defaults = Object.freeze({damageAuthority:'gm',targetPriority:'target',autoAffinity:true,autoDamageRoll:true,compactChat:false,autoCatalogUpdates:true});

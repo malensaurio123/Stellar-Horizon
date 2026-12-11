@@ -5,9 +5,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/daga-de-hierro-ea2d7.webp"
+        "systems/stellar-horizon/assets/retratos/daga-de-hierro-ea2d7.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-daga-de-hierro.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-daga-de-hierro.webp",
       "token": false
     },
     {
@@ -15,9 +15,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/espada-de-acero-templado-998fc.webp"
+        "systems/stellar-horizon/assets/retratos/espada-de-acero-templado-998fc.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-espada-de-acero-templado.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-espada-de-acero-templado.webp",
       "token": false
     },
     {
@@ -25,9 +25,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/espadon-de-hierro-09313.webp"
+        "systems/stellar-horizon/assets/retratos/espadon-de-hierro-09313.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-espadon-de-hierro.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-espadon-de-hierro.webp",
       "token": false
     },
     {
@@ -35,9 +35,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/hacha-de-guerra-ece0d.webp"
+        "systems/stellar-horizon/assets/retratos/hacha-de-guerra-ece0d.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-hacha-de-guerra.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-hacha-de-guerra.webp",
       "token": false
     },
     {
@@ -45,9 +45,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/martillo-de-combate-3e6b1.webp"
+        "systems/stellar-horizon/assets/retratos/martillo-de-combate-3e6b1.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-martillo-de-combate.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-martillo-de-combate.webp",
       "token": false
     },
     {
@@ -55,9 +55,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/lanza-de-fresno-9737e.webp"
+        "systems/stellar-horizon/assets/retratos/lanza-de-fresno-9737e.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-lanza-de-fresno.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-lanza-de-fresno.webp",
       "token": false
     },
     {
@@ -65,9 +65,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/baston-de-viaje-1506e.webp"
+        "systems/stellar-horizon/assets/retratos/baston-de-viaje-1506e.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-baston-de-viaje.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-baston-de-viaje.webp",
       "token": false
     },
     {
@@ -75,9 +75,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/arco-corto-12dbc.webp"
+        "systems/stellar-horizon/assets/retratos/arco-corto-12dbc.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-arco-corto.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-arco-corto.webp",
       "token": false
     },
     {
@@ -85,9 +85,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/arco-compuesto-409e6.webp"
+        "systems/stellar-horizon/assets/retratos/arco-compuesto-409e6.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-arco-compuesto.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-arco-compuesto.webp",
       "token": false
     },
     {
@@ -95,9 +95,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/ballesta-ligera-efa64.webp"
+        "systems/stellar-horizon/assets/retratos/ballesta-ligera-efa64.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-ballesta-ligera.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-ballesta-ligera.webp",
       "token": false
     },
     {
@@ -105,9 +105,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/pistola-convencional-c890b.webp"
+        "systems/stellar-horizon/assets/retratos/pistola-convencional-c890b.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-pistola-convencional.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-pistola-convencional.webp",
       "token": false
     },
     {
@@ -115,9 +115,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/carabina-de-exploracion-0045a.webp"
+        "systems/stellar-horizon/assets/retratos/carabina-de-exploracion-0045a.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-carabina-de-exploracion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-carabina-de-exploracion.webp",
       "token": false
     },
     {
@@ -125,9 +125,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/pistola-de-luz-pulsada-6b9ae.webp"
+        "systems/stellar-horizon/assets/retratos/pistola-de-luz-pulsada-6b9ae.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-pistola-de-luz-pulsada.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-pistola-de-luz-pulsada.webp",
       "token": false
     },
     {
@@ -135,9 +135,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/rifle-de-fotones-b0260.webp"
+        "systems/stellar-horizon/assets/retratos/rifle-de-fotones-b0260.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-rifle-de-fotones.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-rifle-de-fotones.webp",
       "token": false
     },
     {
@@ -145,9 +145,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/baston-de-crysalita-5efd2.webp"
+        "systems/stellar-horizon/assets/retratos/baston-de-crysalita-5efd2.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-baston-de-crysalita.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-baston-de-crysalita.webp",
       "token": false
     },
     {
@@ -155,9 +155,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/hoja-de-fase-0a750.webp"
+        "systems/stellar-horizon/assets/retratos/hoja-de-fase-0a750.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-hoja-de-fase.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-hoja-de-fase.webp",
       "token": false
     },
     {
@@ -165,9 +165,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-14081871f0a83999.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-14081871f0a83999.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-sable-de-frontera.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-sable-de-frontera.webp",
       "token": false
     },
     {
@@ -175,9 +175,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-54dfdf2b1da13841.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-54dfdf2b1da13841.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-kukri-de-explorador.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-kukri-de-explorador.webp",
       "token": false
     },
     {
@@ -185,9 +185,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-13b4686811a8667b.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-13b4686811a8667b.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-maza-de-cuarzo.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-maza-de-cuarzo.webp",
       "token": false
     },
     {
@@ -195,9 +195,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-569cdbb08caa25b9.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-569cdbb08caa25b9.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-alabarda-de-guardia.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-alabarda-de-guardia.webp",
       "token": false
     },
     {
@@ -205,9 +205,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-54c11c1103fc2909.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-54c11c1103fc2909.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-tridente-de-arrecife.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-tridente-de-arrecife.webp",
       "token": false
     },
     {
@@ -215,9 +215,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-3758e10a037d3be8.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-3758e10a037d3be8.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-guantelete-de-impacto.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-guantelete-de-impacto.webp",
       "token": false
     },
     {
@@ -225,9 +225,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-c9b38a6feea7c3c1.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-c9b38a6feea7c3c1.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-baston-resonante.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-baston-resonante.webp",
       "token": false
     },
     {
@@ -235,9 +235,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-98f876433eaa4929.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-98f876433eaa4929.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-arco-de-bosque-lunar.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-arco-de-bosque-lunar.webp",
       "token": false
     },
     {
@@ -245,9 +245,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-b8a36a4887db96d4.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-b8a36a4887db96d4.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-ballesta-de-vigia.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-ballesta-de-vigia.webp",
       "token": false
     },
     {
@@ -255,9 +255,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-6b94977aa9929b36.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-6b94977aa9929b36.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-pistola-nexo-centella.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-pistola-nexo-centella.webp",
       "token": false
     },
     {
@@ -265,9 +265,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-60f3539e1dc34249.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-60f3539e1dc34249.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-carabina-de-luz-boreal.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-carabina-de-luz-boreal.webp",
       "token": false
     },
     {
@@ -275,9 +275,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-a239c81b5b0df2b3.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-a239c81b5b0df2b3.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-lanza-de-fase.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-lanza-de-fase.webp",
       "token": false
     },
     {
@@ -285,9 +285,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-67ef2a9f02d8f8c1.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-67ef2a9f02d8f8c1.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-baston-de-guardabosques.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-baston-de-guardabosques.webp",
       "token": false
     },
     {
@@ -295,9 +295,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-b2e366131feb732c.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-b2e366131feb732c.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/arma-espada-de-obsidiana-estelar.webp",
+      "img": "systems/stellar-horizon/assets/retratos/arma-espada-de-obsidiana-estelar.webp",
       "token": false
     }
   ],
@@ -307,9 +307,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/ropa-cotidiana-eb9f3.webp"
+        "systems/stellar-horizon/assets/retratos/ropa-cotidiana-eb9f3.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-ropa-cotidiana.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-ropa-cotidiana.webp",
       "token": false
     },
     {
@@ -317,9 +317,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/casco-de-cuero-35dac.webp"
+        "systems/stellar-horizon/assets/retratos/casco-de-cuero-35dac.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-casco-de-cuero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-casco-de-cuero.webp",
       "token": false
     },
     {
@@ -327,9 +327,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/casco-de-acero-b0f29.webp"
+        "systems/stellar-horizon/assets/retratos/casco-de-acero-b0f29.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-casco-de-acero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-casco-de-acero.webp",
       "token": false
     },
     {
@@ -337,9 +337,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/cuero-reforzado-b4200.webp"
+        "systems/stellar-horizon/assets/retratos/cuero-reforzado-b4200.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-cuero-reforzado.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-cuero-reforzado.webp",
       "token": false
     },
     {
@@ -347,9 +347,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/cota-metalica-af7ae.webp"
+        "systems/stellar-horizon/assets/retratos/cota-metalica-af7ae.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-cota-metalica.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-cota-metalica.webp",
       "token": false
     },
     {
@@ -357,9 +357,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/tunica-de-fibra-tecnica-3eda0.webp"
+        "systems/stellar-horizon/assets/retratos/tunica-de-fibra-tecnica-3eda0.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-tunica-de-fibra-tecnica.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-tunica-de-fibra-tecnica.webp",
       "token": false
     },
     {
@@ -367,9 +367,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/placa-compuesta-aa6f2.webp"
+        "systems/stellar-horizon/assets/retratos/placa-compuesta-aa6f2.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-placa-compuesta.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-placa-compuesta.webp",
       "token": false
     },
     {
@@ -377,9 +377,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/brazal-de-acero-c02c8.webp"
+        "systems/stellar-horizon/assets/retratos/brazal-de-acero-c02c8.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-brazal-de-acero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-brazal-de-acero.webp",
       "token": false
     },
     {
@@ -387,9 +387,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/greba-compuesta-cb45b.webp"
+        "systems/stellar-horizon/assets/retratos/greba-compuesta-cb45b.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-greba-compuesta.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-greba-compuesta.webp",
       "token": false
     },
     {
@@ -397,9 +397,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/botas-de-expedicion-de750.webp"
+        "systems/stellar-horizon/assets/retratos/botas-de-expedicion-de750.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-botas-de-expedicion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-botas-de-expedicion.webp",
       "token": false
     },
     {
@@ -407,9 +407,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/traje-ambiental-sellado-1069f.webp"
+        "systems/stellar-horizon/assets/retratos/traje-ambiental-sellado-1069f.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-traje-ambiental-sellado.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-traje-ambiental-sellado.webp",
       "token": false
     },
     {
@@ -417,9 +417,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/abrigo-polar-09533.webp"
+        "systems/stellar-horizon/assets/retratos/abrigo-polar-09533.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-abrigo-polar.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-abrigo-polar.webp",
       "token": false
     },
     {
@@ -427,9 +427,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/escudo-de-madera-be394.webp"
+        "systems/stellar-horizon/assets/retratos/escudo-de-madera-be394.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-escudo-de-madera.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-escudo-de-madera.webp",
       "token": false
     },
     {
@@ -437,9 +437,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/escudo-compuesto-9ad38.webp"
+        "systems/stellar-horizon/assets/retratos/escudo-compuesto-9ad38.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-escudo-compuesto.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-escudo-compuesto.webp",
       "token": false
     },
     {
@@ -447,9 +447,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-c3e5343bb8ca365c.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-c3e5343bb8ca365c.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-capucha-de-viajero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-capucha-de-viajero.webp",
       "token": false
     },
     {
@@ -457,9 +457,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-f53d7aeb47efa31f.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-f53d7aeb47efa31f.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-mascara-de-exploracion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-mascara-de-exploracion.webp",
       "token": false
     },
     {
@@ -467,9 +467,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-1e0e9867990944ac.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-1e0e9867990944ac.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-yelmo-de-guardia.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-yelmo-de-guardia.webp",
       "token": false
     },
     {
@@ -477,9 +477,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-fa44079b91b92c07.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-fa44079b91b92c07.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-chaqueta-de-fibra-lunar.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-chaqueta-de-fibra-lunar.webp",
       "token": false
     },
     {
@@ -487,9 +487,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-77bd590d832838cb.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-77bd590d832838cb.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-coraza-de-titanio.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-coraza-de-titanio.webp",
       "token": false
     },
     {
@@ -497,9 +497,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-1a1110471ed60e07.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-1a1110471ed60e07.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-chaleco-de-placa-liviana.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-chaleco-de-placa-liviana.webp",
       "token": false
     },
     {
@@ -507,9 +507,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-a6be5506e337e1fa.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-a6be5506e337e1fa.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-brazal-de-cuero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-brazal-de-cuero.webp",
       "token": false
     },
     {
@@ -517,9 +517,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-1bee41d89a2b1927.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-1bee41d89a2b1927.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-brazal-de-fibra-ceramica.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-brazal-de-fibra-ceramica.webp",
       "token": false
     },
     {
@@ -527,9 +527,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-ac7850e935d2382c.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-ac7850e935d2382c.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-guantes-de-trabajo-reforzados.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-guantes-de-trabajo-reforzados.webp",
       "token": false
     },
     {
@@ -537,9 +537,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-105e2cd362fa6a00.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-105e2cd362fa6a00.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-guante-aislante-de-tormenta.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-guante-aislante-de-tormenta.webp",
       "token": false
     },
     {
@@ -547,9 +547,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-9d42e1c06a21ce43.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-9d42e1c06a21ce43.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-faja-de-viaje.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-faja-de-viaje.webp",
       "token": false
     },
     {
@@ -557,9 +557,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-45e813bb0e656e8e.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-45e813bb0e656e8e.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-cinturon-de-placas.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-cinturon-de-placas.webp",
       "token": false
     },
     {
@@ -567,9 +567,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-f9627e1b86409888.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-f9627e1b86409888.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-pantalon-de-exploracion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-pantalon-de-exploracion.webp",
       "token": false
     },
     {
@@ -577,9 +577,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-46abec7cc7ad0fc9.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-46abec7cc7ad0fc9.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-grebas-de-titanio.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-grebas-de-titanio.webp",
       "token": false
     },
     {
@@ -587,9 +587,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-d88fde9275e7adb6.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-d88fde9275e7adb6.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-botas-de-tundra.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-botas-de-tundra.webp",
       "token": false
     },
     {
@@ -597,9 +597,9 @@
       "old": [
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-f23ac982bbdc4d6e.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-f23ac982bbdc4d6e.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/armadura-escudo-de-cristal-reforzado.webp",
+      "img": "systems/stellar-horizon/assets/retratos/armadura-escudo-de-cristal-reforzado.webp",
       "token": false
     }
   ]

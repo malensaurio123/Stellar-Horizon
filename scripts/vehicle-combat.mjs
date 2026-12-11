@@ -1,6 +1,6 @@
 // Capítulo IX: acciones rápidas, presupuesto por ronda y amenazas vinculadas.
 import {vehicleRecordList,vehicleStats,vehiclePilot,readyStation,combined,operationStation,stationStatus} from './vehicles.mjs?v=050';
-export const ID='horizonte-estelar';
+export const ID='stellar-horizon';
 export const QUICK=[['Evasión','fa-person-running','Piloto'],['Maniobra precisa','fa-arrows-turn-right','Piloto'],['Conducción adversa','fa-road','Piloto'],['Detección / fijación','fa-crosshairs','Sensores'],['Tracción','fa-gears','Piloto']];
 export function quickOperations(s){return QUICK.map(([kind,icon,role],i)=>{const id='quick-'+i,config=s.details?.vehicleProfile?.quickConfig?.[id]??{};const w={id,name:kind,kind,station:config.station??'',precision:0,resource:'Ninguno',cost:0,lock:'No',range:'Según entorno',defaultDC:Number.isInteger(config.dc)?config.dc:14};const st=operationStation(s,w);return {...w,icon,role,stationId:st?.id??'',stationName:st?.name??'',status:stationStatus(st),ready:readyStation(st),operator:st?.operator??'Sin operador',base:st?operationBase(s,w,st):0};});}
 export function operationBase(s,w,st){const v=vehicleStats(s);const pair=({'Ataque manual':[st.des,w.precision],'Ataque asistido':[st.int,w.precision],'Evasión':[st.agi,v.MAN],'Maniobra precisa':[st.des,v.MAN],'Conducción adversa':[st.des,v.EST],'Detección / fijación':[st.int,v.SEN],'Intercepción':[st.int,w.precision],'Tracción':[st.ast,v.POT]})[w.kind]??[st.int,v.EST];return combined(...pair);}

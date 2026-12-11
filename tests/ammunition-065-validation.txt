@@ -7,8 +7,8 @@ ok 1 - tests/affinities-042.test.mjs
   type: 'test'
   ...
 # Error: No hay munición compatible que lleves encima.
-#     at Object.combatAction (file:///mnt/data/he159/horizonte-estelar/scripts/sheets.mjs:210:160)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/ammunition-065.test.mjs:22:351
+#     at Object.combatAction (file:///mnt/data/he159/stellar-horizon/scripts/sheets.mjs:210:160)
+#     at file:///mnt/data/he159/stellar-horizon/tests/ammunition-065.test.mjs:22:351
 # OK: catálogo, apilamiento, configuración, daño y efecto, cancelación, consumo, celdas, contenedores y mejoras.
 # Subtest: tests/ammunition-065.test.mjs
 ok 2 - tests/ammunition-065.test.mjs
@@ -38,7 +38,7 @@ ok 4 - tests/armors-054.test.mjs
 # + '3d8 + 4 - 2'
 # - '3d8 + 4 + (-2)'
 #            ^
-#     at file:///mnt/data/he159/horizonte-estelar/tests/avatar-013.test.mjs:24:160 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/avatar-013.test.mjs:24:160 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '3d8 + 4 - 2',
@@ -51,7 +51,7 @@ not ok 5 - tests/avatar-013.test.mjs
   ---
   duration_ms: 90.096711
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/avatar-013.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/avatar-013.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -70,13 +70,13 @@ ok 6 - tests/avatar-014.test.mjs
 #     triggerUncaughtException(
 #     ^
 # AssertionError [ERR_ASSERTION]: The input did not match the regular expression /test.webp/. Input:
-# '<div class="he-choice"><label>Escoge raza<select name="choice"><option value="">— Elegir raza —</option><option value="Compendium.horizonte-estelar.razas.Item.abc" >Avarin</option></select></label><div data-he-preview><div class="he-choice-empty"><p>Selecciona una opción para ver su retrato, descripción y rasgos principales.</p></div></div></div>'
-#     at Object.wait (file:///mnt/data/he159/horizonte-estelar/tests/avatar-017.test.mjs:23:43)
-#     at pickIdentity (file:///mnt/data/he159/horizonte-estelar/scripts/identity.mjs:27:33)
-#     at async file:///mnt/data/he159/horizonte-estelar/tests/avatar-017.test.mjs:23:181 {
+# '<div class="he-choice"><label>Escoge raza<select name="choice"><option value="">— Elegir raza —</option><option value="Compendium.stellar-horizon.razas.Item.abc" >Avarin</option></select></label><div data-he-preview><div class="he-choice-empty"><p>Selecciona una opción para ver su retrato, descripción y rasgos principales.</p></div></div></div>'
+#     at Object.wait (file:///mnt/data/he159/stellar-horizon/tests/avatar-017.test.mjs:23:43)
+#     at pickIdentity (file:///mnt/data/he159/stellar-horizon/scripts/identity.mjs:27:33)
+#     at async file:///mnt/data/he159/stellar-horizon/tests/avatar-017.test.mjs:23:181 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
-#   actual: '<div class="he-choice"><label>Escoge raza<select name="choice"><option value="">— Elegir raza —</option><option value="Compendium.horizonte-estelar.razas.Item.abc" >Avarin</option></select></label><div data-he-preview><div class="he-choice-empty"><p>Selecciona una opción para ver su retrato, descripción y rasgos principales.</p></div></div></div>',
+#   actual: '<div class="he-choice"><label>Escoge raza<select name="choice"><option value="">— Elegir raza —</option><option value="Compendium.stellar-horizon.razas.Item.abc" >Avarin</option></select></label><div data-he-preview><div class="he-choice-empty"><p>Selecciona una opción para ver su retrato, descripción y rasgos principales.</p></div></div></div>',
 #   expected: /test.webp/,
 #   operator: 'match'
 # }
@@ -86,7 +86,7 @@ not ok 7 - tests/avatar-017.test.mjs
   ---
   duration_ms: 39.713253
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/avatar-017.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/avatar-017.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -126,7 +126,7 @@ ok 11 - tests/cartridges-055.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.10'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/chat-020.test.mjs:9:94
+#     at file:///mnt/data/he159/stellar-horizon/tests/chat-020.test.mjs:9:94
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
@@ -142,7 +142,7 @@ not ok 12 - tests/chat-020.test.mjs
   ---
   duration_ms: 48.690823
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/chat-020.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/chat-020.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -165,7 +165,7 @@ not ok 12 - tests/chat-020.test.mjs
 #     weights: [
 #       70,
 #       20,
-#     at file:///mnt/data/he159/horizonte-estelar/tests/combat-022.test.mjs:12:78
+#     at file:///mnt/data/he159/stellar-horizon/tests/combat-022.test.mjs:12:78
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
@@ -181,14 +181,14 @@ not ok 13 - tests/combat-022.test.mjs
   ---
   duration_ms: 61.280961
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/combat-022.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/combat-022.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
   error: 'test failed'
   code: 'ERR_TEST_FAILURE'
   ...
-# file:///mnt/data/he159/horizonte-estelar/tests/combat-023.test.mjs:3
+# file:///mnt/data/he159/stellar-horizon/tests/combat-023.test.mjs:3
 # import {WEIGHTS,activeMethod,activeHTML,defenseMargin,defenseProfile,weaponProfile,profileValue,combatRows,validateProfile,combatParams,traitChoices,profileHTML,profileFromForm,combatDialogHTML} from '../scripts/combat.mjs';
 #                              ^^^^^^^^^^
 # SyntaxError: The requested module '../scripts/combat.mjs' does not provide an export named 'activeHTML'
@@ -202,7 +202,7 @@ not ok 14 - tests/combat-023.test.mjs
   ---
   duration_ms: 47.834414
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/combat-023.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/combat-023.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -214,7 +214,7 @@ not ok 14 - tests/combat-023.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # 17 !== 16
-#     at file:///mnt/data/he159/horizonte-estelar/tests/combat-024.test.mjs:33:101 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/combat-024.test.mjs:33:101 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: 17,
@@ -227,7 +227,7 @@ not ok 15 - tests/combat-024.test.mjs
   ---
   duration_ms: 94.617681
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/combat-024.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/combat-024.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -239,7 +239,7 @@ not ok 15 - tests/combat-024.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.18'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/combat-025.test.mjs:24:278 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/combat-025.test.mjs:24:278 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -252,7 +252,7 @@ not ok 16 - tests/combat-025.test.mjs
   ---
   duration_ms: 72.941046
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/combat-025.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/combat-025.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -271,7 +271,7 @@ ok 17 - tests/combat-027.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.37'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/compatibility.test.mjs:7:8
+#     at file:///mnt/data/he159/stellar-horizon/tests/compatibility.test.mjs:7:8
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
@@ -287,7 +287,7 @@ not ok 18 - tests/compatibility.test.mjs
   ---
   duration_ms: 45.216094
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/compatibility.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/compatibility.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -347,7 +347,7 @@ ok 24 - tests/creatures-041.test.mjs
 # -   2,
 #     1
 #   ]
-#     at file:///mnt/data/he159/horizonte-estelar/tests/damage-029.test.mjs:6:66
+#     at file:///mnt/data/he159/stellar-horizon/tests/damage-029.test.mjs:6:66
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
@@ -363,7 +363,7 @@ not ok 25 - tests/damage-029.test.mjs
   ---
   duration_ms: 53.961604
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/damage-029.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/damage-029.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -389,7 +389,7 @@ ok 27 - tests/initial-profession-035.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.26'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/inventory-032.test.mjs:16:491 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/inventory-032.test.mjs:16:491 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -402,7 +402,7 @@ not ok 28 - tests/inventory-032.test.mjs
   ---
   duration_ms: 89.691492
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/inventory-032.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/inventory-032.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -414,7 +414,7 @@ not ok 28 - tests/inventory-032.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.28'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/inventory-033-035-regression.test.mjs:16:491 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/inventory-033-035-regression.test.mjs:16:491 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -427,7 +427,7 @@ not ok 29 - tests/inventory-033-035-regression.test.mjs
   ---
   duration_ms: 89.744912
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/inventory-033-035-regression.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/inventory-033-035-regression.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -439,7 +439,7 @@ not ok 29 - tests/inventory-033-035-regression.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.27'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/inventory-033.test.mjs:16:491 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/inventory-033.test.mjs:16:491 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -452,7 +452,7 @@ not ok 30 - tests/inventory-033.test.mjs
   ---
   duration_ms: 72.503447
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/inventory-033.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/inventory-033.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -487,9 +487,9 @@ ok 34 - tests/planets-044.test.mjs
   duration_ms: 84.127659
   type: 'test'
   ...
-# Horizonte Estelar | inventario Error: El personaje real no utiliza protecciones ni cartuchos cinéticos del avatar.
-#     at handleInventoryDrop (file:///mnt/data/he159/horizonte-estelar/scripts/sheets.mjs:715:82)
-#     at async file:///mnt/data/he159/horizonte-estelar/tests/real-040.test.mjs:16:127
+# Stellar Horizon | inventario Error: El personaje real no utiliza protecciones ni cartuchos cinéticos del avatar.
+#     at handleInventoryDrop (file:///mnt/data/he159/stellar-horizon/scripts/sheets.mjs:715:82)
+#     at async file:///mnt/data/he159/stellar-horizon/tests/real-040.test.mjs:16:127
 # OK: ficha real, notas, ocupación, estatus, carga, protecciones excluidas, Vida, XP, regresión del avatar y bloques de plantilla.
 # Subtest: tests/real-040.test.mjs
 ok 35 - tests/real-040.test.mjs
@@ -502,7 +502,7 @@ ok 35 - tests/real-040.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.18'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/resources-026.test.mjs:13:8
+#     at file:///mnt/data/he159/stellar-horizon/tests/resources-026.test.mjs:13:8
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
@@ -518,7 +518,7 @@ not ok 36 - tests/resources-026.test.mjs
   ---
   duration_ms: 64.020447
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/resources-026.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/resources-026.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -539,14 +539,14 @@ ok 38 - tests/target-link-030.test.mjs
   duration_ms: 85.513357
   type: 'test'
   ...
-# file:///mnt/data/he159/horizonte-estelar/scripts/combat.mjs:65
+# file:///mnt/data/he159/stellar-horizon/scripts/combat.mjs:65
 #  const {available,target}=targetFields(aim);const useTarget=!opposed&&!!aim; if(useTarget&&!available)throw Error('Selecciona un objetivo válido antes de atacar.');
 #                                                                                                             ^
 # Error: Selecciona un objetivo válido antes de atacar.
-#     at combatParams (file:///mnt/data/he159/horizonte-estelar/scripts/combat.mjs:65:109)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/targeting-028.test.mjs:8:32
+#     at combatParams (file:///mnt/data/he159/stellar-horizon/scripts/combat.mjs:65:109)
+#     at file:///mnt/data/he159/stellar-horizon/tests/targeting-028.test.mjs:8:32
 #     at Array.map (<anonymous>)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/targeting-028.test.mjs:8:25
+#     at file:///mnt/data/he159/stellar-horizon/tests/targeting-028.test.mjs:8:25
 #     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
 #     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
 #     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
@@ -556,7 +556,7 @@ not ok 39 - tests/targeting-028.test.mjs
   ---
   duration_ms: 82.737475
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/targeting-028.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/targeting-028.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -568,7 +568,7 @@ not ok 39 - tests/targeting-028.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.29'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/technique-036.test.mjs:13:66 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/technique-036.test.mjs:13:66 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -581,7 +581,7 @@ not ok 40 - tests/technique-036.test.mjs
   ---
   duration_ms: 85.42227
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/technique-036.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/technique-036.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -589,15 +589,15 @@ not ok 40 - tests/technique-036.test.mjs
   code: 'ERR_TEST_FAILURE'
   ...
 # Error: Éter insuficiente en Ki.
-#     at techniqueState (file:///mnt/data/he159/horizonte-estelar/scripts/techniques.mjs?v=037:34:29)
-#     at Object.techniqueAction (file:///mnt/data/he159/horizonte-estelar/scripts/sheets.mjs:459:17)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/technique-037.test.mjs:24:23
+#     at techniqueState (file:///mnt/data/he159/stellar-horizon/scripts/techniques.mjs?v=037:34:29)
+#     at Object.techniqueAction (file:///mnt/data/he159/stellar-horizon/scripts/sheets.mjs:459:17)
+#     at file:///mnt/data/he159/stellar-horizon/tests/technique-037.test.mjs:24:23
 # node:internal/modules/run_main:123
 #     triggerUncaughtException(
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.30'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/technique-037.test.mjs:25:8 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/technique-037.test.mjs:25:8 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -610,7 +610,7 @@ not ok 41 - tests/technique-037.test.mjs
   ---
   duration_ms: 91.65895
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/technique-037.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/technique-037.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -618,15 +618,15 @@ not ok 41 - tests/technique-037.test.mjs
   code: 'ERR_TEST_FAILURE'
   ...
 # Error: Éter insuficiente en Ki.
-#     at techniqueState (file:///mnt/data/he159/horizonte-estelar/scripts/techniques.mjs?v=037:34:29)
-#     at Object.techniqueAction (file:///mnt/data/he159/horizonte-estelar/scripts/sheets.mjs:459:17)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/technique-038-regression.test.mjs:24:23
+#     at techniqueState (file:///mnt/data/he159/stellar-horizon/scripts/techniques.mjs?v=037:34:29)
+#     at Object.techniqueAction (file:///mnt/data/he159/stellar-horizon/scripts/sheets.mjs:459:17)
+#     at file:///mnt/data/he159/stellar-horizon/tests/technique-038-regression.test.mjs:24:23
 # node:internal/modules/run_main:123
 #     triggerUncaughtException(
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.31'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/technique-038-regression.test.mjs:25:8 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/technique-038-regression.test.mjs:25:8 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -639,7 +639,7 @@ not ok 42 - tests/technique-038-regression.test.mjs
   ---
   duration_ms: 96.254788
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/technique-038-regression.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/technique-038-regression.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -658,7 +658,7 @@ ok 43 - tests/tools-062.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.28'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/training-033-035-regression.test.mjs:9:66 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/training-033-035-regression.test.mjs:9:66 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -671,7 +671,7 @@ not ok 44 - tests/training-033-035-regression.test.mjs
   ---
   duration_ms: 71.914681
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/training-033-035-regression.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/training-033-035-regression.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -683,7 +683,7 @@ not ok 44 - tests/training-033-035-regression.test.mjs
 #     ^
 # AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 # '0.1.59' !== '0.1.27'
-#     at file:///mnt/data/he159/horizonte-estelar/tests/training-033.test.mjs:9:66 {
+#     at file:///mnt/data/he159/stellar-horizon/tests/training-033.test.mjs:9:66 {
 #   generatedMessage: true,
 #   code: 'ERR_ASSERTION',
 #   actual: '0.1.59',
@@ -696,7 +696,7 @@ not ok 45 - tests/training-033.test.mjs
   ---
   duration_ms: 56.891001
   type: 'test'
-  location: '/mnt/data/he159/horizonte-estelar/tests/training-033.test.mjs:1:1'
+  location: '/mnt/data/he159/stellar-horizon/tests/training-033.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -739,9 +739,9 @@ ok 50 - tests/vehicles-047.test.mjs
   type: 'test'
   ...
 # Error: Munición o carga insuficiente.
-#     at weaponSpend (file:///mnt/data/he159/horizonte-estelar/scripts/weapons.mjs?v=065:11:249)
-#     at Object.combatAction (file:///mnt/data/he159/horizonte-estelar/scripts/sheets.mjs:211:10)
-#     at file:///mnt/data/he159/horizonte-estelar/tests/weapons-053.test.mjs:17:649
+#     at weaponSpend (file:///mnt/data/he159/stellar-horizon/scripts/weapons.mjs?v=065:11:249)
+#     at Object.combatAction (file:///mnt/data/he159/stellar-horizon/scripts/sheets.mjs:211:10)
+#     at file:///mnt/data/he159/stellar-horizon/tests/weapons-053.test.mjs:17:649
 # OK: armas antiguas, configuración nueva, piezas, daño, munición, desgaste, cancelación, chat y registros vacíos.
 # Subtest: tests/weapons-053.test.mjs
 ok 51 - tests/weapons-053.test.mjs

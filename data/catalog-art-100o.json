@@ -4,261 +4,261 @@
       "id": "1d64a1c7c9c2395c",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/carreta-de-viaje-18900.webp"
+        "systems/stellar-horizon/assets/retratos/carreta-de-viaje-18900.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-carreta-de-viaje.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-carreta-de-viaje.webp",
       "token": true
     },
     {
       "id": "fd746d39931637ff",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/bote-de-vela-c3fb8.webp"
+        "systems/stellar-horizon/assets/retratos/bote-de-vela-c3fb8.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-bote-de-vela.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-bote-de-vela.webp",
       "token": true
     },
     {
       "id": "37b5f9e4b652ea15",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/motociclo-de-frontera-1e053.webp"
+        "systems/stellar-horizon/assets/retratos/motociclo-de-frontera-1e053.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-motociclo-de-frontera.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-motociclo-de-frontera.webp",
       "token": true
     },
     {
       "id": "419c93dd72bcdb1a",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/transporte-terrestre-ashlarot-t-4-400c2.webp"
+        "systems/stellar-horizon/assets/retratos/transporte-terrestre-ashlarot-t-4-400c2.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-transporte-terrestre-ashlarot-t-4.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-transporte-terrestre-ashlarot-t-4.webp",
       "token": true
     },
     {
       "id": "50a0463141bd7f7a",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/aerodeslizador-nimbo-d3a89.webp"
+        "systems/stellar-horizon/assets/retratos/aerodeslizador-nimbo-d3a89.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-aerodeslizador-nimbo.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-aerodeslizador-nimbo.webp",
       "token": true
     },
     {
       "id": "61380e43d96d13a2",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/aeronave-alcion-bd84f.webp"
+        "systems/stellar-horizon/assets/retratos/aeronave-alcion-bd84f.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-aeronave-alcion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-aeronave-alcion.webp",
       "token": true
     },
     {
       "id": "86e810101372ea0f",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/caza-lince-orbital-abff7.webp"
+        "systems/stellar-horizon/assets/retratos/caza-lince-orbital-abff7.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-caza-lince-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-caza-lince-orbital.webp",
       "token": true
     },
     {
       "id": "db13526912d42d94",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/carguero-mercurio-cdbda.webp"
+        "systems/stellar-horizon/assets/retratos/carguero-mercurio-cdbda.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-carguero-mercurio.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-carguero-mercurio.webp",
       "token": true
     },
     {
       "id": "3723f371d69b6053",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/lanzadera-medica-selene-8293c.webp"
+        "systems/stellar-horizon/assets/retratos/lanzadera-medica-selene-8293c.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-lanzadera-medica-selene.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-lanzadera-medica-selene.webp",
       "token": true
     },
     {
       "id": "32f69ecd97d4d352",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/submarino-coral-abc27.webp"
+        "systems/stellar-horizon/assets/retratos/submarino-coral-abc27.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-submarino-coral.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-submarino-coral.webp",
       "token": true
     },
     {
       "id": "04a4d2c253bfd3d7",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/crucero-de-frontera-bastion-88871.webp"
+        "systems/stellar-horizon/assets/retratos/crucero-de-frontera-bastion-88871.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-crucero-de-frontera-bastion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-crucero-de-frontera-bastion.webp",
       "token": true
     },
     {
       "id": "bb57e58fb219badd",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-bb57e58fb219badd.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-bb57e58fb219badd.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-carreta-de-carga.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-carreta-de-carga.webp",
       "token": true
     },
     {
       "id": "d85d13d5428056d2",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-d85d13d5428056d2.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-d85d13d5428056d2.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-trineo-polar.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-trineo-polar.webp",
       "token": true
     },
     {
       "id": "ce350b4da545b1ae",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-ce350b4da545b1ae.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-ce350b4da545b1ae.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-balsa-de-rio.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-balsa-de-rio.webp",
       "token": true
     },
     {
       "id": "e6985f406f27cd6c",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-e6985f406f27cd6c.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-e6985f406f27cd6c.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-catamaran-de-costa.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-catamaran-de-costa.webp",
       "token": true
     },
     {
       "id": "3e879340fc931554",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-3e879340fc931554.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-3e879340fc931554.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-submarino-de-muestras.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-submarino-de-muestras.webp",
       "token": true
     },
     {
       "id": "bcaca89e11961ee9",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-bcaca89e11961ee9.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-bcaca89e11961ee9.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-rover-de-frontera.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-rover-de-frontera.webp",
       "token": true
     },
     {
       "id": "d6c68dc2060b7a61",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-d6c68dc2060b7a61.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-d6c68dc2060b7a61.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-camion-de-suministros.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-camion-de-suministros.webp",
       "token": true
     },
     {
       "id": "9f87e33df2dd5781",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-9f87e33df2dd5781.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-9f87e33df2dd5781.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-ambulancia-de-colonia.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-ambulancia-de-colonia.webp",
       "token": true
     },
     {
       "id": "015416ecdec35eb8",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-015416ecdec35eb8.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-015416ecdec35eb8.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-vehiculo-de-mantenimiento.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-vehiculo-de-mantenimiento.webp",
       "token": true
     },
     {
       "id": "96e1f1a36b50d219",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-96e1f1a36b50d219.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-96e1f1a36b50d219.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-aerodeslizador-de-rescate.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-aerodeslizador-de-rescate.webp",
       "token": true
     },
     {
       "id": "ba08f6f8eef758cf",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-ba08f6f8eef758cf.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-ba08f6f8eef758cf.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-plataforma-de-carga-nexo.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-plataforma-de-carga-nexo.webp",
       "token": true
     },
     {
       "id": "714dd152cdc5b7aa",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-714dd152cdc5b7aa.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-714dd152cdc5b7aa.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-planeador-de-montana.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-planeador-de-montana.webp",
       "token": true
     },
     {
       "id": "059141b875b23b61",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-059141b875b23b61.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-059141b875b23b61.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-avion-cartografico.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-avion-cartografico.webp",
       "token": true
     },
     {
       "id": "2f25741e4f7cf993",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-2f25741e4f7cf993.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-2f25741e4f7cf993.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-lanzadera-de-estacion.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-lanzadera-de-estacion.webp",
       "token": true
     },
     {
       "id": "7f89409b7eddf78d",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-7f89409b7eddf78d.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-7f89409b7eddf78d.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-transporte-de-colonos.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-transporte-de-colonos.webp",
       "token": true
     },
     {
       "id": "24cc2b197e9ea3a5",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-24cc2b197e9ea3a5.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-24cc2b197e9ea3a5.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-nave-laboratorio.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-nave-laboratorio.webp",
       "token": true
     },
     {
       "id": "96f879fe36b11d52",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-96f879fe36b11d52.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-96f879fe36b11d52.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-nave-de-salvamento.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-nave-de-salvamento.webp",
       "token": true
     },
     {
       "id": "867d9514a9bacd48",
       "old": [
         "icons/svg/mystery-man.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-867d9514a9bacd48.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-867d9514a9bacd48.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/vehiculo-carguero-de-minerales.webp",
+      "img": "systems/stellar-horizon/assets/retratos/vehiculo-carguero-de-minerales.webp",
       "token": true
     }
   ]

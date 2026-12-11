@@ -7,10 +7,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/nethyra-iv-c30a0.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-nethyra-iv.webp"
+        "systems/stellar-horizon/assets/retratos/nethyra-iv-c30a0.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-nethyra-iv.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-nethyra-iv-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-nethyra-iv-orbital.webp",
       "token": false
     },
     {
@@ -20,10 +20,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/crysal-i-d956e.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-crysal-i.webp"
+        "systems/stellar-horizon/assets/retratos/crysal-i-d956e.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-crysal-i.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-crysal-i-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-crysal-i-orbital.webp",
       "token": false
     },
     {
@@ -33,10 +33,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/arenis-bbcc1.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-arenis.webp"
+        "systems/stellar-horizon/assets/retratos/arenis-bbcc1.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-arenis.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-arenis-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-arenis-orbital.webp",
       "token": false
     },
     {
@@ -46,10 +46,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-1d16837d87be470d.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-elaris.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-1d16837d87be470d.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-elaris.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-elaris-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-elaris-orbital.webp",
       "token": false
     },
     {
@@ -59,10 +59,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-564e52968f7480e3.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-marea-nacarada.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-564e52968f7480e3.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-marea-nacarada.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-marea-nacarada-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-marea-nacarada-orbital.webp",
       "token": false
     },
     {
@@ -72,10 +72,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-da45ffe842c5027b.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-vulkar.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-da45ffe842c5027b.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-vulkar.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-vulkar-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-vulkar-orbital.webp",
       "token": false
     },
     {
@@ -85,10 +85,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-607d8e35b2bb6e74.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-nimbo.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-607d8e35b2bb6e74.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-nimbo.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-nimbo-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-nimbo-orbital.webp",
       "token": false
     },
     {
@@ -98,10 +98,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-be8275d062c023b7.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-auralis.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-be8275d062c023b7.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-auralis.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-auralis-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-auralis-orbital.webp",
       "token": false
     },
     {
@@ -111,10 +111,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-ef5e9360095b773b.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-veloria.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-ef5e9360095b773b.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-veloria.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-veloria-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-veloria-orbital.webp",
       "token": false
     },
     {
@@ -124,10 +124,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-0ccd7bf1013a535e.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-orren.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-0ccd7bf1013a535e.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-orren.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-orren-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-orren-orbital.webp",
       "token": false
     },
     {
@@ -137,10 +137,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-acb7fe6394648a12.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-lumen-prime.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-acb7fe6394648a12.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-lumen-prime.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-lumen-prime-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-lumen-prime-orbital.webp",
       "token": false
     },
     {
@@ -150,10 +150,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-46dbfe113602a379.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-silva-nox.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-46dbfe113602a379.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-silva-nox.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-silva-nox-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-silva-nox-orbital.webp",
       "token": false
     },
     {
@@ -163,10 +163,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-8868d93d376a0177.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-kharum.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-8868d93d376a0177.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-kharum.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-kharum-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-kharum-orbital.webp",
       "token": false
     },
     {
@@ -176,10 +176,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-10457d74778de8e3.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-thalassa.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-10457d74778de8e3.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-thalassa.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-thalassa-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-thalassa-orbital.webp",
       "token": false
     },
     {
@@ -189,10 +189,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-fcdedaf796efbed9.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-veyra.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-fcdedaf796efbed9.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-veyra.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-veyra-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-veyra-orbital.webp",
       "token": false
     },
     {
@@ -202,10 +202,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-a4b96a5fad18609a.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-solmere.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-a4b96a5fad18609a.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-solmere.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-solmere-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-solmere-orbital.webp",
       "token": false
     },
     {
@@ -215,10 +215,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-4131912eb4ff0a5b.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-iskren.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-4131912eb4ff0a5b.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-iskren.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-iskren-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-iskren-orbital.webp",
       "token": false
     },
     {
@@ -228,10 +228,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-4e00890426c516b7.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-arborea.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-4e00890426c516b7.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-arborea.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-arborea-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-arborea-orbital.webp",
       "token": false
     },
     {
@@ -241,10 +241,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-a3e0526b57aa5de7.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-drael.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-a3e0526b57aa5de7.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-drael.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-drael-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-drael-orbital.webp",
       "token": false
     },
     {
@@ -254,10 +254,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-eb68094b65e0be43.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-sereph.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-eb68094b65e0be43.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-sereph.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-sereph-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-sereph-orbital.webp",
       "token": false
     },
     {
@@ -267,10 +267,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-fc0d845c372104ef.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-caelum.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-fc0d845c372104ef.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-caelum.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-caelum-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-caelum-orbital.webp",
       "token": false
     },
     {
@@ -280,10 +280,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-6ef75f21ccbdbc5e.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-oryna.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-6ef75f21ccbdbc5e.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-oryna.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-oryna-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-oryna-orbital.webp",
       "token": false
     },
     {
@@ -293,10 +293,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-832cffa73ea332db.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-lythara.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-832cffa73ea332db.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-lythara.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-lythara-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-lythara-orbital.webp",
       "token": false
     },
     {
@@ -306,10 +306,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-11bf1eaee53542c8.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-marisma-de-keth.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-11bf1eaee53542c8.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-marisma-de-keth.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-marisma-de-keth-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-marisma-de-keth-orbital.webp",
       "token": false
     },
     {
@@ -319,10 +319,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-a9396fe6f04e6ba2.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-asterion.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-a9396fe6f04e6ba2.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-asterion.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-asterion-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-asterion-orbital.webp",
       "token": false
     },
     {
@@ -332,10 +332,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-4dd8f0dfb3a91a1f.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-rhyza.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-4dd8f0dfb3a91a1f.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-rhyza.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-rhyza-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-rhyza-orbital.webp",
       "token": false
     },
     {
@@ -345,10 +345,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-b766de3feba18796.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-zhaur.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-b766de3feba18796.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-zhaur.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-zhaur-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-zhaur-orbital.webp",
       "token": false
     },
     {
@@ -358,10 +358,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-b6d60b6adc9ab35c.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-varkhel.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-b6d60b6adc9ab35c.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-varkhel.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-varkhel-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-varkhel-orbital.webp",
       "token": false
     },
     {
@@ -371,10 +371,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-01010bfb6a288050.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-qora.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-01010bfb6a288050.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-qora.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-qora-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-qora-orbital.webp",
       "token": false
     },
     {
@@ -384,10 +384,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-41886fabe55a885d.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-myral.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-41886fabe55a885d.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-myral.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-myral-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-myral-orbital.webp",
       "token": false
     },
     {
@@ -397,10 +397,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-eb105ec39decba5c.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-tzeris.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-eb105ec39decba5c.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-tzeris.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-tzeris-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-tzeris-orbital.webp",
       "token": false
     },
     {
@@ -410,10 +410,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-2e6b671824b36f23.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-oshala.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-2e6b671824b36f23.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-oshala.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-oshala-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-oshala-orbital.webp",
       "token": false
     },
     {
@@ -423,10 +423,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-e0a62d34d4874d31.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-nethrava-secundus.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-e0a62d34d4874d31.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-nethrava-secundus.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-nethrava-secundus-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-nethrava-secundus-orbital.webp",
       "token": false
     },
     {
@@ -436,10 +436,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-bb8bd7196d850cd1.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-yssora.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-bb8bd7196d850cd1.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-yssora.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-yssora-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-yssora-orbital.webp",
       "token": false
     },
     {
@@ -449,10 +449,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-b7b5573ca251760a.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-eryndra.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-b7b5573ca251760a.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-eryndra.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-eryndra-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-eryndra-orbital.webp",
       "token": false
     },
     {
@@ -462,10 +462,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-fe518d07d85f1285.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-velkora.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-fe518d07d85f1285.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-velkora.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-velkora-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-velkora-orbital.webp",
       "token": false
     },
     {
@@ -475,10 +475,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-59300a18521b0ada.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-arqessa.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-59300a18521b0ada.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-arqessa.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-arqessa-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-arqessa-orbital.webp",
       "token": false
     },
     {
@@ -488,10 +488,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-c5a7501dba766a5d.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-xerish-arcadia.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-c5a7501dba766a5d.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-xerish-arcadia.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-xerish-arcadia-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-xerish-arcadia-orbital.webp",
       "token": false
     },
     {
@@ -501,10 +501,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-e2a2939d6123a0f2.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-borealis-delta.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-e2a2939d6123a0f2.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-borealis-delta.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-borealis-delta-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-borealis-delta-orbital.webp",
       "token": false
     },
     {
@@ -514,10 +514,10 @@
         "icons/svg/item-bag.svg",
         "icons/svg/mystery-man.svg",
         "icons/svg/planet.svg",
-        "systems/horizonte-estelar/assets/retratos/catalogo-acfed211bb31b2db.webp",
-        "systems/horizonte-estelar/assets/retratos/planeta-lago-de-ilus.webp"
+        "systems/stellar-horizon/assets/retratos/catalogo-acfed211bb31b2db.webp",
+        "systems/stellar-horizon/assets/retratos/planeta-lago-de-ilus.webp"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/planeta-lago-de-ilus-orbital.webp",
+      "img": "systems/stellar-horizon/assets/retratos/planeta-lago-de-ilus-orbital.webp",
       "token": false
     }
   ]

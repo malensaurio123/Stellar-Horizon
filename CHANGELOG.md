@@ -15,7 +15,7 @@
 - Manual de 13 capítulos con guía de uso y atlas.
 - Se conserva el arte original y los identificadores de las entradas no experimentales.
 
-# Historial de cambios — TCD | Horizonte Estelar
+# Historial de cambios — TCD | Stellar Horizon
 
 ---
 
@@ -474,7 +474,7 @@ Pruebas: 1331 combinaciones de atributos y 512 resultados posibles de 3d8, confi
 
 ## Alfa 0.1.10 — Chat y Dice So Nice!
 
-- El resultado holográfico es la única presentación de la tirada en los mensajes de Horizonte Estelar. El bloque nativo queda oculto por CSS, no eliminado.
+- El resultado holográfico es la única presentación de la tirada en los mensajes de Stellar Horizon. El bloque nativo queda oculto por CSS, no eliminado.
 - Se conservan el Roll evaluado, los dados naturales, los metadatos de ChatMessage, la visibilidad nativa y el mecanismo de animación automática de Dice So Nice! (`Roll.toMessage`). No se requiere una llamada adicional a su API ni dependencia obligatoria.
 - Las tiradas normales, ventaja/desventaja, Inspiración y las tiradas derivadas usan la misma ruta.
 - Los mensajes antiguos con la tarjeta del sistema reciben la corrección al renderizarse nuevamente. Las tiradas de Foundry y de otros módulos quedan intactas.

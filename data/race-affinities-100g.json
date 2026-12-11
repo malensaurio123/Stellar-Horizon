@@ -31,11 +31,11 @@
     "fundamentales": "0 / 0 / 0 / 0 / 0 / 0 / 0 / 0. **Especiales:** Sin bonificador racial especial. **Acceso:** PKR.",
     "name": "Humano",
     "oldName": "Humano virtual",
-    "img": "systems/horizonte-estelar/assets/retratos/humano.webp",
+    "img": "systems/stellar-horizon/assets/retratos/humano.webp",
     "oldImages": [
-      "systems/horizonte-estelar/assets/retratos/humano-virtual.webp",
+      "systems/stellar-horizon/assets/retratos/humano-virtual.webp",
       "assets/retratos/humano-virtual.webp",
-      "systems/horizonte-estelar/assets/retratos/humano-virtual-225f1.webp",
+      "systems/stellar-horizon/assets/retratos/humano-virtual-225f1.webp",
       "icons/svg/item-bag.svg",
       "icons/svg/mystery-man.svg"
     ]

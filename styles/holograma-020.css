@@ -1,4 +1,4 @@
-/* Scoped exclusively to Horizonte Estelar document sheets. */
+/* Scoped exclusively to Stellar Horizon document sheets. */
 .he-sheet { --he-bg:#08141e;--he-panel:#102533;--he-line:#28576b;--he-cyan:#77e0f3;--he-text:#d8eaf1;--he-muted:#93b0bf; color-scheme:dark; }
 .he-sheet .window-content {padding:0!important;background:var(--he-bg)!important;color:var(--he-text)!important;overflow:hidden;}
 .he-sheet .window-header{background:#102432;border-bottom:1px solid #39778d;color:var(--he-cyan);}

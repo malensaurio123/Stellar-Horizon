@@ -7,7 +7,7 @@ import {vehicleDamage} from './vehicles.mjs?v=050';
 import {damageMultiplier} from './affinities.mjs?v=042';
 import {damagePlan,mitigationBase,findProtection,SLOT_BY_ZONE,DAMAGE_SLOTS,validDamageFormula} from './damage.mjs?v=054';
 import {escapeHTML as esc} from './identity.mjs?v=025';
-const ID='horizonte-estelar',busy=new Set();
+const ID='stellar-horizon',busy=new Set();
 const status=m=>m.getFlag(ID,'damageResolution');
 const check=m=>m.getFlag(ID,'check');
 const allowed=m=>mayResolveDamage(game.user,m);
@@ -41,7 +41,7 @@ async function resolve(m,panel,cancel=false,multiplier=1){if((!cancel&&(![2,1,.5
  if(status(m))return;const record={...plan,state:'pending',target:t.name,tokenUuid:t.document.uuid,slot,item:item?.name??'',itemId:item?.id??'',by:game.user.id,...resolution,multiplier,baseDamage:roll.total,damage:scaled};await m.setFlag(ID,'damageResolution',record);started=true;
  if(item&&plan.wear)await item.update({'system.durability.value':plan.durabilityAfter});const changes={};if(plan.absorbed)changes['system.kinetic.value']=plan.kineticAfter;if(plan.lifeLost)changes['system.health.value']=plan.lifeAfter;if(Object.keys(changes).length)await a.update(changes);
  await m.setFlag(ID,'damageResolution',{...record,state:'applied'});if(a.sheet?.rendered)await a.sheet.render({force:true});
- }catch(e){console.error('Horizonte Estelar | daño',e);if(started)try{await m.setFlag(ID,'damageResolution',{...status(m),state:'error'});}catch{}ui.notifications.error('No se pudo resolver el daño. '+(started?'Revisa los valores antes de repetir.':e.message));}finally{busy.delete(m.id);sync(panel,m);refreshDamageTargets();}}
+ }catch(e){console.error('Stellar Horizon | daño',e);if(started)try{await m.setFlag(ID,'damageResolution',{...status(m),state:'error'});}catch{}ui.notifications.error('No se pudo resolver el daño. '+(started?'Revisa los valores antes de repetir.':e.message));}finally{busy.delete(m.id);sync(panel,m);refreshDamageTargets();}}
 export function bindDamagePanel(message,root){const panel=root.querySelector('.he-damage-action');if(!panel?.querySelector)return;if(check(message)?.params?.freeAttack){bindFree(message,panel);return;}panel.dataset.heMessage=message.id; if(!panel.dataset.heBound){panel.dataset.heBound='1';for(const btn of panel.querySelectorAll('[data-he-apply-damage]'))btn.addEventListener('click',e=>{e.preventDefault();void resolve(message,panel,false,btn.dataset.heApplyDamage==='auto'?'auto':Number(btn.dataset.heApplyDamage));});panel.querySelector('[data-he-cancel-damage]').addEventListener('click',e=>{e.preventDefault();void resolve(message,panel,true);});panel.querySelector('[data-he-damage-slot]')?.addEventListener('change',()=>sync(panel,message));}sync(panel,message);}
 
 /* Daño libre y resolución por objetivo */
@@ -100,7 +100,7 @@ export async function resolveFreeDamage(m,panel,action,choice=1){
    if(item&&record.wear)await item.update({'system.durability.value':record.durabilityAfter});if(Object.keys(changes).length)await a.update(changes);
    s=openState(m);await saveOpen(m,{...s,results:{...s.results,[key]:{...record,state:'applied'}}});activeKey='';if(a.sheet?.rendered)await a.sheet.render({force:true});
   }
- }catch(e){console.error('Horizonte Estelar | daño',e);if(activeKey)try{const current=openState(m);await saveOpen(m,{...current,results:{...current.results,[activeKey]:{...current.results[activeKey],state:'error'}}});}catch{}ui.notifications.error('No se pudo resolver el daño. '+(activeKey?'Revisa los valores antes de repetir.':e.message));}
+ }catch(e){console.error('Stellar Horizon | daño',e);if(activeKey)try{const current=openState(m);await saveOpen(m,{...current,results:{...current.results,[activeKey]:{...current.results[activeKey],state:'error'}}});}catch{}ui.notifications.error('No se pudo resolver el daño. '+(activeKey?'Revisa los valores antes de repetir.':e.message));}
  finally{busy.delete(m.id);syncFree(panel,m);refreshDamageTargets();}
 }
 function bindFree(m,panel){panel.dataset.heMessage=m.id;if(!panel.dataset.heBound){panel.dataset.heBound='1';panel.querySelector('[data-he-roll-damage]').addEventListener('click',e=>{e.preventDefault();void resolveFreeDamage(m,panel,'roll');});for(const b of panel.querySelectorAll('[data-he-apply-damage]'))b.addEventListener('click',e=>{e.preventDefault();void resolveFreeDamage(m,panel,'apply',b.dataset.heApplyDamage==='auto'?'auto':Number(b.dataset.heApplyDamage));});panel.querySelector('[data-he-cancel-damage]').addEventListener('click',e=>{e.preventDefault();void resolveFreeDamage(m,panel,'cancel');});panel.querySelector('[data-he-damage-slot]')?.addEventListener('change',()=>syncFree(panel,m));}syncFree(panel,m);}

@@ -6,10 +6,10 @@ let seq=0,created=0,opened=0;
 const collection=new Map();collection[Symbol.iterator]=collection.values;
 const actor={uuid:'Actor.test',type:'avatar',documentName:'Actor',isOwner:true,items:collection,system:{attributes:{},access:{}},async createEmbeddedDocuments(type,sources){assert.equal(type,'Item');return sources.map(s=>{created++;const item=mk(s,this);collection.set(item.id,item);return item;});}};
 function mk(s,parent=null){const id=s._id??String(++seq);return {...structuredClone(s),id,documentName:'Item',parent,uuid:parent?`${parent.uuid}.Item.${id}`:s.uuid??`Item.${id}`,system:{durability:{max:0,value:0},...structuredClone(s.system)},sheet:{async render(){opened++;}},getFlag(scope,k){return this.flags?.[scope]?.[k];},async update(c){this.system.equipped=c['system.equipped'];},toObject(){return structuredClone(s);}};}
-const src=mk({name:'Daga',type:'weapon',uuid:'Compendium.horizonte-estelar.armas.Item.daga',_id:'daga',system:{physical:true,equipped:false,details:{propiedades:{Impacto:1,Daño:'1d6'}}}});
+const src=mk({name:'Daga',type:'weapon',uuid:'Compendium.stellar-horizon.armas.Item.daga',_id:'daga',system:{physical:true,equipped:false,details:{propiedades:{Impacto:1,Daño:'1d6'}}}});
 const armor=mk({name:'Escudo',type:'armor',system:{physical:true,equipped:false,blockBonus:2}});
 const technique=mk({name:'Barrera',type:'technique',system:{physical:false}});
-const w=await addCombatItem(actor,'weapon',src);assert.equal(w.system.equipped,true);assert.equal(src.system.equipped,false);assert.equal(w.system.details.propiedades.Impacto,1);assert.equal(w.getFlag('horizonte-estelar','combatSource'),src.uuid);assert.equal(collection.size,1);
+const w=await addCombatItem(actor,'weapon',src);assert.equal(w.system.equipped,true);assert.equal(src.system.equipped,false);assert.equal(w.system.details.propiedades.Impacto,1);assert.equal(w.getFlag('stellar-horizon','combatSource'),src.uuid);assert.equal(collection.size,1);
 assert.equal(await addCombatItem(actor,'weapon',src),w);assert.equal(collection.size,1);
 await w.update({'system.equipped':false});assert.equal(await addCombatItem(actor,'weapon',w),w);assert.equal(w.system.equipped,true);assert.equal(collection.size,1);
 const a=await addCombatItem(actor,'armor',armor);const t=await addCombatItem(actor,'technique',technique);assert.equal(a.system.equipped,true);assert.equal(t.system.physical,false);assert.equal(t.system.equipped,false);assert.equal(combatRows(actor).weapons.length,1);assert.equal(combatRows(actor).armor.length,1);

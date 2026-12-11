@@ -3,7 +3,7 @@
     "_id": "83c544e3bf7a946b",
     "name": "Nethyra IV",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-nethyra-iv-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-nethyra-iv-orbital.webp",
     "system": {
       "description": "Nethyra IV: pantano / humedal, de clima húmedo, lluvias persistentes. Colonias flotantes. Recursos principales: hongos, fibras, enzimas.",
       "attributes": {
@@ -241,7 +241,7 @@
     "_id": "825118e6d22e8d67",
     "name": "Crysal I",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-crysal-i-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-crysal-i-orbital.webp",
     "system": {
       "description": "Crysal I: polar / glaciar / tundra, de clima glacial, auroras estacionales. Ciudades bajo hielo. Recursos principales: crysalita, hielo mineral.",
       "attributes": {
@@ -451,7 +451,7 @@
     "_id": "3caed7d03c43530a",
     "name": "Arenis",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-arenis-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-arenis-orbital.webp",
     "system": {
       "description": "Arenis: desierto cálido, de clima árido, noches frías. Oasis comerciales. Recursos principales: cuarzo, sales.",
       "attributes": {
@@ -661,7 +661,7 @@
     "_id": "1d16837d87be470d",
     "name": "Elaris",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-elaris-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-elaris-orbital.webp",
     "system": {
       "description": "Elaris: bosque / pradera templada, de clima templado, cuatro estaciones. Ciudades forestales. Recursos principales: madera, fibras.",
       "attributes": {
@@ -857,7 +857,7 @@
     "_id": "564e52968f7480e3",
     "name": "Marea Nacarada",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-marea-nacarada-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-marea-nacarada-orbital.webp",
     "system": {
       "description": "Marea Nacarada: oceánico / submarino, de clima marítimo, corrientes cálidas. Puertos flotantes. Recursos principales: algas, perlas.",
       "attributes": {
@@ -1053,7 +1053,7 @@
     "_id": "da45ffe842c5027b",
     "name": "Vulkar",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-vulkar-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-vulkar-orbital.webp",
     "system": {
       "description": "Vulkar: volcánico / geotérmico, de clima calor geotérmico, ceniza. Puestos mineros. Recursos principales: basalto, minerales.",
       "attributes": {
@@ -1249,7 +1249,7 @@
     "_id": "607d8e35b2bb6e74",
     "name": "Nimbo",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-nimbo-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-nimbo-orbital.webp",
     "system": {
       "description": "Nimbo: alta montaña, de clima frío de altura, vientos. Refugios de altura. Recursos principales: cuarzo, aleaciones.",
       "attributes": {
@@ -1445,7 +1445,7 @@
     "_id": "be8275d062c023b7",
     "name": "Auralis",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-auralis-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-auralis-orbital.webp",
     "system": {
       "description": "Auralis: sabana / estepa, de clima lluvia estacional, sequía. Clanes de pastores. Recursos principales: fibras, ganado.",
       "attributes": {
@@ -1641,7 +1641,7 @@
     "_id": "ef5e9360095b773b",
     "name": "Veloria",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-veloria-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-veloria-orbital.webp",
     "system": {
       "description": "Veloria: selva tropical, de clima ecuatorial, monzones. Poblados arbóreos. Recursos principales: resinas, flora medicinal.",
       "attributes": {
@@ -1837,7 +1837,7 @@
     "_id": "0ccd7bf1013a535e",
     "name": "Orren",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-orren-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-orren-orbital.webp",
     "system": {
       "description": "Orren: desierto frío, de clima seco, inviernos largos. Refugios de frontera. Recursos principales: sales, minerales.",
       "attributes": {
@@ -2033,7 +2033,7 @@
     "_id": "acb7fe6394648a12",
     "name": "Lumen Prime",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-lumen-prime-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-lumen-prime-orbital.webp",
     "system": {
       "description": "Lumen Prime: urbano / artificial, de clima climatización sectorial. Metrópolis orbital. Recursos principales: componentes, energía.",
       "attributes": {
@@ -2229,7 +2229,7 @@
     "_id": "46dbfe113602a379",
     "name": "Silva Nox",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-silva-nox-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-silva-nox-orbital.webp",
     "system": {
       "description": "Silva Nox: bosque / pradera templada, de clima templado, penumbra constante. Santuarios forestales. Recursos principales: hongos, madera.",
       "attributes": {
@@ -2425,7 +2425,7 @@
     "_id": "8868d93d376a0177",
     "name": "Kharum",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-kharum-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-kharum-orbital.webp",
     "system": {
       "description": "Kharum: subterráneo / cavernas, de clima subterráneo, humedad. Ciudades de caverna. Recursos principales: hierro, cristales.",
       "attributes": {
@@ -2621,7 +2621,7 @@
     "_id": "10457d74778de8e3",
     "name": "Thalassa",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-thalassa-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-thalassa-orbital.webp",
     "system": {
       "description": "Thalassa: costero, de clima oceánico, tifones. Ciudades de costa. Recursos principales: peces, sales.",
       "attributes": {
@@ -2817,7 +2817,7 @@
     "_id": "fcdedaf796efbed9",
     "name": "Veyra",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-veyra-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-veyra-orbital.webp",
     "system": {
       "description": "Veyra: extraterrestre / anómalo, de clima éter fluctuante. Observatorios aislados. Recursos principales: astralita, cristales.",
       "attributes": {
@@ -3013,7 +3013,7 @@
     "_id": "a4b96a5fad18609a",
     "name": "Solmere",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-solmere-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-solmere-orbital.webp",
     "system": {
       "description": "Solmere: sabana / estepa, de clima cálido, tormentas secas. Mercados nómadas. Recursos principales: fibras, arcilla.",
       "attributes": {
@@ -3209,7 +3209,7 @@
     "_id": "4131912eb4ff0a5b",
     "name": "Iskren",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-iskren-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-iskren-orbital.webp",
     "system": {
       "description": "Iskren: polar / glaciar / tundra, de clima polar, ciclos de deshielo. Estaciones científicas. Recursos principales: minerales, agua.",
       "attributes": {
@@ -3405,7 +3405,7 @@
     "_id": "4e00890426c516b7",
     "name": "Arborea",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-arborea-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-arborea-orbital.webp",
     "system": {
       "description": "Arborea: selva tropical, de clima húmedo, lluvias breves. Comunidades de copa. Recursos principales: resinas, madera.",
       "attributes": {
@@ -3601,7 +3601,7 @@
     "_id": "a3e0526b57aa5de7",
     "name": "Drael",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-drael-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-drael-orbital.webp",
     "system": {
       "description": "Drael: volcánico / geotérmico, de clima termal, lluvias ácidas. Forjas de frontera. Recursos principales: basalto, metales.",
       "attributes": {
@@ -3797,7 +3797,7 @@
     "_id": "eb68094b65e0be43",
     "name": "Sereph",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-sereph-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-sereph-orbital.webp",
     "system": {
       "description": "Sereph: oceánico / submarino, de clima frío oceánico, hielo flotante. Colonias submarinas. Recursos principales: algas, minerales.",
       "attributes": {
@@ -3993,7 +3993,7 @@
     "_id": "fc0d845c372104ef",
     "name": "Caelum",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-caelum-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-caelum-orbital.webp",
     "system": {
       "description": "Caelum: alta montaña, de clima alpino, estaciones cortas. Monasterios de cima. Recursos principales: cristales, fibras.",
       "attributes": {
@@ -4189,7 +4189,7 @@
     "_id": "6ef75f21ccbdbc5e",
     "name": "Oryna",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-oryna-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-oryna-orbital.webp",
     "system": {
       "description": "Oryna: desierto cálido, de clima cálido, dunas móviles. Caravanas de oasis. Recursos principales: cuarzo, sal.",
       "attributes": {
@@ -4385,7 +4385,7 @@
     "_id": "832cffa73ea332db",
     "name": "Lythara",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-lythara-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-lythara-orbital.webp",
     "system": {
       "description": "Lythara: bosque / pradera templada, de clima lluvias templadas. Ciudades agrarias. Recursos principales: madera, alimentos.",
       "attributes": {
@@ -4581,7 +4581,7 @@
     "_id": "11bf1eaee53542c8",
     "name": "Marisma de Keth",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-marisma-de-keth-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-marisma-de-keth-orbital.webp",
     "system": {
       "description": "Marisma de Keth: pantano / humedal, de clima tropical inundable. Poblados sobre pilotes. Recursos principales: fibras, hongos.",
       "attributes": {
@@ -4777,7 +4777,7 @@
     "_id": "a9396fe6f04e6ba2",
     "name": "Asterion",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-asterion-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-asterion-orbital.webp",
     "system": {
       "description": "Asterion: urbano / artificial, de clima atmósfera regulada. Estación planetaria. Recursos principales: aleaciones, tecnología.",
       "attributes": {
@@ -4973,7 +4973,7 @@
     "_id": "4dd8f0dfb3a91a1f",
     "name": "Rhyza",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-rhyza-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-rhyza-orbital.webp",
     "system": {
       "description": "Rhyza: desierto frío, de clima continental, vientos secos. Minas aisladas. Recursos principales: minerales, sales.",
       "attributes": {
@@ -5169,7 +5169,7 @@
     "_id": "b766de3feba18796",
     "name": "Zhaur",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-zhaur-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-zhaur-orbital.webp",
     "system": {
       "description": "Zhaur: volcánico / geotérmico, de clima calor extremo, ceniza. Colonia de extracción. Recursos principales: metales, obsidiana.",
       "attributes": {
@@ -5365,7 +5365,7 @@
     "_id": "b6d60b6adc9ab35c",
     "name": "Varkhel",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-varkhel-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-varkhel-orbital.webp",
     "system": {
       "description": "Varkhel: extraterrestre / anómalo, de clima gravedad variable. Puestos científicos. Recursos principales: aleación gravitónica.",
       "attributes": {
@@ -5547,7 +5547,7 @@
     "_id": "01010bfb6a288050",
     "name": "Qora",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-qora-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-qora-orbital.webp",
     "system": {
       "description": "Qora: sabana / estepa, de clima semiárido, estaciones húmedas. Federaciones tribales. Recursos principales: fibras, agua.",
       "attributes": {
@@ -5743,7 +5743,7 @@
     "_id": "41886fabe55a885d",
     "name": "Myral",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-myral-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-myral-orbital.webp",
     "system": {
       "description": "Myral: selva tropical, de clima húmedo, dos monzones. Ciudades ribereñas. Recursos principales: frutos, resinas.",
       "attributes": {
@@ -5939,7 +5939,7 @@
     "_id": "eb105ec39decba5c",
     "name": "Tzeris",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-tzeris-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-tzeris-orbital.webp",
     "system": {
       "description": "Tzeris: subterráneo / cavernas, de clima oscuro, temperatura estable. Ciudades bajo roca. Recursos principales: cristales, minerales.",
       "attributes": {
@@ -6135,7 +6135,7 @@
     "_id": "2e6b671824b36f23",
     "name": "Oshala",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-oshala-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-oshala-orbital.webp",
     "system": {
       "description": "Oshala: costero, de clima cálido marítimo, huracanes. Puertos libres. Recursos principales: sal, perlas.",
       "attributes": {
@@ -6331,7 +6331,7 @@
     "_id": "e0a62d34d4874d31",
     "name": "Nethrava Secundus",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-nethrava-secundus-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-nethrava-secundus-orbital.webp",
     "system": {
       "description": "Nethrava Secundus: pantano / humedal, de clima húmedo, niebla fría. Estaciones de vigilancia. Recursos principales: hongos, enzimas.",
       "attributes": {
@@ -6527,7 +6527,7 @@
     "_id": "bb8bd7196d850cd1",
     "name": "Yssora",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-yssora-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-yssora-orbital.webp",
     "system": {
       "description": "Yssora: polar / glaciar / tundra, de clima glacial, noche prolongada. Refugios aislados. Recursos principales: hielo, minerales.",
       "attributes": {
@@ -6723,7 +6723,7 @@
     "_id": "b7b5573ca251760a",
     "name": "Eryndra",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-eryndra-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-eryndra-orbital.webp",
     "system": {
       "description": "Eryndra: extraterrestre / anómalo, de clima tormentas de éter. Ruinas de origen desconocido. Recursos principales: astralita, minerales.",
       "attributes": {
@@ -6892,7 +6892,7 @@
     "_id": "fe518d07d85f1285",
     "name": "Velkora",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-velkora-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-velkora-orbital.webp",
     "system": {
       "description": "Velkora: desierto cálido, de clima árido, radiación intensa. Puestos bajo roca. Recursos principales: cristales, metales.",
       "attributes": {
@@ -7088,7 +7088,7 @@
     "_id": "59300a18521b0ada",
     "name": "Arqessa",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-arqessa-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-arqessa-orbital.webp",
     "system": {
       "description": "Arqessa: oceánico / submarino, de clima mar abierto, estaciones húmedas. Ciudades flotantes. Recursos principales: algas, sales.",
       "attributes": {
@@ -7284,7 +7284,7 @@
     "_id": "c5a7501dba766a5d",
     "name": "Xerish Arcadia",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-xerish-arcadia-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-xerish-arcadia-orbital.webp",
     "system": {
       "description": "Xerish Arcadia: urbano / artificial, de clima templado regulado. Distritos diplomáticos. Recursos principales: tecnología, servicios.",
       "attributes": {
@@ -7480,7 +7480,7 @@
     "_id": "e2a2939d6123a0f2",
     "name": "Borealis Delta",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-borealis-delta-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-borealis-delta-orbital.webp",
     "system": {
       "description": "Borealis Delta: polar / glaciar / tundra, de clima frío estacional. Colonias de investigación. Recursos principales: crysalita, fibras.",
       "attributes": {
@@ -7676,7 +7676,7 @@
     "_id": "acfed211bb31b2db",
     "name": "Lago de Ilus",
     "type": "planet",
-    "img": "systems/horizonte-estelar/assets/retratos/planeta-lago-de-ilus-orbital.webp",
+    "img": "systems/stellar-horizon/assets/retratos/planeta-lago-de-ilus-orbital.webp",
     "system": {
       "description": "Lago de Ilus: mixto, de clima templado húmedo. Poblados lacustres. Recursos principales: agua, madera.",
       "attributes": {

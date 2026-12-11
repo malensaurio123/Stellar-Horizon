@@ -13,7 +13,7 @@ assert.equal(professionData(p).training.requirements,'Formación aprobada');asse
 apply(professionChanges(p,'disciplines',{name:'Esgrima gravitacional',professions:'Guerrero y tecnomante'}));
 const id=professionData(p).disciplines.at(-1).id;assert.equal(professionData(p).disciplines.length,11);assert.throws(()=>professionChanges(p,'disciplines',{name:'esgrima'}));
 apply(professionChanges(p,'disciplines',{name:'Esgrima de gravedad'},id));assert.equal(professionData(p).disciplines.at(-1).id,id);
-const doc={type:'aptitude',name:'Dominio',uuid:'Compendium.horizonte-estelar.aptitudes.Item.test'};
+const doc={type:'aptitude',name:'Dominio',uuid:'Compendium.stellar-horizon.aptitudes.Item.test'};
 apply(professionReference(p,doc,{discipline:id,availability:'Opcional',requirements:'DES 3',source:'Maestro'}));
 assert.equal(professionData(p).references[0].disciplineName,'Esgrima de gravedad');assert.equal(professionData(p).disciplines.at(-1).referenceCount,1);
 assert.throws(()=>professionReference(p,doc,{discipline:id,availability:'Opcional'}));assert.throws(()=>professionReference(p,{...doc,type:'weapon'},{discipline:id,availability:'Opcional'}));assert.throws(()=>professionReference(p,doc,{discipline:'no-existe',availability:'Opcional'}));assert.throws(()=>professionRemove(p,'disciplines',id));

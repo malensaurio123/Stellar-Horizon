@@ -1,4 +1,4 @@
-const ID='horizonte-estelar';
+const ID='stellar-horizon';
 
 /* Actualización del compendio de robots */
 export async function migrateRobotCatalog(pack, records, legacy={}){

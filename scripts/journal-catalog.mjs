@@ -1,4 +1,4 @@
-const ID='horizonte-estelar';
+const ID='stellar-horizon';
 /* Actualización de diarios oficiales */
 export function journalChanges(doc, entry){
  const previous=new Map((entry.previous?.pages??[]).map(p=>[p._id,p]));

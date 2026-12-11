@@ -17,7 +17,7 @@
     "name": "trabajos",
     "label": "Jobs and Disciplines Guide",
     "type": "JournalEntry",
-    "count": 27,
+    "count": 31,
     "secret": false
   },
   {
@@ -136,7 +136,7 @@
     "name": "ejemplos",
     "label": "Characters and Contacts",
     "type": "Actor",
-    "count": 3,
+    "count": 30,
     "secret": false
   },
   {

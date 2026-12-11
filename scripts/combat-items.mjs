@@ -1,7 +1,7 @@
 export const COMBAT_ITEM_TYPES=Object.freeze({weapon:'Nueva arma',armor:'Nueva protección',technique:'Nueva técnica'});
 export function checkCombatType(type){if(!Object.hasOwn(COMBAT_ITEM_TYPES,type))throw Error('Sección de combate desconocida.');}
 export function ownItem(actor,item){return !!item&&(item.parent===actor||!!(actor.uuid&&item.parent?.uuid===actor.uuid));}
-function provenance(item){return [item.getFlag?.('horizonte-estelar','combatSource'),item.getFlag?.('core','sourceId'),item._stats?.compendiumSource,item._stats?.duplicateSource,item._source?._stats?.compendiumSource,item._source?._stats?.duplicateSource].filter(Boolean);}
+function provenance(item){return [item.getFlag?.('stellar-horizon','combatSource'),item.getFlag?.('core','sourceId'),item._stats?.compendiumSource,item._stats?.duplicateSource,item._source?._stats?.compendiumSource,item._source?._stats?.duplicateSource].filter(Boolean);}
 export function findCombatItem(actor,item){
  if(ownItem(actor,item))return actor.items.get(item.id)??item;
  return item.uuid?Array.from(actor.items).find(i=>i.type===item.type&&provenance(i).includes(item.uuid)):undefined;
@@ -17,9 +17,9 @@ export async function addCombatItem(actor,type,item=null){
  if(item){
   source=item.toObject();
   for(const k of ['_id','_stats','folder','ownership','sort','pack'])delete source[k];
-  source.flags??={};source.flags['horizonte-estelar']={...source.flags['horizonte-estelar'],combatSource:item.uuid};
+  source.flags??={};source.flags['stellar-horizon']={...source.flags['stellar-horizon'],combatSource:item.uuid};
   // No heredar el estado de identidad de otro actor.
-  for(const k of ['identityKind','identitySource','linkedIdentity'])delete source.flags['horizonte-estelar'][k];
+  for(const k of ['identityKind','identitySource','linkedIdentity'])delete source.flags['stellar-horizon'][k];
  }else source={name:COMBAT_ITEM_TYPES[type],type,system:{description:'',notes:'',quantity:1,details:{}}};
  source.system={...source.system,physical:equip,equipped:equip};
  const [created]=await actor.createEmbeddedDocuments('Item',[source]);

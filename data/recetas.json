@@ -3,7 +3,7 @@
     "_id": "1dcffc93fb611742",
     "name": "Plano de antorcha",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-antorcha.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-antorcha.webp",
     "system": {
       "description": "Proyecto para Antorcha.",
       "quantity": 1,
@@ -83,7 +83,7 @@
     "_id": "78a969ca5343e48c",
     "name": "Plano de vendaje",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-vendaje.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-vendaje.webp",
     "system": {
       "description": "Proyecto para Vendaje limpio.",
       "quantity": 1,
@@ -111,7 +111,7 @@
         "blueprint": {
           "profile": {
             "product": "Vendaje limpio",
-            "productUuid": "Compendium.horizonte-estelar.consumibles.Item.59b8dc3c6d5cb2ba",
+            "productUuid": "Compendium.stellar-horizon.consumibles.Item.59b8dc3c6d5cb2ba",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0–1 tirada; 10 minutos",
@@ -163,7 +163,7 @@
     "_id": "2c2e5e081100a7ed",
     "name": "Plano de espada templada",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-espada-templada.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-espada-templada.webp",
     "system": {
       "description": "Proyecto para Espada de acero templado.",
       "quantity": 1,
@@ -191,7 +191,7 @@
         "blueprint": {
           "profile": {
             "product": "Espada de acero templado",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.2cb4877aacc836ae",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.2cb4877aacc836ae",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "Forja DC16; montaje DC14",
@@ -254,7 +254,7 @@
     "_id": "e35d0ce7292f334f",
     "name": "Plano de cartucho cinético MK-I",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-cartucho-cinetico-mk-i.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-cartucho-cinetico-mk-i.webp",
     "system": {
       "description": "Proyecto para Cartucho cinético MK-I.",
       "quantity": 1,
@@ -282,7 +282,7 @@
         "blueprint": {
           "profile": {
             "product": "Cartucho cinético MK-I",
-            "productUuid": "Compendium.horizonte-estelar.consumibles.Item.f4f93b9e745a4642",
+            "productUuid": "Compendium.stellar-horizon.consumibles.Item.f4f93b9e745a4642",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "Ensamblaje DC16; calibración DC18",
@@ -345,7 +345,7 @@
     "_id": "fd4fe41b331d1b1a",
     "name": "Plano de Nexo XR-7",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-nexo-xr-7.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-nexo-xr-7.webp",
     "system": {
       "description": "Proyecto para Brazalete Nexo XR-7.",
       "quantity": 1,
@@ -373,7 +373,7 @@
         "blueprint": {
           "profile": {
             "product": "Brazalete Nexo XR-7",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.3499c7820aa87040",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.3499c7820aa87040",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "Diseño DC14; ensamblaje DC16; calibración DC18",
@@ -436,7 +436,7 @@
     "_id": "630cd9e82b92cac5",
     "name": "Plano de anillo de flotación",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-anillo-de-flotacion.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-anillo-de-flotacion.webp",
     "system": {
       "description": "Proyecto para Anillo de flotación ligero.",
       "quantity": 1,
@@ -464,7 +464,7 @@
         "blueprint": {
           "profile": {
             "product": "Anillo de flotación ligero",
-            "productUuid": "Compendium.horizonte-estelar.componentes.Item.f890379e83361fda",
+            "productUuid": "Compendium.stellar-horizon.componentes.Item.f890379e83361fda",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "Diseño DC18; montaje DC18; calibración DC22",
@@ -538,7 +538,7 @@
     "_id": "df84f0f9d5f23674",
     "name": "Plano de nave exploradora",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-nave-exploradora.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-nave-exploradora.webp",
     "system": {
       "description": "Proyecto para Exploradora Orión PS-47.",
       "quantity": 1,
@@ -566,7 +566,7 @@
         "blueprint": {
           "profile": {
             "product": "Exploradora Orión PS-47",
-            "productUuid": "Compendium.horizonte-estelar.vehiculos.Actor.e7fb121e333f9492",
+            "productUuid": "Compendium.stellar-horizon.vehiculos.Actor.e7fb121e333f9492",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "Proyecto de ocho etapas; director asigna tiempos y DC",
@@ -640,7 +640,7 @@
     "_id": "3aac058b20444419",
     "name": "Plano de daga de hierro",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-daga-de-hierro.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-daga-de-hierro.webp",
     "system": {
       "description": "Diseño de fabricación de Daga de hierro.",
       "notes": "",
@@ -659,7 +659,7 @@
         "blueprint": {
           "profile": {
             "product": "Daga de hierro",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.b18c98d4091bc082",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.b18c98d4091bc082",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -690,7 +690,7 @@
           "materials": [
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 1,
               "unit": "kg",
               "price": 8,
@@ -699,7 +699,7 @@
             },
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 0.25,
               "unit": "m²",
               "price": 15,
@@ -741,7 +741,7 @@
     "_id": "4821b6338f69959c",
     "name": "Plano de sable de frontera",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-sable-de-frontera.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-sable-de-frontera.webp",
     "system": {
       "description": "Diseño de fabricación de Sable de frontera.",
       "notes": "",
@@ -760,7 +760,7 @@
         "blueprint": {
           "profile": {
             "product": "Sable de frontera",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.14081871f0a83999",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.14081871f0a83999",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -791,7 +791,7 @@
           "materials": [
             {
               "name": "Acero templado",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6dbae798a060f9b6",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6dbae798a060f9b6",
               "quantity": 1,
               "unit": "kg",
               "price": 30,
@@ -800,7 +800,7 @@
             },
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 0.25,
               "unit": "m²",
               "price": 15,
@@ -842,7 +842,7 @@
     "_id": "d4fa97a144265d27",
     "name": "Plano de maza de cuarzo",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-maza-de-cuarzo.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-maza-de-cuarzo.webp",
     "system": {
       "description": "Diseño de fabricación de Maza de cuarzo.",
       "notes": "",
@@ -861,7 +861,7 @@
         "blueprint": {
           "profile": {
             "product": "Maza de cuarzo",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.13b4686811a8667b",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.13b4686811a8667b",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -892,7 +892,7 @@
           "materials": [
             {
               "name": "Cuarzo",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.a604401e3d232f69",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.a604401e3d232f69",
               "quantity": 1,
               "unit": "kg",
               "price": 10,
@@ -901,7 +901,7 @@
             },
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 0.25,
               "unit": "kg",
               "price": 8,
@@ -943,7 +943,7 @@
     "_id": "414cd0ea7cbdf485",
     "name": "Plano de lanza de fresno",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-lanza-de-fresno.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-lanza-de-fresno.webp",
     "system": {
       "description": "Diseño de fabricación de Lanza de fresno.",
       "notes": "",
@@ -962,7 +962,7 @@
         "blueprint": {
           "profile": {
             "product": "Lanza de fresno",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.3f0d334e0c1046cc",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.3f0d334e0c1046cc",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1002,7 +1002,7 @@
             },
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 0.25,
               "unit": "kg",
               "price": 8,
@@ -1044,7 +1044,7 @@
     "_id": "c65db836d1c4a465",
     "name": "Plano de arco corto",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-arco-corto.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-arco-corto.webp",
     "system": {
       "description": "Diseño de fabricación de Arco corto.",
       "notes": "",
@@ -1063,7 +1063,7 @@
         "blueprint": {
           "profile": {
             "product": "Arco corto",
-            "productUuid": "Compendium.horizonte-estelar.armas.Item.2c7d69cea7550d38",
+            "productUuid": "Compendium.stellar-horizon.armas.Item.2c7d69cea7550d38",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1145,7 +1145,7 @@
     "_id": "42c49ead737b6110",
     "name": "Plano de carcaj de viaje",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-carcaj-de-viaje.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-carcaj-de-viaje.webp",
     "system": {
       "description": "Diseño de fabricación de Carcaj de viaje.",
       "notes": "",
@@ -1164,7 +1164,7 @@
         "blueprint": {
           "profile": {
             "product": "Carcaj de viaje",
-            "productUuid": "Compendium.horizonte-estelar.contenedores.Item.72bd965ed2597097",
+            "productUuid": "Compendium.stellar-horizon.contenedores.Item.72bd965ed2597097",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0.5 h",
@@ -1195,7 +1195,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -1235,7 +1235,7 @@
     "_id": "09bcb5c35f0acd9e",
     "name": "Plano de bolso de cintura",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-bolso-de-cintura.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-bolso-de-cintura.webp",
     "system": {
       "description": "Diseño de fabricación de Bolso de cintura.",
       "notes": "",
@@ -1254,7 +1254,7 @@
         "blueprint": {
           "profile": {
             "product": "Bolso de cintura",
-            "productUuid": "Compendium.horizonte-estelar.contenedores.Item.c737ee0e10c67fed",
+            "productUuid": "Compendium.stellar-horizon.contenedores.Item.c737ee0e10c67fed",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0.5 h",
@@ -1285,7 +1285,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -1325,7 +1325,7 @@
     "_id": "44f4a3c60bf86a76",
     "name": "Plano de mochila urbana",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-mochila-urbana.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-mochila-urbana.webp",
     "system": {
       "description": "Diseño de fabricación de Mochila urbana.",
       "notes": "",
@@ -1344,7 +1344,7 @@
         "blueprint": {
           "profile": {
             "product": "Mochila urbana",
-            "productUuid": "Compendium.horizonte-estelar.contenedores.Item.565d07d31e1e933c",
+            "productUuid": "Compendium.stellar-horizon.contenedores.Item.565d07d31e1e933c",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1375,7 +1375,7 @@
           "materials": [
             {
               "name": "Algodón",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.4fbf014fbf654be2",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.4fbf014fbf654be2",
               "quantity": 1,
               "unit": "m²",
               "price": 4,
@@ -1426,7 +1426,7 @@
     "_id": "9de192f3a1b3e1da",
     "name": "Plano de cofre de expedición",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-cofre-de-expedicion.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-cofre-de-expedicion.webp",
     "system": {
       "description": "Diseño de fabricación de Cofre de expedición.",
       "notes": "",
@@ -1445,7 +1445,7 @@
         "blueprint": {
           "profile": {
             "product": "Cofre de expedición",
-            "productUuid": "Compendium.horizonte-estelar.contenedores.Item.5f9394232274a053",
+            "productUuid": "Compendium.stellar-horizon.contenedores.Item.5f9394232274a053",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1485,7 +1485,7 @@
             },
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 0.25,
               "unit": "kg",
               "price": 8,
@@ -1527,7 +1527,7 @@
     "_id": "2616a21e93022647",
     "name": "Plano de casco de acero",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-casco-de-acero.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-casco-de-acero.webp",
     "system": {
       "description": "Diseño de fabricación de Casco de acero.",
       "notes": "",
@@ -1546,7 +1546,7 @@
         "blueprint": {
           "profile": {
             "product": "Casco de acero",
-            "productUuid": "Compendium.horizonte-estelar.armaduras.Item.b280f1e0ecd5e8b4",
+            "productUuid": "Compendium.stellar-horizon.armaduras.Item.b280f1e0ecd5e8b4",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1577,7 +1577,7 @@
           "materials": [
             {
               "name": "Acero templado",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6dbae798a060f9b6",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6dbae798a060f9b6",
               "quantity": 1,
               "unit": "kg",
               "price": 30,
@@ -1586,7 +1586,7 @@
             },
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 0.25,
               "unit": "m²",
               "price": 15,
@@ -1628,7 +1628,7 @@
     "_id": "6c028fdb691e18b9",
     "name": "Plano de cuero reforzado",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-cuero-reforzado.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-cuero-reforzado.webp",
     "system": {
       "description": "Diseño de fabricación de Cuero reforzado.",
       "notes": "",
@@ -1647,7 +1647,7 @@
         "blueprint": {
           "profile": {
             "product": "Cuero reforzado",
-            "productUuid": "Compendium.horizonte-estelar.armaduras.Item.3ee23a886c140d34",
+            "productUuid": "Compendium.stellar-horizon.armaduras.Item.3ee23a886c140d34",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1678,7 +1678,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -1687,7 +1687,7 @@
             },
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 0.25,
               "unit": "kg",
               "price": 8,
@@ -1729,7 +1729,7 @@
     "_id": "84c1aa3e902567ba",
     "name": "Plano de túnica de fibra técnica",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-tunica-de-fibra-tecnica.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-tunica-de-fibra-tecnica.webp",
     "system": {
       "description": "Diseño de fabricación de Túnica de fibra técnica.",
       "notes": "",
@@ -1748,7 +1748,7 @@
         "blueprint": {
           "profile": {
             "product": "Túnica de fibra técnica",
-            "productUuid": "Compendium.horizonte-estelar.armaduras.Item.e1126cdd3ab8b4db",
+            "productUuid": "Compendium.stellar-horizon.armaduras.Item.e1126cdd3ab8b4db",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1788,7 +1788,7 @@
             },
             {
               "name": "Algodón",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.4fbf014fbf654be2",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.4fbf014fbf654be2",
               "quantity": 0.25,
               "unit": "m²",
               "price": 4,
@@ -1830,7 +1830,7 @@
     "_id": "b2345f3905ad7b8e",
     "name": "Plano de guantes de trabajo reforzados",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-guantes-de-trabajo-reforzados.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-guantes-de-trabajo-reforzados.webp",
     "system": {
       "description": "Diseño de fabricación de Guantes de trabajo reforzados.",
       "notes": "",
@@ -1849,7 +1849,7 @@
         "blueprint": {
           "profile": {
             "product": "Guantes de trabajo reforzados",
-            "productUuid": "Compendium.horizonte-estelar.armaduras.Item.ac7850e935d2382c",
+            "productUuid": "Compendium.stellar-horizon.armaduras.Item.ac7850e935d2382c",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0.5 h",
@@ -1880,7 +1880,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -1889,7 +1889,7 @@
             },
             {
               "name": "Algodón",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.4fbf014fbf654be2",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.4fbf014fbf654be2",
               "quantity": 0.25,
               "unit": "m²",
               "price": 4,
@@ -1920,7 +1920,7 @@
     "_id": "ce2d375d9cbdd665",
     "name": "Plano de botas de tundra",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-botas-de-tundra.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-botas-de-tundra.webp",
     "system": {
       "description": "Diseño de fabricación de Botas de tundra.",
       "notes": "",
@@ -1939,7 +1939,7 @@
         "blueprint": {
           "profile": {
             "product": "Botas de tundra",
-            "productUuid": "Compendium.horizonte-estelar.armaduras.Item.d88fde9275e7adb6",
+            "productUuid": "Compendium.stellar-horizon.armaduras.Item.d88fde9275e7adb6",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -1970,7 +1970,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -2021,7 +2021,7 @@
     "_id": "b73ec7b0cebe4cf9",
     "name": "Plano de linterna de campo",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-linterna-de-campo.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-linterna-de-campo.webp",
     "system": {
       "description": "Diseño de fabricación de Linterna de campo.",
       "notes": "",
@@ -2040,7 +2040,7 @@
         "blueprint": {
           "profile": {
             "product": "Linterna de campo",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.328d1bfbfee75e93",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.328d1bfbfee75e93",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -2071,7 +2071,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2080,7 +2080,7 @@
             },
             {
               "name": "Cuarzo",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.a604401e3d232f69",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.a604401e3d232f69",
               "quantity": 0.25,
               "unit": "kg",
               "price": 10,
@@ -2122,7 +2122,7 @@
     "_id": "6af5c5252c4dd9ab",
     "name": "Plano de brújula estelar",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-brujula-estelar.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-brujula-estelar.webp",
     "system": {
       "description": "Diseño de fabricación de Brújula estelar.",
       "notes": "",
@@ -2141,7 +2141,7 @@
         "blueprint": {
           "profile": {
             "product": "Brújula estelar",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.ab7a25e51051253f",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.ab7a25e51051253f",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -2172,7 +2172,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2181,7 +2181,7 @@
             },
             {
               "name": "Cuarzo",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.a604401e3d232f69",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.a604401e3d232f69",
               "quantity": 0.25,
               "unit": "kg",
               "price": 10,
@@ -2223,7 +2223,7 @@
     "_id": "7146a3e90f13e057",
     "name": "Plano de baliza de rescate",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-baliza-de-rescate.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-baliza-de-rescate.webp",
     "system": {
       "description": "Diseño de fabricación de Baliza de rescate.",
       "notes": "",
@@ -2242,7 +2242,7 @@
         "blueprint": {
           "profile": {
             "product": "Baliza de rescate",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.548b891fd72d9928",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.548b891fd72d9928",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "8 h",
@@ -2273,7 +2273,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2282,7 +2282,7 @@
             },
             {
               "name": "Aleación de titanio",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.58ad39828bc2ecba",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.58ad39828bc2ecba",
               "quantity": 0.25,
               "unit": "kg",
               "price": 120,
@@ -2335,7 +2335,7 @@
     "_id": "a981c24fd0a3cfed",
     "name": "Plano de brazalete cinético mk-i",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-brazalete-cinetico-mk-i.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-brazalete-cinetico-mk-i.webp",
     "system": {
       "description": "Diseño de fabricación de Brazalete cinético MK-I.",
       "notes": "",
@@ -2354,7 +2354,7 @@
         "blueprint": {
           "profile": {
             "product": "Brazalete cinético MK-I",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.e47738e714537ba3",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.e47738e714537ba3",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "8 h",
@@ -2385,7 +2385,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2394,7 +2394,7 @@
             },
             {
               "name": "Crysalita",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.e697d4f6a3a00df6",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.e697d4f6a3a00df6",
               "quantity": 0.25,
               "unit": "kg",
               "price": 16,
@@ -2447,7 +2447,7 @@
     "_id": "1c327326940e71d7",
     "name": "Plano de cartucho cinético mk-ii",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-cartucho-cinetico-mk-ii.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-cartucho-cinetico-mk-ii.webp",
     "system": {
       "description": "Diseño de fabricación de Cartucho cinético MK-II.",
       "notes": "",
@@ -2466,7 +2466,7 @@
         "blueprint": {
           "profile": {
             "product": "Cartucho cinético MK-II",
-            "productUuid": "Compendium.horizonte-estelar.consumibles.Item.a707a889394b5bd3",
+            "productUuid": "Compendium.stellar-horizon.consumibles.Item.a707a889394b5bd3",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "8 h",
@@ -2497,7 +2497,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2506,7 +2506,7 @@
             },
             {
               "name": "Crysalita",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.e697d4f6a3a00df6",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.e697d4f6a3a00df6",
               "quantity": 0.25,
               "unit": "kg",
               "price": 16,
@@ -2559,7 +2559,7 @@
     "_id": "d8f461f174d05c6f",
     "name": "Plano de filtro de aire",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-filtro-de-aire.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-filtro-de-aire.webp",
     "system": {
       "description": "Diseño de fabricación de Filtro de aire.",
       "notes": "",
@@ -2578,7 +2578,7 @@
         "blueprint": {
           "profile": {
             "product": "Filtro de aire",
-            "productUuid": "Compendium.horizonte-estelar.componentes.Item.9c5e5148b8cb276d",
+            "productUuid": "Compendium.stellar-horizon.componentes.Item.9c5e5148b8cb276d",
             "quantity": 1,
             "complexity": "Profesional",
             "time": "3 h",
@@ -2609,7 +2609,7 @@
           "materials": [
             {
               "name": "Algodón",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.4fbf014fbf654be2",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.4fbf014fbf654be2",
               "quantity": 1,
               "unit": "m²",
               "price": 4,
@@ -2618,7 +2618,7 @@
             },
             {
               "name": "Hierro",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.6b37bc6ffad17435",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.6b37bc6ffad17435",
               "quantity": 0.25,
               "unit": "kg",
               "price": 8,
@@ -2660,7 +2660,7 @@
     "_id": "41817549b35c8ecb",
     "name": "Plano de malla cinética",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-malla-cinetica.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-malla-cinetica.webp",
     "system": {
       "description": "Diseño de fabricación de Malla cinética.",
       "notes": "",
@@ -2679,7 +2679,7 @@
         "blueprint": {
           "profile": {
             "product": "Malla cinética",
-            "productUuid": "Compendium.horizonte-estelar.componentes.Item.b805a2db303c2df0",
+            "productUuid": "Compendium.stellar-horizon.componentes.Item.b805a2db303c2df0",
             "quantity": 1,
             "complexity": "Especializada",
             "time": "8 h",
@@ -2710,7 +2710,7 @@
           "materials": [
             {
               "name": "Cobre",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.0e6d48651be0f731",
               "quantity": 1,
               "unit": "kg",
               "price": 12,
@@ -2772,7 +2772,7 @@
     "_id": "a18930618868eab4",
     "name": "Plano de empuñadura de cuero",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-empunadura-de-cuero.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-empunadura-de-cuero.webp",
     "system": {
       "description": "Diseño de fabricación de Empuñadura de cuero.",
       "notes": "",
@@ -2791,7 +2791,7 @@
         "blueprint": {
           "profile": {
             "product": "Empuñadura de cuero",
-            "productUuid": "Compendium.horizonte-estelar.componentes.Item.5501cbfaca5125a3",
+            "productUuid": "Compendium.stellar-horizon.componentes.Item.5501cbfaca5125a3",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0.5 h",
@@ -2822,7 +2822,7 @@
           "materials": [
             {
               "name": "Cuero animal",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.9cf96177dc7ef9d3",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.9cf96177dc7ef9d3",
               "quantity": 1,
               "unit": "m²",
               "price": 15,
@@ -2862,7 +2862,7 @@
     "_id": "3bbaa46b3ce0d60b",
     "name": "Plano de manta térmica",
     "type": "blueprint",
-    "img": "systems/horizonte-estelar/assets/retratos/plano-de-manta-termica.webp",
+    "img": "systems/stellar-horizon/assets/retratos/plano-de-manta-termica.webp",
     "system": {
       "description": "Diseño de fabricación de Manta térmica.",
       "notes": "",
@@ -2881,7 +2881,7 @@
         "blueprint": {
           "profile": {
             "product": "Manta térmica",
-            "productUuid": "Compendium.horizonte-estelar.equipo.Item.38d521de6fc25027",
+            "productUuid": "Compendium.stellar-horizon.equipo.Item.38d521de6fc25027",
             "quantity": 1,
             "complexity": "Sencilla",
             "time": "0.5 h",
@@ -2912,7 +2912,7 @@
           "materials": [
             {
               "name": "Algodón",
-              "uuid": "Compendium.horizonte-estelar.materiales.Item.4fbf014fbf654be2",
+              "uuid": "Compendium.stellar-horizon.materiales.Item.4fbf014fbf654be2",
               "quantity": 1,
               "unit": "m²",
               "price": 4,

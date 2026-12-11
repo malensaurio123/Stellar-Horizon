@@ -1,4 +1,4 @@
-const ID='horizonte-estelar'; const ROOT=`systems/${ID}/data/`;
+const ID='stellar-horizon'; const ROOT=`systems/${ID}/data/`;
 let running=null;
 async function load(file){if(!/^[a-z][a-z0-9-]*\.json$/.test(file))throw Error('Catálogo inválido.');const response=await fetch(ROOT+file,{cache:'no-cache'});if(!response.ok)throw Error(`${file}: HTTP ${response.status}`);return response.json();}
 export function seed(options={}){if(!game.user.isGM)return Promise.reject(Error('Solo el director puede inicializar compendios.'));if(running)return running;running=populate(options).finally(()=>{running=null;});return running;}
@@ -20,10 +20,10 @@ async function populate({worldFallback=false}={}){
    const verified=await pack.getIndex();const missing=docs.filter(d=>!verified.has(d._id));
    if(missing.length)throw Error(`${missing.length} documentos no encontrados después de importar.`);
    results.push({pack:meta.name,expected:docs.length,added:pending.length,actual:verified.size});
-  }catch(error){console.error('Horizonte Estelar |',meta.name,error);results.push({pack:meta.name,error:String(error)});}
+  }catch(error){console.error('Stellar Horizon |',meta.name,error);results.push({pack:meta.name,error:String(error)});}
   finally{if(relock)try{await pack.configure({locked:true});}catch(e){console.error('No se pudo volver a bloquear',meta.name,e);}}
  }
- console.table(results);const failures=results.filter(r=>r.error);if(failures.length)ui.notifications.warn(`Horizonte Estelar: ${failures.length} paquetes requieren revisión. Consulta F12 y game.horizonteEstelar.seed().`);else ui.notifications.info(`Horizonte Estelar: ${results.length} compendios listos.`);
+ console.table(results);const failures=results.filter(r=>r.error);if(failures.length)ui.notifications.warn(`Stellar Horizon: ${failures.length} paquetes requieren revisión. Consulta F12 y game.stellarHorizon.seed().`);else ui.notifications.info(`Stellar Horizon: ${results.length} compendios listos.`);
  if(!worldFallback&&!failures.length)await game.settings.set(ID,'seedVersion',game.system.version);
  return results;
 }

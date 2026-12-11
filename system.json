@@ -1,6 +1,6 @@
 {
-  "id": "horizonte-estelar",
-  "title": "TCD | Horizonte Estelar",
+  "id": "stellar-horizon",
+  "title": "TCD | Stellar Horizon",
   "description": "Science fantasy tabletop roleplaying system · Game rules and illustrated catalog.",
   "version": "1.0.0",
   "compatibility": {
@@ -86,126 +86,126 @@
       "label": "Playable Species · 40",
       "path": "packs/razas",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "profesiones",
       "label": "Professions",
       "path": "packs/profesiones",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "trasfondos",
       "label": "Backgrounds",
       "path": "packs/trasfondos",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "aptitudes",
       "label": "Aptitudes",
       "path": "packs/aptitudes",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "tecnicas",
       "label": "Techniques",
       "path": "packs/tecnicas",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "materiales",
       "label": "Materials",
       "path": "packs/materiales",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "armas",
       "label": "Weapons",
       "path": "packs/armas",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "armaduras",
       "label": "Armor and Clothing",
       "path": "packs/armaduras",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "consumibles",
       "label": "Consumables and Ammunition",
       "path": "packs/consumibles",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "equipo",
       "label": "Equipment and Tools",
       "path": "packs/equipo",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "contenedores",
       "label": "Containers",
       "path": "packs/contenedores",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "componentes",
       "label": "Components and Upgrades",
       "path": "packs/componentes",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "recetas",
       "label": "Blueprints",
       "path": "packs/recetas",
       "type": "Item",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "bestiario",
       "label": "Bestiary · 100 species",
       "path": "packs/bestiario",
       "type": "Actor",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "vehiculos",
       "label": "Vehicles and Starships",
       "path": "packs/vehiculos",
       "type": "Actor",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "robots",
       "label": "Robots and AI Assistants",
       "path": "packs/robots",
       "type": "Actor",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "ejemplos",
       "label": "Characters and Contacts",
       "path": "packs/ejemplos",
       "type": "Actor",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "planetas",
       "label": "Planets · 40 worlds",
       "path": "packs/planetas",
       "type": "Actor",
-      "system": "horizonte-estelar"
+      "system": "stellar-horizon"
     },
     {
       "name": "secretos",
@@ -217,14 +217,14 @@
       "name": "libros",
       "path": "packs/libros",
       "type": "Item",
-      "system": "horizonte-estelar",
+      "system": "stellar-horizon",
       "label": "Books and Manuals"
     },
     {
       "name": "objetos",
       "path": "packs/objetos",
       "type": "Item",
-      "system": "horizonte-estelar",
+      "system": "stellar-horizon",
       "label": "Generic Items"
     },
     {
@@ -236,7 +236,7 @@
   ],
   "packFolders": [
     {
-      "name": "Horizonte Estelar",
+      "name": "Stellar Horizon",
       "sorting": "m",
       "color": "#21677d",
       "packs": [],
@@ -316,12 +316,12 @@
     "distance": 1,
     "units": "u"
   },
-  "background": "systems/horizonte-estelar/assets/setup-013.webp",
+  "background": "systems/stellar-horizon/assets/setup-013.webp",
   "media": [
     {
       "type": "setup",
-      "url": "systems/horizonte-estelar/assets/setup-013.webp",
-      "thumbnail": "systems/horizonte-estelar/assets/setup-013.webp"
+      "url": "systems/stellar-horizon/assets/setup-013.webp",
+      "thumbnail": "systems/stellar-horizon/assets/setup-013.webp"
     }
   ]
 }

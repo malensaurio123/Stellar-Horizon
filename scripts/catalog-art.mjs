@@ -1,4 +1,4 @@
-const ID='horizonte-estelar';
+const ID='stellar-horizon';
 const folderId=f=>typeof f==='string'?f:f?.id??f?._id;
 
 /* Carpeta de pruebas anterior */
@@ -8,7 +8,7 @@ export async function removeLegacyTestFolder(packs,folders){
  for(const f of all){
   if(f.name!=='Pruebas'||f.type!=='Compendium')continue;
   const parent=all.find(p=>p.id===folderId(f.folder??f._source?.folder));
-  if(parent?.name!=='Horizonte Estelar'||parent.type!=='Compendium')continue;
+  if(parent?.name!=='Stellar Horizon'||parent.type!=='Compendium')continue;
   if(all.some(p=>folderId(p.folder??p._source?.folder)===f.id))continue;
   if(available.some(p=>folderId(p.folder??p.metadata?.folder)===f.id))continue;
   await f.delete({deleteSubfolders:false,deleteContents:false});removed.push(f.id);

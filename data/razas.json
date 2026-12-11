@@ -3,7 +3,7 @@
     "_id": "23af3d1881c28165",
     "name": "Humano",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/humano.webp",
+    "img": "systems/stellar-horizon/assets/retratos/humano.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 0 / 0 / 1 / 1 / 0. **Especiales:** Sin bonificador racial especial. **Acceso:** PKR.\n- **Idioma nativo:** Terrano. **Talla y longevidad:** 1,5–2,1 m; 80–120 años.\n- **Biología y ambiente:** Omnívoro terrestre; respiración aérea.\n- **Rasgo fijo:** Adaptabilidad: puede aprender aptitudes de dominio de cualquier cultura si cumple requisitos.\n- **Rasgo escalable:** Aprendizaje versátil (AST): +1/2/3 a prácticas de una disciplina elegida al alcanzar 3/6/9.\n- **Derivado racial:** +1 Iniciativa al iniciar un encuentro desconocido.\n- **Aptitud racial de dominio:** Improvisador: +1 al resolver problemas con herramientas no especializadas.",
       "quantity": 1,
@@ -82,7 +82,7 @@
     "_id": "087b966f44d0b6b3",
     "name": "Elfo",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/elfo.webp",
+    "img": "systems/stellar-horizon/assets/retratos/elfo.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Aelír. **Talla y longevidad:** 1,6–2,2 m; 350–650 años.\n- **Biología y ambiente:** Omnívoro; visión crepuscular.\n- **Rasgo fijo:** Distingue detalles en penumbra, no en oscuridad total.\n- **Rasgo escalable:** Gracia (AGI): +10/20/30% movimiento en terreno irregular.\n- **Derivado racial:** +1 Esquiva en terreno natural irregular.\n- **Aptitud racial de dominio:** Oído silvestre: +1 al localizar sonidos naturales.",
       "quantity": 1,
@@ -161,7 +161,7 @@
     "_id": "7630ed7b2142f68b",
     "name": "Enano",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/enano.webp",
+    "img": "systems/stellar-horizon/assets/retratos/enano.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Durnak. **Talla y longevidad:** 1,1–1,6 m; 180–350 años.\n- **Biología y ambiente:** Compacto; omnívoro; aire.\n- **Rasgo fijo:** Estabilidad: no sufre penalización por herramientas pesadas adaptadas a su talla.\n- **Rasgo escalable:** Anclaje (VIT): reduce 10/20/30% desplazamiento forzado terrestre.\n- **Derivado racial:** +1 Bloqueo con ambos pies apoyados.\n- **Aptitud racial de dominio:** Veta profunda: +1 al identificar minerales.",
       "quantity": 1,
@@ -240,7 +240,7 @@
     "_id": "8cad839d27edf19e",
     "name": "Mediano",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/mediano.webp",
+    "img": "systems/stellar-horizon/assets/retratos/mediano.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 1 / 0 / 0 / 0 / 1. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Lirven. **Talla y longevidad:** 0,8–1,3 m; 90–150 años.\n- **Biología y ambiente:** Pequeño; omnívoro; aire.\n- **Rasgo fijo:** Puede atravesar pasos de su talla inaccesibles a humanoides medianos.\n- **Rasgo escalable:** Paso ligero (AGI): +10/20/30% movimiento al escabullirse por obstáculos.\n- **Derivado racial:** +1 Esquiva frente a atacantes de talla mayor.\n- **Aptitud racial de dominio:** Refugio improvisado: +1 al encontrar escondites.",
       "quantity": 1,
@@ -319,7 +319,7 @@
     "_id": "9a79a983aa0a550c",
     "name": "Gnomo",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/gnomo.webp",
+    "img": "systems/stellar-horizon/assets/retratos/gnomo.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Gnim. **Talla y longevidad:** 0,8–1,4 m; 150–250 años.\n- **Biología y ambiente:** Pequeño; omnívoro; aire.\n- **Rasgo fijo:** Manipula mecanismos diminutos sin herramientas de aumento cuando sean visibles.\n- **Rasgo escalable:** Ingenio fino (INT): +1/2/3 a diagnóstico de mecanismos pequeños.\n- **Derivado racial:** +1 Salvación mental contra ilusiones.\n- **Aptitud racial de dominio:** Microartífice: +1 a reparación de mecanismos pequeños.",
       "quantity": 1,
@@ -398,7 +398,7 @@
     "_id": "205ed9f8ae1f8eb3",
     "name": "Orco",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/orco.webp",
+    "img": "systems/stellar-horizon/assets/retratos/orco.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Gorvash. **Talla y longevidad:** 1,8–2,6 m; 70–110 años.\n- **Biología y ambiente:** Robusto; omnívoro; aire.\n- **Rasgo fijo:** Puede emplear equipo pesado adaptado a su anatomía.\n- **Rasgo escalable:** Potencia sostenida (FUE): +10/20/30% carga.\n- **Derivado racial:** +1 Bloqueo frente a empujes físicos.\n- **Aptitud racial de dominio:** Esfuerzo bruto: +1 a levantar cargas inmóviles.",
       "quantity": 1,
@@ -477,7 +477,7 @@
     "_id": "5238837486d11ee7",
     "name": "Gigante (Jotnar)",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/gigante-jotnar.webp",
+    "img": "systems/stellar-horizon/assets/retratos/gigante-jotnar.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Jotun. **Talla y longevidad:** 2,8–4 m; 140–240 años.\n- **Biología y ambiente:** Grande; alto consumo; aire.\n- **Rasgo fijo:** Equipamiento y alojamiento deben ajustarse a su tamaño.\n- **Rasgo escalable:** Alzada (FUE): +10/20/30% carga.\n- **Derivado racial:** +1 Salvación física ante aplastamiento.\n- **Aptitud racial de dominio:** Constructor colosal: +1 al mover materiales voluminosos.",
       "quantity": 1,
@@ -556,7 +556,7 @@
     "_id": "20b1df39e037d817",
     "name": "Draekari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/draekari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/draekari.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Draekh. **Talla y longevidad:** 1,7–2,5 m; 130–230 años.\n- **Biología y ambiente:** Dracónido escamoso; aire; omnívoro.\n- **Rasgo fijo:** Escamas y cola prensil para sujetar objetos ligeros, sin acción adicional.\n- **Rasgo escalable:** Escama viva (VIT): adaptación a exposición de fuego: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Bloqueo contra ataques frontales.\n- **Aptitud racial de dominio:** Custodio de brasas: +1 al trabajar con calor.",
       "quantity": 1,
@@ -635,7 +635,7 @@
     "_id": "66fe3c2d48ca6995",
     "name": "Ssakari (reptiloide)",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/ssakari-reptiloide.webp",
+    "img": "systems/stellar-horizon/assets/retratos/ssakari-reptiloide.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 1 / 0 / 0 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Ssakhar. **Talla y longevidad:** 1,5–2,3 m; 90–160 años.\n- **Biología y ambiente:** Ectotermo; aire; carnívoro u omnívoro.\n- **Rasgo fijo:** Olfato químico para seguir rastros cercanos.\n- **Rasgo escalable:** Aceleración (AGI): +10/20/30% movimiento corto en clima templado.\n- **Derivado racial:** +1 Iniciativa en emboscadas detectadas.\n- **Aptitud racial de dominio:** Rastreador térmico: +1 a seguir rastros cálidos recientes.",
       "quantity": 1,
@@ -714,7 +714,7 @@
     "_id": "d04c4c537100018e",
     "name": "Felari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/felari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/felari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Felyr. **Talla y longevidad:** 1,4–2,1 m; 75–130 años.\n- **Biología y ambiente:** Felino bípedo; carnívoro; aire.\n- **Rasgo fijo:** Visión crepuscular y garras para trepar.\n- **Rasgo escalable:** Salto felino (AGI): +10/20/30% distancia de salto.\n- **Derivado racial:** +1 Esquiva durante desplazamiento.\n- **Aptitud racial de dominio:** Cazador de altura: +1 a desplazarse por cornisas.",
       "quantity": 1,
@@ -793,7 +793,7 @@
     "_id": "fa8edafadaca8439",
     "name": "Luphar",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/luphar.webp",
+    "img": "systems/stellar-horizon/assets/retratos/luphar.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 0 / 0 / 0 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Luphen. **Talla y longevidad:** 1,6–2,3 m; 80–140 años.\n- **Biología y ambiente:** Cánido bípedo; omnívoro; aire.\n- **Rasgo fijo:** Olfato agudo para identificar rastros familiares.\n- **Rasgo escalable:** Resistencia de marcha (VIT): +10/20/30% distancia de marcha antes de fatiga.\n- **Derivado racial:** +1 Iniciativa al detectar una amenaza por olor.\n- **Aptitud racial de dominio:** Rastreador de manada: +1 al seguir rastros de compañeros.",
       "quantity": 1,
@@ -872,7 +872,7 @@
     "_id": "4ae8cda347e72764",
     "name": "Avarin",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/avarin.webp",
+    "img": "systems/stellar-horizon/assets/retratos/avarin.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Avar. **Talla y longevidad:** 1,4–2,1 m; 90–160 años.\n- **Biología y ambiente:** Aviano; aire; esqueleto ligero.\n- **Rasgo fijo:** Planeo sin ascenso, con espacio y alas libres; equipo adaptado.\n- **Rasgo escalable:** Corriente aérea (AGI): +10/20/30% distancia de planeo.\n- **Derivado racial:** +1 Esquiva durante planeo.\n- **Aptitud racial de dominio:** Navegante de vientos: +1 al leer corrientes de aire.",
       "quantity": 1,
@@ -951,7 +951,7 @@
     "_id": "64ef0de44c0c8d15",
     "name": "Nerathi",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/nerathi.webp",
+    "img": "systems/stellar-horizon/assets/retratos/nerathi.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Nerath. **Talla y longevidad:** 1,5–2,3 m; 100–190 años.\n- **Biología y ambiente:** Anfibio; agua y aire; omnívoro.\n- **Rasgo fijo:** Respira bajo agua y en aire; requiere hidratación.\n- **Rasgo escalable:** Nado fluido (AGI): +10/20/30% desplazamiento acuático.\n- **Derivado racial:** +1 Esquiva bajo agua.\n- **Aptitud racial de dominio:** Cartógrafo abisal: +1 a orientación submarina.",
       "quantity": 1,
@@ -1030,7 +1030,7 @@
     "_id": "6d911ae43d44468b",
     "name": "Karkh",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/karkh.webp",
+    "img": "systems/stellar-horizon/assets/retratos/karkh.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Karruk. **Talla y longevidad:** 1,4–2,2 m; 90–170 años.\n- **Biología y ambiente:** Artrópodo con exoesqueleto; aire.\n- **Rasgo fijo:** Extremidades auxiliares sujetan herramientas, sin acciones extra.\n- **Rasgo escalable:** Quitina (VIT): adaptación a exposición de cortante: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Bloqueo frente a ataques cortantes.\n- **Aptitud racial de dominio:** Anclaje quitinoso: +1 al trepar superficies ásperas.",
       "quantity": 1,
@@ -1109,7 +1109,7 @@
     "_id": "f0fd9741a8517921",
     "name": "Myrmion",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/myrmion.webp",
+    "img": "systems/stellar-horizon/assets/retratos/myrmion.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 0 / 0 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Myrk. **Talla y longevidad:** 1,2–1,9 m; 45–90 años.\n- **Biología y ambiente:** Insectoide social; aire.\n- **Rasgo fijo:** Comunicación química cercana con individuos compatibles, sin control mental.\n- **Rasgo escalable:** Coordinación (AST): +1/2/3 al coordinar tareas laborales conjuntas.\n- **Derivado racial:** +1 Salvación mental contra aislamiento sensorial.\n- **Aptitud racial de dominio:** Organizador de colonia: +1 a logística colectiva.",
       "quantity": 1,
@@ -1188,7 +1188,7 @@
     "_id": "1384ea882420fae6",
     "name": "Thalox",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/thalox.webp",
+    "img": "systems/stellar-horizon/assets/retratos/thalox.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 0 / 0 / 1 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Thal. **Talla y longevidad:** 1,2–2 m; 100–180 años.\n- **Biología y ambiente:** Cefalópodo anfibio; piel húmeda.\n- **Rasgo fijo:** Tentáculos manipulan varios objetos, sin acciones o ataques adicionales.\n- **Rasgo escalable:** Cromatismo (AST): +1/2/3 al ocultarse inmóvil sobre fondo compatible.\n- **Derivado racial:** +1 Parada con extremidad libre.\n- **Aptitud racial de dominio:** Manipulador múltiple: +1 en tareas de ensamblaje.",
       "quantity": 1,
@@ -1267,7 +1267,7 @@
     "_id": "4a97b21230ec9cd0",
     "name": "Solariano",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/solariano.webp",
+    "img": "systems/stellar-horizon/assets/retratos/solariano.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 0 / 0 / 1 / 0 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Solaryn. **Talla y longevidad:** 1,6–2,2 m; 200–400 años.\n- **Biología y ambiente:** Organismo fototrófico; aire y luz; núcleo orgánico.\n- **Rasgo fijo:** Complementa alimentación con luz; no sobrevive solo de ella.\n- **Rasgo escalable:** Captación solar (VIT): +10/20/30% recuperación natural de Éter en descanso iluminado.\n- **Derivado racial:** +1 Salvación física contra exposición radiante.\n- **Aptitud racial de dominio:** Fotocultor: +1 al identificar fuentes luminosas útiles.",
       "quantity": 1,
@@ -1346,7 +1346,7 @@
     "_id": "a6e2ff81769d9ff4",
     "name": "Nocthyr",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/nocthyr.webp",
+    "img": "systems/stellar-horizon/assets/retratos/nocthyr.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 1 / 0 / 0 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Nocthar. **Talla y longevidad:** 1,5–2,2 m; 180–320 años.\n- **Biología y ambiente:** Organismo adaptado a oscuridad; aire.\n- **Rasgo fijo:** Visión en oscuridad cercana, sin atravesar obstáculos.\n- **Rasgo escalable:** Camuflaje oscuro (AST): +1/2/3 a ocultación en oscuridad.\n- **Derivado racial:** +1 Iniciativa en penumbra.\n- **Aptitud racial de dominio:** Explorador nocturno: +1 a orientación con poca luz.",
       "quantity": 1,
@@ -1425,7 +1425,7 @@
     "_id": "a9dae232fc098ca6",
     "name": "Pyraxi",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/pyraxi.webp",
+    "img": "systems/stellar-horizon/assets/retratos/pyraxi.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Pyrax. **Talla y longevidad:** 1,4–2,3 m; 120–250 años.\n- **Biología y ambiente:** Organismo termófilo; aire compatible.\n- **Rasgo fijo:** Tolera calor ambiental ordinario extremo para humanos, no fuego ilimitado.\n- **Rasgo escalable:** Termorregulación (VIT): adaptación a exposición de fuego: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Salvación física contra calor.\n- **Aptitud racial de dominio:** Forjador térmico: +1 a operaciones de alta temperatura.",
       "quantity": 1,
@@ -1504,7 +1504,7 @@
     "_id": "74b2c5a57a900437",
     "name": "Cryovari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/cryovari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/cryovari.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Kryal. **Talla y longevidad:** 1,4–2,2 m; 150–300 años.\n- **Biología y ambiente:** Organismo criófilo; aire compatible.\n- **Rasgo fijo:** Tolera frío ambiental intenso dentro de su rango natural sin penalización térmica ordinaria; fuera de ese rango puede sufrir exposición y daño. Requiere refrigeración en calor extremo. No concede inmunidad al daño de frío.\n- **Rasgo escalable:** Equilibrio gélido (VIT): adaptación a exposición de frío: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Salvación física contra frío.\n- **Aptitud racial de dominio:** Explorador glaciar: +1 a orientación en hielo.",
       "quantity": 1,
@@ -1583,7 +1583,7 @@
     "_id": "24e09180d665b645",
     "name": "Fulgar",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/fulgar.webp",
+    "img": "systems/stellar-horizon/assets/retratos/fulgar.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Voltra. **Talla y longevidad:** 1,5–2,2 m; 80–150 años.\n- **Biología y ambiente:** Electroorgánico; aire; metabolismo iónico.\n- **Rasgo fijo:** Detecta campos eléctricos cercanos suficientemente intensos.\n- **Rasgo escalable:** Electrosensibilidad (PER): +1/2/3 al localizar circuitos activos cercanos.\n- **Derivado racial:** +1 Salvación refleja ante descargas.\n- **Aptitud racial de dominio:** Circuitista innato: +1 a diagnóstico eléctrico.",
       "quantity": 1,
@@ -1662,7 +1662,7 @@
     "_id": "438801b32530edf8",
     "name": "Gravari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/gravari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/gravari.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Gravak. **Talla y longevidad:** 1,3–2 m; 120–220 años.\n- **Biología y ambiente:** Organismo denso; aire; alta gravedad de origen.\n- **Rasgo fijo:** Postura estable en gravedad elevada dentro de su tolerancia.\n- **Rasgo escalable:** Compensación (VIT): reduce 10/20/30% desplazamiento forzado gravitacional.\n- **Derivado racial:** +1 Bloqueo contra desplazamientos.\n- **Aptitud racial de dominio:** Minero de gravedad: +1 a trabajar en gravedad elevada.",
       "quantity": 1,
@@ -1741,7 +1741,7 @@
     "_id": "67a3d1885a71ff1d",
     "name": "Eolyth",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/eolyth.webp",
+    "img": "systems/stellar-horizon/assets/retratos/eolyth.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 1 / 0 / 0 / 1 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Eol. **Talla y longevidad:** 1,2–2 m; 100–230 años.\n- **Biología y ambiente:** Organismo aeriforme cohesivo; atmósfera compatible.\n- **Rasgo fijo:** Se comprime por aberturas amplias para su núcleo, no atraviesa muros.\n- **Rasgo escalable:** Flujo aéreo (AGI): +10/20/30% movimiento en corrientes favorables.\n- **Derivado racial:** +1 Esquiva en espacios ventilados.\n- **Aptitud racial de dominio:** Lector de presión: +1 al detectar cambios atmosféricos.",
       "quantity": 1,
@@ -1820,7 +1820,7 @@
     "_id": "ec874606698b8c75",
     "name": "Luminari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/luminari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/luminari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 0 / 1 / 1 / 0 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PR.\n- **Idioma nativo:** Lumien. **Talla y longevidad:** 1,3–2,2 m; 200–450 años.\n- **Biología y ambiente:** Núcleo lumínico con envoltura material; aire.\n- **Rasgo fijo:** Emite luz tenue voluntaria; no causa daño.\n- **Rasgo escalable:** Prisma (PSY): +1/2/3 al controlar iluminación no ofensiva aprendida.\n- **Derivado racial:** +1 Salvación mental contra deslumbramiento ilusorio.\n- **Aptitud racial de dominio:** Señalero óptico: +1 al interpretar señales luminosas.",
       "quantity": 1,
@@ -1899,7 +1899,7 @@
     "_id": "07b46e0288201c17",
     "name": "Noetari (cerebro flotante)",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/noetari-cerebro-flotante.webp",
+    "img": "systems/stellar-horizon/assets/retratos/noetari-cerebro-flotante.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 0 / 1 / 0 / 1 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PR.\n- **Idioma nativo:** Noeth. **Talla y longevidad:** 0,5–1,2 m; 170–350 años.\n- **Biología y ambiente:** Cerebro encapsulado con tentáculos; atmósfera compatible.\n- **Rasgo fijo:** Levitación fisiológica a baja altura, sin vuelo ascendente libre; equipo adaptado.\n- **Rasgo escalable:** Enfoque neural (PSY): +1/2/3 a prácticas de técnicas mentales.\n- **Derivado racial:** +1 Salvación mental frente a confusión.\n- **Aptitud racial de dominio:** Analista neural: +1 al interpretar patrones complejos.",
       "quantity": 1,
@@ -1978,7 +1978,7 @@
     "_id": "c81f0ef225a593ef",
     "name": "Oculon",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/oculon.webp",
+    "img": "systems/stellar-horizon/assets/retratos/oculon.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 1 / 0 / 0 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PR.\n- **Idioma nativo:** Ocul. **Talla y longevidad:** 1–1,8 m; 100–200 años.\n- **Biología y ambiente:** Organismo multiocular; aire.\n- **Rasgo fijo:** Campo visual amplio, no visión a través de muros.\n- **Rasgo escalable:** Barrido sensorial (PER): +1/2/3 a detectar movimiento periférico.\n- **Derivado racial:** +1 Iniciativa ante amenazas visibles laterales.\n- **Aptitud racial de dominio:** Observador periférico: +1 al vigilar varias entradas.",
       "quantity": 1,
@@ -2057,7 +2057,7 @@
     "_id": "5fa3c92ad65f558c",
     "name": "Sonari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/sonari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/sonari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 0 / 0 / 1 / 1 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Sona. **Talla y longevidad:** 1,4–2,1 m; 90–170 años.\n- **Biología y ambiente:** Ecolocalizador; aire o medio acústico.\n- **Rasgo fijo:** Ecolocalización cercana; el vacío o silencio artificial la inutilizan.\n- **Rasgo escalable:** Eco dirigido (PER): +1/2/3 a localizar objetos por eco.\n- **Derivado racial:** +1 Esquiva ante amenazas detectadas por eco.\n- **Aptitud racial de dominio:** Cartógrafo acústico: +1 a orientación en oscuridad.",
       "quantity": 1,
@@ -2136,7 +2136,7 @@
     "_id": "bc1c6a5a03c152e4",
     "name": "Synthera",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/synthera.webp",
+    "img": "systems/stellar-horizon/assets/retratos/synthera.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Syn. **Talla y longevidad:** 1,5–2,3 m; 100–240 años.\n- **Biología y ambiente:** Organismo simbiótico; aire; alimentación doble.\n- **Rasgo fijo:** Percibe señales químicas del propio simbionte; no lee mentes ajenas.\n- **Rasgo escalable:** Cooperación interna (VIT): adaptación a exposición de veneno: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Salvación física ante intoxicación.\n- **Aptitud racial de dominio:** Cultivador simbiótico: +1 a cuidado de organismos asociados.",
       "quantity": 1,
@@ -2215,7 +2215,7 @@
     "_id": "8306d7de1e44bd44",
     "name": "Mycelari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/mycelari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/mycelari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Mycel. **Talla y longevidad:** 1–2,4 m; 80–250 años.\n- **Biología y ambiente:** Fúngico móvil; atmósfera húmeda y nutrientes.\n- **Rasgo fijo:** Señales químicas con micelio compatible por contacto.\n- **Rasgo escalable:** Red micelial (INT): +1/2/3 a identificar hongos y sustratos.\n- **Derivado racial:** +1 Salvación física contra contaminación biológica.\n- **Aptitud racial de dominio:** Micocultor: +1 al cultivar hongos.",
       "quantity": 1,
@@ -2294,7 +2294,7 @@
     "_id": "409b5a33f07f7737",
     "name": "Verdal",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/verdal.webp",
+    "img": "systems/stellar-horizon/assets/retratos/verdal.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Verdan. **Talla y longevidad:** 1,4–2,5 m; 160–400 años.\n- **Biología y ambiente:** Vegetal móvil; luz, agua y nutrientes; aire.\n- **Rasgo fijo:** Puede obtener parte de nutrientes de la luz y sustrato.\n- **Rasgo escalable:** Enraizamiento (VIT): reduce 10/20/30% desplazamiento forzado mientras inmóvil.\n- **Derivado racial:** +1 Bloqueo mientras arraigado.\n- **Aptitud racial de dominio:** Jardinero vivo: +1 al diagnosticar plantas.",
       "quantity": 1,
@@ -2373,7 +2373,7 @@
     "_id": "193524ac8b74ca99",
     "name": "Silicari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/silicari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/silicari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Silik. **Talla y longevidad:** 1,5–2,7 m; 250–600 años.\n- **Biología y ambiente:** Cristalino; metabolismo mineral y atmósfera compatible.\n- **Rasgo fijo:** Fluido mineral en vez de sangre; las heridas pueden provocar pérdida de fluido con efectos mecánicos equivalentes a hemorragia, además de fracturas.\n- **Rasgo escalable:** Retícula cristalina (VIT): adaptación a exposición de perforante: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Bloqueo contra perforación.\n- **Aptitud racial de dominio:** Tallador mineral: +1 al identificar estructuras cristalinas.",
       "quantity": 1,
@@ -2452,7 +2452,7 @@
     "_id": "411dbd45da8cbcd5",
     "name": "Golemita",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/golemita.webp",
+    "img": "systems/stellar-horizon/assets/retratos/golemita.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Golem. **Talla y longevidad:** 1,6–3 m; 200–500 años.\n- **Biología y ambiente:** Organismo lítico; nutrientes minerales.\n- **Rasgo fijo:** No respira como humano; requiere medio químico compatible; reparación especializada.\n- **Rasgo escalable:** Densidad pétrea (VIT): reduce 10/20/30% desplazamiento forzado físico.\n- **Derivado racial:** +1 Salvación física contra impactos.\n- **Aptitud racial de dominio:** Cantero viviente: +1 a trabajar piedra.",
       "quantity": 1,
@@ -2531,7 +2531,7 @@
     "_id": "599921be4f62306b",
     "name": "Ferron",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/ferron.webp",
+    "img": "systems/stellar-horizon/assets/retratos/ferron.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Ferrak. **Talla y longevidad:** 1,5–2,6 m; 150–350 años.\n- **Biología y ambiente:** Metalobiológico; atmósfera compatible.\n- **Rasgo fijo:** Puede detectar metales ferromagnéticos próximos, no todos los metales.\n- **Rasgo escalable:** Estructura ferrítica (FUE): +10/20/30% carga.\n- **Derivado racial:** +1 Bloqueo contra impactos frontales.\n- **Aptitud racial de dominio:** Metalurgista innato: +1 al identificar aleaciones.",
       "quantity": 1,
@@ -2610,7 +2610,7 @@
     "_id": "bd670370d4f6c519",
     "name": "Amorfi",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/amorfi.webp",
+    "img": "systems/stellar-horizon/assets/retratos/amorfi.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 1 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Morf. **Talla y longevidad:** 0,9–2,2 m; 70–200 años.\n- **Biología y ambiente:** Gelatinoso con núcleo; humedad y nutrientes.\n- **Rasgo fijo:** Forma flexible y paso por aberturas mayores que su núcleo; sin atravesar barreras selladas.\n- **Rasgo escalable:** Elasticidad (VIT): adaptación a exposición de contundente: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Salvación física contra compresión.\n- **Aptitud racial de dominio:** Moldeador: +1 a manipular objetos en huecos.",
       "quantity": 1,
@@ -2689,7 +2689,7 @@
     "_id": "6398a53145722e1c",
     "name": "Quitrón",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/quitron.webp",
+    "img": "systems/stellar-horizon/assets/retratos/quitron.webp",
     "system": {
       "description": "- **Fundamentales:** 1 / 0 / 1 / 0 / 0 / 0 / 0 / 0. **Especiales:** +1 Ki; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Qit. **Talla y longevidad:** 1,5–2,5 m; 70–160 años.\n- **Biología y ambiente:** Organismo cerámico de placas segmentadas; atmósfera compatible.\n- **Rasgo fijo:** Placas reemplazables mediante tratamiento y material apropiado.\n- **Rasgo escalable:** Placas (VIT): adaptación a exposición de ácido: reducción 15/20/25/30 % según VIT (0–2/3–5/6–8/9–10), ver 4.12.\n- **Derivado racial:** +1 Bloqueo contra daño químico directo.\n- **Aptitud racial de dominio:** Ceramista: +1 al reparar placas cerámicas.",
       "quantity": 1,
@@ -2768,7 +2768,7 @@
     "_id": "fe6711070aabc232",
     "name": "Autómata (Nexari)",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/automata-nexari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/automata-nexari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Nex. **Talla y longevidad:** 1,2–2,5 m; 80–300 años de servicio.\n- **Biología y ambiente:** Sintético consciente; energía y mantenimiento.\n- **Rasgo fijo:** Metabolismo mecánico; necesita refrigeración y suministro energético compatibles. Los entornos incompatibles pueden provocar fallo funcional equivalente a asfixia; no concede inmunidad mecánica.\n- **Rasgo escalable:** Diagnóstico interno (INT): +1/2/3 a detectar fallos propios.\n- **Derivado racial:** +1 Salvación física contra veneno biológico.\n- **Aptitud racial de dominio:** Técnico de chasis: +1 a reparar piezas compatibles.",
       "quantity": 1,
@@ -2847,7 +2847,7 @@
     "_id": "41d22cfdd7da2996",
     "name": "Cybion",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/cybion.webp",
+    "img": "systems/stellar-horizon/assets/retratos/cybion.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PKR.\n- **Idioma nativo:** Cyb. **Talla y longevidad:** 1,4–2,4 m; 100–220 años.\n- **Biología y ambiente:** Bioartificial; alimento, aire y carga.\n- **Rasgo fijo:** Interfaz física con sistemas compatibles; no acceso automático ni control remoto.\n- **Rasgo escalable:** Integración (DES): +1/2/3 a instalar componentes propios compatibles.\n- **Derivado racial:** +1 Parada con herramienta integrada apropiada.\n- **Aptitud racial de dominio:** Integrador: +1 a ajustar prótesis.",
       "quantity": 1,
@@ -2926,7 +2926,7 @@
     "_id": "b04a19f36444c44a",
     "name": "Nanari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/nanari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/nanari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 0 / 1 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** KR.\n- **Idioma nativo:** Nanar. **Talla y longevidad:** 1–2,3 m; 80–250 años.\n- **Biología y ambiente:** Colonia de micromáquinas con núcleo; carga y materiales.\n- **Rasgo fijo:** Reconfigura apariencia superficial, sin copiar identidad biométrica ni crear equipo.\n- **Rasgo escalable:** Reconfiguración (DES): +1/2/3 a reparación de su cubierta.\n- **Derivado racial:** +1 Esquiva en espacios estrechos.\n- **Aptitud racial de dominio:** Microreparador: +1 al reparar piezas diminutas.",
       "quantity": 1,
@@ -3005,7 +3005,7 @@
     "_id": "8ca344836f151498",
     "name": "Vespari",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/vespari.webp",
+    "img": "systems/stellar-horizon/assets/retratos/vespari.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 1 / 0 / 1 / 0 / 0 / 0 / 0. **Especiales:** +1 Percepción; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PR.\n- **Idioma nativo:** Vesper. **Talla y longevidad:** 0,7–1,8 m; 100–240 años.\n- **Biología y ambiente:** Organismo de membrana y gas; atmósfera compatible.\n- **Rasgo fijo:** Flotación a baja altura; vulnerable al vacío y presión incompatible.\n- **Rasgo escalable:** Ajuste de flotación (AGI): +10/20/30% movimiento horizontal.\n- **Derivado racial:** +1 Esquiva contra obstáculos del suelo.\n- **Aptitud racial de dominio:** Aeronauta orgánico: +1 a estimar flotabilidad.",
       "quantity": 1,
@@ -3084,7 +3084,7 @@
     "_id": "13657f154d1e9629",
     "name": "Astralita",
     "type": "race",
-    "img": "systems/horizonte-estelar/assets/retratos/astralita.webp",
+    "img": "systems/stellar-horizon/assets/retratos/astralita.webp",
     "system": {
       "description": "- **Fundamentales:** 0 / 0 / 0 / 0 / 1 / 0 / 1 / 0. **Especiales:** +1 Psy; los demás atributos especiales habilitados tienen bono 0. **Acceso:** PR.\n- **Idioma nativo:** Astral. **Talla y longevidad:** 1,3–2,1 m; 200–500 años.\n- **Biología y ambiente:** Organismo de campo energético con núcleo material; medio compatible.\n- **Rasgo fijo:** Percibe variaciones energéticas próximas; no atraviesa materia ni sobrevive al vacío por defecto.\n- **Rasgo escalable:** Sintonía (PSY): +1/2/3 a identificar fenómenos energéticos.\n- **Derivado racial:** +1 Salvación mental contra intrusión psíquica.\n- **Aptitud racial de dominio:** Cartógrafo de campos: +1 al analizar anomalías energéticas.",
       "quantity": 1,

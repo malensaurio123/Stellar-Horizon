@@ -14,10 +14,10 @@ export async function getIdentity(kind,uuid,name){
  if(!kinds[kind])return null;
  if(uuid){try{const doc=await fromUuid(uuid);if(doc?.type===kinds[kind].type)return doc;}catch{}}
  if(!name)return null;
- try{const pack=game.packs.get('horizonte-estelar.'+kinds[kind].pack);const idx=await pack?.getIndex();const entry=idx?.find?.(i=>i.name===name);return entry?await pack.getDocument(entry._id):null;}catch{return null;}
+ try{const pack=game.packs.get('stellar-horizon.'+kinds[kind].pack);const idx=await pack?.getIndex();const entry=idx?.find?.(i=>i.name===name);return entry?await pack.getDocument(entry._id):null;}catch{return null;}
 }
 export async function pickIdentity(api,kind,current){
- const k=kinds[kind],pack=game.packs.get('horizonte-estelar.'+k.pack);if(!pack)throw Error('Compendio no disponible.');
+ const k=kinds[kind],pack=game.packs.get('stellar-horizon.'+k.pack);if(!pack)throw Error('Compendio no disponible.');
  const docs=[...await pack.getDocuments()].filter(d=>d.type===k.type).sort((a,b)=>a.name.localeCompare(b.name,'es'));
  if(!docs.length)throw Error('Compendio vacío.');
  const chosen=docs.find(d=>d.uuid===current)??null;

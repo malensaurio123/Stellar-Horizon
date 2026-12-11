@@ -10,15 +10,15 @@ Hooks.once('init',()=>{
  Hooks.on('controlToken',refreshDamageTargets);Hooks.on('targetToken',refreshDamageTargets);Hooks.on('updateChatMessage',refreshDamageTargets);
  registerModels();registerSheets(actorTypes,itemTypes);
  Hooks.on('preCreateActor',defaultPlayerLink);
- game.settings.register('horizonte-estelar','playerLinkMigration',{scope:'world',config:false,type:Boolean,default:false});
- game.settings.register('horizonte-estelar','seedVersion',{scope:'world',config:false,type:String,default:''});
- game.horizonteEstelar={seed,rules};
- console.log('Horizonte Estelar | Alfa 0.1.28 · Tostada-Chan');
+ game.settings.register('stellar-horizon','playerLinkMigration',{scope:'world',config:false,type:Boolean,default:false});
+ game.settings.register('stellar-horizon','seedVersion',{scope:'world',config:false,type:String,default:''});
+ game.stellarHorizon={seed,rules};
+ console.log('Stellar Horizon | Alfa 0.1.28 · Tostada-Chan');
 });
 Hooks.once('ready',async()=>{
  if(!game.user.isGM)return;
  if(game.users.activeGM&&game.users.activeGM.id!==game.user.id)return;
- try{if(!game.settings.get('horizonte-estelar','playerLinkMigration')){await migratePlayerPrototypes(game.actors);await game.settings.set('horizonte-estelar','playerLinkMigration',true);}}catch(e){console.error('Horizonte Estelar | Vinculación de prototipos',e);ui.notifications.warn('No se pudieron actualizar todos los prototipos de jugador.');}
- if(game.settings.get('horizonte-estelar','seedVersion')===game.system.version)return;
- try{await seed();}catch(e){console.error('Horizonte Estelar | Error inicializando',e);ui.notifications.error('Horizonte Estelar: error al preparar compendios. Revisa F12.');}
+ try{if(!game.settings.get('stellar-horizon','playerLinkMigration')){await migratePlayerPrototypes(game.actors);await game.settings.set('stellar-horizon','playerLinkMigration',true);}}catch(e){console.error('Stellar Horizon | Vinculación de prototipos',e);ui.notifications.warn('No se pudieron actualizar todos los prototipos de jugador.');}
+ if(game.settings.get('stellar-horizon','seedVersion')===game.system.version)return;
+ try{await seed();}catch(e){console.error('Stellar Horizon | Error inicializando',e);ui.notifications.error('Stellar Horizon: error al preparar compendios. Revisa F12.');}
 });

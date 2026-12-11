@@ -1,5 +1,5 @@
 import {refreshRacialBonuses} from './racial-bonuses.mjs?v=071';
-const ID='horizonte-estelar';
+const ID='stellar-horizon';
 
 /* Actualización de afinidades raciales */
 export function raceCatalogPatch(doc,entry){

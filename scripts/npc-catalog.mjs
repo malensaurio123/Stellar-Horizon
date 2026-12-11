@@ -1,4 +1,4 @@
-const ID='horizonte-estelar';
+const ID='stellar-horizon';
 const generic='icons/svg/mystery-man.svg';
 
 /* Actualización de personajes y contactos */

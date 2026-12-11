@@ -8,7 +8,7 @@ export function techniqueConfig(item){
  const d=item.system?.details??{},raw=d.techniqueCombat;
  /* --- Compatibilidad --- */
  if(raw)return raw;
- if(item.name==='Golpe de Ki'||item.id==='0b7d9d730443458f'||String(item.getFlag?.('horizonte-estelar','trainingSource')??item.getFlag?.('horizonte-estelar','combatSource')??'').endsWith('0b7d9d730443458f'))return {enabled:true,affinity:'ki',cost:3,damage:'2d3',kiMultiplier:1,damageType:'Fuerza',bonus:0};
+ if(item.name==='Golpe de Ki'||item.id==='0b7d9d730443458f'||String(item.getFlag?.('stellar-horizon','trainingSource')??item.getFlag?.('stellar-horizon','combatSource')??'').endsWith('0b7d9d730443458f'))return {enabled:true,affinity:'ki',cost:3,damage:'2d3',kiMultiplier:1,damageType:'Fuerza',bonus:0};
  const affinity=Object.keys(AFFINITIES).find(k=>ATTR[k]===d.principal?.Afinidad)??'none';
  return {enabled:false,affinity,cost:Math.max(0,Math.floor(Number(d.principal?.['Coste Éter'])||0)),damage:'',kiMultiplier:0,damageType:'Fuerza',bonus:0};
 }

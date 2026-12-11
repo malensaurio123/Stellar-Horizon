@@ -5,7 +5,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-guerrero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-guerrero.webp",
       "token": false
     },
     {
@@ -13,7 +13,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-barbaro.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-barbaro.webp",
       "token": false
     },
     {
@@ -21,7 +21,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-caballero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-caballero.webp",
       "token": false
     },
     {
@@ -29,7 +29,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-monje-marcial.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-monje-marcial.webp",
       "token": false
     },
     {
@@ -37,7 +37,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-picaro.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-picaro.webp",
       "token": false
     },
     {
@@ -45,7 +45,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-explorador.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-explorador.webp",
       "token": false
     },
     {
@@ -53,7 +53,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-cazador.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-cazador.webp",
       "token": false
     },
     {
@@ -61,7 +61,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-bardo.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-bardo.webp",
       "token": false
     },
     {
@@ -69,7 +69,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-mago.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-mago.webp",
       "token": false
     },
     {
@@ -77,7 +77,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-hechicero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-hechicero.webp",
       "token": false
     },
     {
@@ -85,7 +85,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-sanador.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-sanador.webp",
       "token": false
     },
     {
@@ -93,7 +93,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-alquimista.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-alquimista.webp",
       "token": false
     },
     {
@@ -101,7 +101,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-herrero.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-herrero.webp",
       "token": false
     },
     {
@@ -109,7 +109,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-artifice.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-artifice.webp",
       "token": false
     },
     {
@@ -117,7 +117,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-tecnomante.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-tecnomante.webp",
       "token": false
     },
     {
@@ -125,7 +125,7 @@
       "old": [
         "icons/svg/item-bag.svg"
       ],
-      "img": "systems/horizonte-estelar/assets/retratos/profesion-soldado.webp",
+      "img": "systems/stellar-horizon/assets/retratos/profesion-soldado.webp",
       "token": false
     }
   ]
