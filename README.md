@@ -56,7 +56,7 @@ The catalogs contain illustrated entries, including portraits, equipment icons, 
 
 ### Manual installation
 
-1. Download the system ZIP from the repository's [Releases](../../releases) page, once available.
+1. Download the system ZIP from the repository's [Releases](https://github.com/malensaurio123/Stellar-Horizon/releases) page.
 2. Close Foundry VTT and back up your world before updating an existing installation.
 3. Extract the `stellar-horizon` folder into the `Data/systems/` directory of your configured Foundry user data location.
 4. Confirm that the manifest is located at `Data/systems/stellar-horizon/system.json`.
@@ -67,7 +67,13 @@ Do not install the system in the `modules` directory or leave multiple copies of
 
 ### Manifest installation
 
-Once a public release manifest has been published, open **Game Systems → Install System** in Foundry VTT and paste its manifest URL. The release page will provide the installation files and URL. Manifest-based installation is not configured in the current local package.
+Open **Game Systems → Install System** in Foundry VTT and paste the following manifest URL into the Manifest URL field:
+
+```text
+https://github.com/malensaurio123/Stellar-Horizon/releases/latest/download/system.json
+```
+
+Click **Install**. This URL becomes available once v1.0.0 is published. The manifest points to the versioned installation ZIP.
 
 ## Compatibility and localization
 
@@ -86,13 +92,13 @@ The system uses Foundry's native localization files. Translation: Spanish [Core]
 
 The game includes thirteen core chapters covering the setting, universal mechanics, effects, species, professions, economy, inventory, crafting, transportation, creatures, exploration, Game Master guidance and character creation.
 
-Illustrated PDF editions in English and Spanish are intended to accompany the release. These can be distributed through the [Releases](../../releases) page alongside the system package.
+Illustrated PDF editions in English and Spanish are intended to accompany the release. These can be distributed through the [Releases](https://github.com/malensaurio123/Stellar-Horizon/releases) page alongside the system package.
 
 ## Development status
 
 Version 1.0.0 is currently a pre-publication build. The system includes its main character sheets, combat workflows and illustrated catalogs, but localization, balance, compatibility and multiplayer testing remain in progress. Some mechanics require Game Master adjudication rather than full automation. Known historical test failures remain unresolved.
 
-Please back up your worlds before updating, and report reproducible issues through the repository's [Issues](../../issues) page, if enabled. Include your Foundry version, system version, steps to reproduce the issue and relevant error messages. Do not include private campaign data or credentials.
+Please back up your worlds before updating, and report reproducible issues through the repository's [Issues](https://github.com/malensaurio123/Stellar-Horizon/issues) page, if enabled. Include your Foundry version, system version, steps to reproduce the issue and relevant error messages. Do not include private campaign data or credentials.
 
 ## Credits and artwork
 
