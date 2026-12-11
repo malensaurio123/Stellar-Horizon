@@ -1,4 +1,9 @@
 ## 1.0.0
+- Fixed localization of dynamic sheet labels, attributes, resources, tabs and identity prompts.
+- Fixed localization of combat zones, chat headings and several dialog controls.
+- Preserved stored names, mechanical identifiers and all compendium data.
+
+- Weapons in inventory are displayed in Combat, including unequipped, stored and broken weapons.
 - Versión fija de trabajo previa a publicación.
 - 16 retratos nuevos del bestiario y actualización de las rutas de retrato y prototipo.
 - Conservación de ilustraciones existentes. Catálogo artístico incompleto.

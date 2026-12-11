@@ -73,7 +73,7 @@ Open **Game Systems → Install System** in Foundry VTT and paste the following 
 https://github.com/malensaurio123/Stellar-Horizon/releases/latest/download/system.json
 ```
 
-Click **Install**. This URL becomes available once v1.0.0 is published. The manifest points to the versioned installation ZIP.
+Click **Install**. The URL points to the latest published release. The manifest points to the versioned installation ZIP.
 
 ## Compatibility and localization
 
@@ -96,7 +96,7 @@ Illustrated PDF editions in English and Spanish are intended to accompany the re
 
 ## Development status
 
-Version 1.0.0 is currently a pre-publication build. The system includes its main character sheets, combat workflows and illustrated catalogs, but localization, balance, compatibility and multiplayer testing remain in progress. Some mechanics require Game Master adjudication rather than full automation. Known historical test failures remain unresolved.
+Version 1.0.0 includes bilingual localization and synchronized inventory weapons in combat. The system includes its main character sheets, combat workflows and illustrated catalogs, but localization, balance, compatibility and multiplayer testing remain in progress. Some mechanics require Game Master adjudication rather than full automation. Known historical test failures remain unresolved.
 
 Please back up your worlds before updating, and report reproducible issues through the repository's [Issues](https://github.com/malensaurio123/Stellar-Horizon/issues) page, if enabled. Include your Foundry version, system version, steps to reproduce the issue and relevant error messages. Do not include private campaign data or credentials.
 

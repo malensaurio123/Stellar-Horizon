@@ -27,10 +27,10 @@ import {CREATURE_PROFILES,ACTION_KINDS,validateCreatureAction,creatureActions,cr
 import {formattedText,identityDescription,characterNotes} from './narrative.mjs?v=070';
 import {techniqueConfig,validateTechnique,techniqueState,techniqueSummary,techniqueDefinition,techniqueDefinitionChanges,TECHNIQUE_MODES,TECHNIQUE_KINDS,TECHNIQUE_ACTIONS} from './techniques.mjs?v=072';
 import {trainingRow,addTraining,advanceStudy,findTraining,acquired,learning,study,linkedProfession} from './training.mjs?v=071';
-import {inventorySummary,inventoryDropSource} from './inventory.mjs?v=063';
+import {inventorySummary,inventoryDropSource} from './inventory.mjs?v=100-inventory';
 import {resourceSegments} from './resource-segments.mjs?v=026';
-import {addCombatItem,checkCombatType,removeCombatItem} from './combat-items.mjs?v=027';
-import {WEAPON_FAMILIES,DEFENSES,REACTIVE_DEFENSES,combatRows,defenseProfile,weaponProfile,effectiveWeaponProfile,armorBonus,usableEquipment,profileHTML,profileFromForm,traitChoices,promptCombat,combatParams} from './combat.mjs?v=100x';
+import {addCombatItem,checkCombatType,removeCombatItem} from './combat-items.mjs?v=100-inventory';
+import {WEAPON_FAMILIES,DEFENSES,REACTIVE_DEFENSES,combatRows,defenseProfile,weaponProfile,effectiveWeaponProfile,armorBonus,usableEquipment,profileHTML,profileFromForm,traitChoices,promptCombat,combatParams} from './combat.mjs?v=100-inventory';
 import {FUNDAMENTALS,ICONS,learnedTraits,checkParams,promptCheck,rollFormula,rollGroups,outcome} from './checks.mjs?v=100x';
 import {xpOptions,spendXP,restChanges} from './progression.mjs?v=071';
 import {kinds,escapeHTML,identityChanges,identityPreview,getIdentity,pickIdentity} from './identity.mjs?v=074';
@@ -503,7 +503,7 @@ async function rerollTest(event){
 
 /* --- Ventanas --- */
 async function promptFields(title,content,label='Guardar',render=null){
- return api.DialogV2.prompt({window:{title},classes:['he-resource-dialog'],position:{width:500},content:`<div class="he-dialog-fields">${content}</div>`,rejectClose:false,modal:true,...(render?{render}:{}),ok:{label,callback:(_event,button)=>Object.fromEntries(new FormData(button.form))}});
+ return api.DialogV2.prompt({window:{title:tr(title)},classes:['he-resource-dialog'],position:{width:500},content:`<div class="he-dialog-fields">${content}</div>`,rejectClose:false,modal:true,...(render?{render}:{}),ok:{label:tr(label),callback:(_event,button)=>Object.fromEntries(new FormData(button.form))}});
 }
 async function openResourceConfig(event,target){
  event.preventDefault();if(!isEditable(this)||this.document.type!=='avatar')return;

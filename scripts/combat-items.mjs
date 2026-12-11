@@ -1,3 +1,4 @@
+import {storageId} from './containers.mjs?v=064';
 export const COMBAT_ITEM_TYPES=Object.freeze({weapon:'Nueva arma',armor:'Nueva protección',technique:'Nueva técnica'});
 export function checkCombatType(type){if(!Object.hasOwn(COMBAT_ITEM_TYPES,type))throw Error('Sección de combate desconocida.');}
 export function ownItem(actor,item){return !!item&&(item.parent===actor||!!(actor.uuid&&item.parent?.uuid===actor.uuid));}
@@ -12,7 +13,7 @@ export async function addCombatItem(actor,type,item=null){
  if(item&&(item.documentName!=='Item'||item.type!==type))throw Error('Este objeto no corresponde a esta sección.');
  const equip=type!=='technique';
  const existing=item?findCombatItem(actor,item):null;
- if(existing){if(equip&&!existing.system.equipped)await existing.update({'system.equipped':true});return existing;}
+ if(existing){if(equip&&storageId(existing))throw Error('Retira el objeto del contenedor antes de equiparlo.');if(equip&&!existing.system.equipped)await existing.update({'system.equipped':true});return existing;}
  let source;
  if(item){
   source=item.toObject();

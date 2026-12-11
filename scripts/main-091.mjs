@@ -14,7 +14,7 @@ import {defaultPlayerLink,migratePlayerPrototypes} from './token-links.mjs?v=030
 import {refreshDamageTargets} from './damage-chat.mjs?v=100x';
 import {decorateChat} from './checks.mjs?v=100x';
 import {registerModels, actorTypes,itemTypes} from './models.mjs?v=072';
-import {registerSheets} from './sheets.mjs?v=100x';
+import {registerSheets} from './sheets.mjs?v=100-inventory';
 import {seed} from './seed.mjs';
 import * as rules from './rules.mjs?v=071';
 Hooks.once('init',()=>{

@@ -18,5 +18,6 @@ export function inventoryDropSource(item,ownedItems){
  for(const key of ['_id','folder','ownership','pack'])delete source[key];
  source.sort=Math.max(0,...Array.from(ownedItems??[],i=>nonnegative(i.sort)))+100000;
  source.system={...source.system,equipped:false,details:{...source.system.details,equippedSlot:'',containerId:''}};
+ if(source.type==='weapon'&&item.uuid){source.flags??={};source.flags['stellar-horizon']={...source.flags['stellar-horizon'],combatSource:item.uuid};}
  return preserveBookSource(source,item);
 }
