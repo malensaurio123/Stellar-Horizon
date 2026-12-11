@@ -1,0 +1,17 @@
+Daga de hierro light des/agi/sue
+Espada de acero templado heavy fue/des/sue
+Espadón de hierro heavy fue/des/sue
+Hacha de guerra heavy fue/des/sue
+Martillo de combate heavy fue/des/sue
+Lanza de fresno precision des/fue/sue
+Bastón de viaje precision des/fue/sue
+Arco corto bow des/fue/sue
+Arco compuesto bow des/fue/sue
+Ballesta ligera ranged des/ast/sue
+Pistola convencional ranged des/ast/sue
+Carabina de exploración ranged des/ast/sue
+Pistola de luz pulsada ranged des/ast/sue
+Rifle de fotones ranged des/ast/sue
+Bastón de Crysalita precision des/fue/sue
+Hoja de fase precision des/fue/sue
+OK: 1331 combinaciones, perfiles fijos, esquiva AGI, defensa activa configurable, 153 pruebas de margen, rasgo automático, diálogos y mensaje nativo simulado.

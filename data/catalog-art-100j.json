@@ -1,0 +1,364 @@
+{
+  "aptitudes": [
+    {
+      "id": "77f330a6ebf9e3d6",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-duelista.webp",
+        "assets/retratos/aptitud-duelista.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/duelista-5b3ed.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-duelista.webp",
+      "token": false
+    },
+    {
+      "id": "915db16076900610",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-superviviente-agreste.webp",
+        "assets/retratos/aptitud-superviviente-agreste.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/superviviente-agreste-7ddbe.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-superviviente-agreste.webp",
+      "token": false
+    },
+    {
+      "id": "d2547b04aeb0558a",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-escolta-juramentado.webp",
+        "assets/retratos/aptitud-escolta-juramentado.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/escolta-juramentado-d579d.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-escolta-juramentado.webp",
+      "token": false
+    },
+    {
+      "id": "c6b5b5df28777836",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-combate-desarmado.webp",
+        "assets/retratos/aptitud-combate-desarmado.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/combate-desarmado-7682b.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-combate-desarmado.webp",
+      "token": false
+    },
+    {
+      "id": "32cc9115bd33826b",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-cerrajero-sigiloso.webp",
+        "assets/retratos/aptitud-cerrajero-sigiloso.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/cerrajero-sigiloso-bde71.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-cerrajero-sigiloso.webp",
+      "token": false
+    },
+    {
+      "id": "68afc35b836ae3fb",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-rastreador.webp",
+        "assets/retratos/aptitud-rastreador.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/rastreador-37441.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-rastreador.webp",
+      "token": false
+    },
+    {
+      "id": "6dca8950484405a2",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-asesino-de-lobos.webp",
+        "assets/retratos/aptitud-asesino-de-lobos.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/asesino-de-lobos-b9d02.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-asesino-de-lobos.webp",
+      "token": false
+    },
+    {
+      "id": "1c5d5fa1f7a19480",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-interprete-musical.webp",
+        "assets/retratos/aptitud-interprete-musical.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/interprete-musical-acbae.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-interprete-musical.webp",
+      "token": false
+    },
+    {
+      "id": "ad11868e8d5deb58",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-control-elemental-estudio.webp",
+        "assets/retratos/aptitud-control-elemental-estudio.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/control-elemental-estudio-96de1.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-control-elemental-estudio.webp",
+      "token": false
+    },
+    {
+      "id": "5a561a8529ebd637",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-improvisacion-arcana.webp",
+        "assets/retratos/aptitud-improvisacion-arcana.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/improvisacion-arcana-6d98b.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-improvisacion-arcana.webp",
+      "token": false
+    },
+    {
+      "id": "5abdb6e1d73451db",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-primeros-auxilios.webp",
+        "assets/retratos/aptitud-primeros-auxilios.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/primeros-auxilios-944da.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-primeros-auxilios.webp",
+      "token": false
+    },
+    {
+      "id": "3e89895d910c2b32",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-destilacion.webp",
+        "assets/retratos/aptitud-destilacion.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/destilacion-1f686.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-destilacion.webp",
+      "token": false
+    },
+    {
+      "id": "861ebf54d4bb8de3",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-forja-de-armas.webp",
+        "assets/retratos/aptitud-forja-de-armas.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/forja-de-armas-03a32.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-forja-de-armas.webp",
+      "token": false
+    },
+    {
+      "id": "d3a377c1ec8f368c",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-ensamblaje-fino.webp",
+        "assets/retratos/aptitud-ensamblaje-fino.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/ensamblaje-fino-3aaa1.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-ensamblaje-fino.webp",
+      "token": false
+    },
+    {
+      "id": "5b4ca54a372fc10a",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-circuitos-arcanos.webp",
+        "assets/retratos/aptitud-circuitos-arcanos.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/circuitos-arcanos-f4a51.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-circuitos-arcanos.webp",
+      "token": false
+    },
+    {
+      "id": "15e87370094dac6d",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-tiro-disciplinado.webp",
+        "assets/retratos/aptitud-tiro-disciplinado.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/tiro-disciplinado-70e92.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-tiro-disciplinado.webp",
+      "token": false
+    },
+    {
+      "id": "cabeb69fd0c0a9d2",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-coordinacion-tactica.webp",
+        "assets/retratos/aptitud-coordinacion-tactica.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/coordinacion-tactica-02aa8.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-coordinacion-tactica.webp",
+      "token": false
+    },
+    {
+      "id": "dee2e50851933b60",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-ingenieria-de-sistemas.webp",
+        "assets/retratos/aptitud-ingenieria-de-sistemas.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/ingenieria-de-sistemas-ed675.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-ingenieria-de-sistemas.webp",
+      "token": false
+    },
+    {
+      "id": "7d4e52ce8659d7dd",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-cirugia-de-precision.webp",
+        "assets/retratos/aptitud-cirugia-de-precision.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/cirugia-de-precision-0e490.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-cirugia-de-precision.webp",
+      "token": false
+    },
+    {
+      "id": "f4649e52f7cc07c8",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-pilotaje-de-emergencia.webp",
+        "assets/retratos/aptitud-pilotaje-de-emergencia.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/pilotaje-de-emergencia-fb269.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-pilotaje-de-emergencia.webp",
+      "token": false
+    },
+    {
+      "id": "5a1377ff912a1917",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-cartografia-estelar.webp",
+        "assets/retratos/aptitud-cartografia-estelar.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/cartografia-estelar-b15ed.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-cartografia-estelar.webp",
+      "token": false
+    },
+    {
+      "id": "da8bdf3d58e2ec8c",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-prospeccion.webp",
+        "assets/retratos/aptitud-prospeccion.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/prospeccion-abee6.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-prospeccion.webp",
+      "token": false
+    },
+    {
+      "id": "6505820d88ae6584",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-tasacion-comercial.webp",
+        "assets/retratos/aptitud-tasacion-comercial.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/tasacion-comercial-9f8a0.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-tasacion-comercial.webp",
+      "token": false
+    },
+    {
+      "id": "4198318779cd7c0a",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-etiqueta-intercultural.webp",
+        "assets/retratos/aptitud-etiqueta-intercultural.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/etiqueta-intercultural-23698.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-etiqueta-intercultural.webp",
+      "token": false
+    },
+    {
+      "id": "6f4636db9812ad24",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-analisis-documental.webp",
+        "assets/retratos/aptitud-analisis-documental.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/analisis-documental-c4e22.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-analisis-documental.webp",
+      "token": false
+    },
+    {
+      "id": "568de6fecc7ea711",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-cocina-de-expedicion.webp",
+        "assets/retratos/aptitud-cocina-de-expedicion.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/cocina-de-expedicion-9e295.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-cocina-de-expedicion.webp",
+      "token": false
+    },
+    {
+      "id": "b3b72914bec9df7d",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-cartografia-de-frontera.webp",
+        "assets/retratos/aptitud-cartografia-de-frontera.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/catalogo-b3b72914bec9df7d.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-cartografia-de-frontera.webp",
+      "token": false
+    },
+    {
+      "id": "1992c96647fa4a4c",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-conservacion-de-cristales.webp",
+        "assets/retratos/aptitud-conservacion-de-cristales.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/catalogo-1992c96647fa4a4c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-conservacion-de-cristales.webp",
+      "token": false
+    },
+    {
+      "id": "777d4dafde58b6ce",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-protocolos-de-rescate.webp",
+        "assets/retratos/aptitud-protocolos-de-rescate.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/catalogo-777d4dafde58b6ce.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-protocolos-de-rescate.webp",
+      "token": false
+    },
+    {
+      "id": "ebcfbffcf614e048",
+      "old": [
+        "systems/horizonte-estelar/assets/retratos/aptitud-orientacion-subterranea.webp",
+        "assets/retratos/aptitud-orientacion-subterranea.webp",
+        "icons/svg/item-bag.svg",
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/catalogo-ebcfbffcf614e048.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/emblema-aptitud-orientacion-subterranea.webp",
+      "token": false
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "bestiario": [
+    {
+      "id": "d036f09dd5b2a569",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/esfera-de-reconocimiento-ef79c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/d036f09dd5b2a569.webp",
+      "token": true
+    },
+    {
+      "id": "5e82453d6239e65f",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/espectro-de-memoria-9269c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/5e82453d6239e65f.webp",
+      "token": true
+    },
+    {
+      "id": "ed347d21b6c5bd4d",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/espectro-de-radio-bb69f.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/ed347d21b6c5bd4d.webp",
+      "token": true
+    },
+    {
+      "id": "2a116ed85c88508d",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/felino-esmeralda-5d918.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/2a116ed85c88508d.webp",
+      "token": true
+    },
+    {
+      "id": "462aa6efbea5ed65",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/fenix-de-arena-5b74c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/462aa6efbea5ed65.webp",
+      "token": true
+    },
+    {
+      "id": "df108958d9d8a8a2",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/fenix-igneo-8ceba.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/df108958d9d8a8a2.webp",
+      "token": true
+    },
+    {
+      "id": "c31aa79b359ca4d9",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/foca-de-cristal-3586f.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/c31aa79b359ca4d9.webp",
+      "token": true
+    },
+    {
+      "id": "897404d479cb999f",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/golem-de-arcilla-f76a0.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/897404d479cb999f.webp",
+      "token": true
+    },
+    {
+      "id": "bfe23154fa2c8873",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/golem-de-cristal-51bd2.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/bfe23154fa2c8873.webp",
+      "token": true
+    },
+    {
+      "id": "2635164a7b4921b4",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/golem-de-forja-1c825.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/2635164a7b4921b4.webp",
+      "token": true
+    },
+    {
+      "id": "5c0950ca6e729bb7",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/golem-de-permafrost-19bf5.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/5c0950ca6e729bb7.webp",
+      "token": true
+    },
+    {
+      "id": "468fdb3db24be092",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/grifo-de-altiplano-29211.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/468fdb3db24be092.webp",
+      "token": true
+    },
+    {
+      "id": "4918c9ae13d78fe7",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/guardian-de-vacio-6941c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/4918c9ae13d78fe7.webp",
+      "token": true
+    },
+    {
+      "id": "ca69fcf878bd4cea",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/gusano-de-silice-d51dc.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/ca69fcf878bd4cea.webp",
+      "token": true
+    },
+    {
+      "id": "0e24f60f4cab6e34",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/hidra-de-manglar-c1c8c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/0e24f60f4cab6e34.webp",
+      "token": true
+    },
+    {
+      "id": "2af8bc86816c0d32",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/hongo-caminante-bd35c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/2af8bc86816c0d32.webp",
+      "token": true
+    }
+  ]
+}

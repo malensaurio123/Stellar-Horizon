@@ -1,0 +1,3576 @@
+[
+  {
+    "_id": "3ca921e9f72e8573",
+    "name": "ORIÓN v4.3",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-orion-v4-3.webp",
+    "system": {
+      "description": "Asistente artificial. Navegación y coordinación. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 3,
+        "des": 6,
+        "vit": 3,
+        "agi": 3,
+        "int": 6,
+        "car": 0,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de nave",
+          "Competencia": 6,
+          "Función": "Navegación y coordinación"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Navegación y coordinación",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ORIÓN v4.3",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-orion-v4-3.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "8b077d98e21738c5",
+    "name": "LUMEN-S",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-lumen-s.webp",
+    "system": {
+      "description": "Asistente artificial. Diagnóstico y sensores. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 2,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de nave",
+          "Competencia": 4,
+          "Función": "Diagnóstico y sensores"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Diagnóstico y sensores",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2000,
+          "Alquiler diario X": 200
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "LUMEN-S",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-lumen-s.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "869e0b97c3b87771",
+    "name": "VIGÍA-2",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-vigia-2.webp",
+    "system": {
+      "description": "Asistente artificial. Defensa de estación compatible. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 2,
+        "agi": 2,
+        "int": 5,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de nave",
+          "Competencia": 5,
+          "Función": "Defensa de estación compatible"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Defensa de estación compatible",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "VIGÍA-2",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-vigia-2.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "951fb867bb0f329b",
+    "name": "MÉTRICA-7",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-metrica-7.webp",
+    "system": {
+      "description": "Asistente artificial. Administración logística. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 2,
+        "agi": 2,
+        "int": 5,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de nave",
+          "Competencia": 5,
+          "Función": "Administración logística"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Administración logística",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MÉTRICA-7",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-metrica-7.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "87b63a44ec16b5df",
+    "name": "ROB-01 Técnico",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-rob-01-tecnico.webp",
+    "system": {
+      "description": "Asistente artificial. Reparación y mantenimiento. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 2,
+        "agi": 2,
+        "int": 5,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Reparación y mantenimiento"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Reparación y mantenimiento",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ROB-01 Técnico",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-rob-01-tecnico.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "25f750a8a63fdce6",
+    "name": "ROB-02 Logi",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-rob-02-logi.webp",
+    "system": {
+      "description": "Asistente artificial. Carga y almacenamiento. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 2,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 4,
+          "Función": "Carga y almacenamiento"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Carga y almacenamiento",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2000,
+          "Alquiler diario X": 200
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ROB-02 Logi",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-rob-02-logi.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "d04761dc8afd7956",
+    "name": "MED-3",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-med-3.webp",
+    "system": {
+      "description": "Asistente artificial. Asistencia clínica. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 2,
+        "agi": 2,
+        "int": 5,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Asistencia clínica"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Asistencia clínica",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MED-3",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-med-3.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "e60bc66788432bf8",
+    "name": "DRN-4",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-drn-4.webp",
+    "system": {
+      "description": "Asistente artificial. Cartografía de exploración. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 2,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 4,
+          "Función": "Cartografía de exploración"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Cartografía de exploración",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 2000,
+          "Alquiler diario X": 200
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "DRN-4",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-drn-4.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "424bcad1f4625d3c",
+    "name": "SENT-5",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-sent-5.webp",
+    "system": {
+      "description": "Asistente artificial. Vigilancia de perímetro. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 3,
+        "des": 6,
+        "vit": 3,
+        "agi": 3,
+        "int": 6,
+        "car": 0,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 3,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 6,
+          "Función": "Vigilancia de perímetro"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Vigilancia de perímetro",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "SENT-5",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-sent-5.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "869dd02224659985",
+    "name": "MULA-6",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-mula-6.webp",
+    "system": {
+      "description": "Asistente artificial. Transporte de mercancías. No obtiene acciones extra sin estación y energía compatibles.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 1,
+        "agi": 1,
+        "int": 3,
+        "car": 0,
+        "ast": 1,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 15,
+        "max": 15
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 3,
+          "Función": "Transporte de mercancías"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados"
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico y repuestos",
+          "Energía": "Compatible"
+        },
+        "formacion": {
+          "Programación": "Transporte de mercancías",
+          "Requisito": "Instalación compatible"
+        },
+        "ecologia": {
+          "Vínculo": "Programación o relación según autonomía"
+        },
+        "notas": {
+          "Valor X": 1500,
+          "Alquiler diario X": 150
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MULA-6",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-mula-6.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "3e8d4427dea46aad",
+    "name": "ATLAS",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-atlas.webp",
+    "system": {
+      "description": "Asistente IA especializado en planificación de rutas estelares. Requiere mapas vigentes y sensores autorizados.",
+      "attributes": {
+        "fue": 0,
+        "des": 5,
+        "vit": 2,
+        "agi": 0,
+        "int": 7,
+        "car": 1,
+        "ast": 6,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 7,
+          "Función": "Planificación de rutas estelares"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "16 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Planificación de rutas estelares",
+          "Requisito": "Requiere mapas vigentes y sensores autorizados."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Puente de navegación",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3500,
+          "Alquiler diario X": 350
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Planificación de rutas estelares",
+          "location": "Puente de navegación",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "Requiere mapas vigentes y sensores autorizados.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "6221fad42e908e19",
+              "name": "Licencia diaria de uso",
+              "price": 350,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "Requiere mapas vigentes y sensores autorizados.",
+              "description": "Planificación de rutas estelares"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 16,
+        "max": 16
+      },
+      "species": "Inteligencia artificial",
+      "job": "Planificación de rutas estelares",
+      "notes": "Competencia 7. Energía 16. Licencia: 3500 X; alquiler diario: 350 X. Requiere mapas vigentes y sensores autorizados. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ATLAS",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-atlas.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "1e3caae70751d551",
+    "name": "ÍRIS",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-iris.webp",
+    "system": {
+      "description": "Asistente IA especializado en interpretación multilingüe. Traduce idiomas registrados; no conoce lenguas inéditas.",
+      "attributes": {
+        "fue": 0,
+        "des": 2,
+        "vit": 1,
+        "agi": 0,
+        "int": 5,
+        "car": 5,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 15,
+        "max": 15
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 5,
+          "Función": "Interpretación multilingüe"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "10 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Interpretación multilingüe",
+          "Requisito": "Traduce idiomas registrados; no conoce lenguas inéditas."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Comunicaciones",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Interpretación multilingüe",
+          "location": "Comunicaciones",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "Traduce idiomas registrados; no conoce lenguas inéditas.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "96ec2831114d7e05",
+              "name": "Licencia diaria de uso",
+              "price": 250,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "Traduce idiomas registrados; no conoce lenguas inéditas.",
+              "description": "Interpretación multilingüe"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      },
+      "species": "Inteligencia artificial",
+      "job": "Interpretación multilingüe",
+      "notes": "Competencia 5. Energía 10. Licencia: 2500 X; alquiler diario: 250 X. Traduce idiomas registrados; no conoce lenguas inéditas. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ÍRIS",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-iris.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "394479c64cbfa38b",
+    "name": "MNEMOS",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-mnemos.webp",
+    "system": {
+      "description": "Asistente IA especializado en archivo y búsqueda documental. Solo consulta archivos con permiso.",
+      "attributes": {
+        "fue": 0,
+        "des": 2,
+        "vit": 2,
+        "agi": 0,
+        "int": 6,
+        "car": 1,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 6,
+          "Función": "Archivo y búsqueda documental"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "12 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Archivo y búsqueda documental",
+          "Requisito": "Solo consulta archivos con permiso."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Bibliotecas y servidores",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Archivo y búsqueda documental",
+          "location": "Bibliotecas y servidores",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "Solo consulta archivos con permiso.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "479fb757488c1718",
+              "name": "Licencia diaria de uso",
+              "price": 300,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "Solo consulta archivos con permiso.",
+              "description": "Archivo y búsqueda documental"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 12,
+        "max": 12
+      },
+      "species": "Inteligencia artificial",
+      "job": "Archivo y búsqueda documental",
+      "notes": "Competencia 6. Energía 12. Licencia: 3000 X; alquiler diario: 300 X. Solo consulta archivos con permiso. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MNEMOS",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-mnemos.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "7d936653aecc4710",
+    "name": "PRISMA",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-prisma.webp",
+    "system": {
+      "description": "Asistente IA especializado en análisis científico de muestras. Requiere instrumentos y muestras compatibles.",
+      "attributes": {
+        "fue": 0,
+        "des": 4,
+        "vit": 2,
+        "agi": 0,
+        "int": 7,
+        "car": 1,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 7,
+          "Función": "Análisis científico de muestras"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "14 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Análisis científico de muestras",
+          "Requisito": "Requiere instrumentos y muestras compatibles."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Laboratorio",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3500,
+          "Alquiler diario X": 350
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Análisis científico de muestras",
+          "location": "Laboratorio",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "Requiere instrumentos y muestras compatibles.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "83380a77799b9f35",
+              "name": "Licencia diaria de uso",
+              "price": 350,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "Requiere instrumentos y muestras compatibles.",
+              "description": "Análisis científico de muestras"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 14,
+        "max": 14
+      },
+      "species": "Inteligencia artificial",
+      "job": "Análisis científico de muestras",
+      "notes": "Competencia 7. Energía 14. Licencia: 3500 X; alquiler diario: 350 X. Requiere instrumentos y muestras compatibles. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "PRISMA",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-prisma.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "006f7e999f416b9e",
+    "name": "NEXO",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-nexo.webp",
+    "system": {
+      "description": "Asistente IA especializado en coordinación de comunicaciones. Depende de cobertura y terminal compatible.",
+      "attributes": {
+        "fue": 0,
+        "des": 4,
+        "vit": 2,
+        "agi": 0,
+        "int": 6,
+        "car": 3,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 6,
+          "Función": "Coordinación de comunicaciones"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "12 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Coordinación de comunicaciones",
+          "Requisito": "Depende de cobertura y terminal compatible."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Estación de comunicaciones",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Coordinación de comunicaciones",
+          "location": "Estación de comunicaciones",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "Depende de cobertura y terminal compatible.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "4ba2a24c97b3bc7f",
+              "name": "Licencia diaria de uso",
+              "price": 300,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "Depende de cobertura y terminal compatible.",
+              "description": "Coordinación de comunicaciones"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 12,
+        "max": 12
+      },
+      "species": "Inteligencia artificial",
+      "job": "Coordinación de comunicaciones",
+      "notes": "Competencia 6. Energía 12. Licencia: 3000 X; alquiler diario: 300 X. Depende de cobertura y terminal compatible. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "NEXO",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-nexo.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "18d6750e6ae3ed04",
+    "name": "AURA",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-aura.webp",
+    "system": {
+      "description": "Asistente IA especializado en supervisión de soporte vital. No cura por sí misma ni sustituye personal clínico.",
+      "attributes": {
+        "fue": 0,
+        "des": 3,
+        "vit": 2,
+        "agi": 0,
+        "int": 6,
+        "car": 2,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "IA de estación",
+          "Competencia": 6,
+          "Función": "Supervisión de soporte vital"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Actualizaciones, diagnóstico y terminal compatible",
+          "Energía": "14 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Supervisión de soporte vital",
+          "Requisito": "No cura por sí misma ni sustituye personal clínico."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Estación médica o ambiental",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "npcProfile": {
+          "species": "Inteligencia artificial",
+          "occupation": "Supervisión de soporte vital",
+          "location": "Estación médica o ambiental",
+          "faction": "Sin asignar",
+          "attitude": "Neutral",
+          "personality": "Interfaz profesional configurable.",
+          "relationships": "Operadores autorizados",
+          "currency": "Xenny",
+          "conditions": "No cura por sí misma ni sustituye personal clínico.",
+          "sales": [],
+          "purchases": [],
+          "quests": [],
+          "services": [
+            {
+              "id": "f9302ad97cbeb109",
+              "name": "Licencia diaria de uso",
+              "price": 300,
+              "currency": "Xenny",
+              "time": "1 día",
+              "requirements": "No cura por sí misma ni sustituye personal clínico.",
+              "description": "Supervisión de soporte vital"
+            }
+          ]
+        }
+      },
+      "energy": {
+        "value": 14,
+        "max": 14
+      },
+      "species": "Inteligencia artificial",
+      "job": "Supervisión de soporte vital",
+      "notes": "Competencia 6. Energía 14. Licencia: 3000 X; alquiler diario: 300 X. No cura por sí misma ni sustituye personal clínico. Una IA sin estación autónoma solo aporta ayuda pertinente dentro de los límites del manual."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "AURA",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-aura.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "b9132450aaf86eb8",
+    "name": "FORJA-8",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-forja-8.webp",
+    "system": {
+      "description": "Robot físico especializado en soldadura y ensamblaje industrial. Requiere materiales, herramientas y planos.",
+      "attributes": {
+        "fue": 5,
+        "des": 5,
+        "vit": 5,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 31,
+        "max": 31
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Soldadura y ensamblaje industrial"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "16 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Soldadura y ensamblaje industrial",
+          "Requisito": "Requiere materiales, herramientas y planos."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Taller industrial",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Soldadura y ensamblaje industrial",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "c3e07b45dff4ffdd",
+            "name": "Soldadura y ensamblaje industrial",
+            "kind": "effect",
+            "profile": "agile",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere materiales, herramientas y planos. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 16,
+        "max": 16
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "FORJA-8",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-forja-8.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "3dcd281a5afbae86",
+    "name": "MIN-9",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-min-9.webp",
+    "system": {
+      "description": "Robot físico especializado en extracción y prospección mineral. No atraviesa roca sin herramientas compatibles.",
+      "attributes": {
+        "fue": 7,
+        "des": 3,
+        "vit": 6,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 36,
+        "max": 36
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 3,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Extracción y prospección mineral"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "18 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Extracción y prospección mineral",
+          "Requisito": "No atraviesa roca sin herramientas compatibles."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Minas y canteras",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Extracción y prospección mineral",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "9f680055cd6d004b",
+            "name": "Extracción y prospección mineral",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "No atraviesa roca sin herramientas compatibles. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MIN-9",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-min-9.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "472a043e0e145334",
+    "name": "VERDE-10",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-verde-10.webp",
+    "system": {
+      "description": "Robot físico especializado en cultivo y mantenimiento de jardines. Necesita agua, insumos y programas de cultivo.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 3,
+        "int": 4,
+        "car": 1,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 25,
+        "max": 25
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 4,
+          "Función": "Cultivo y mantenimiento de jardines"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "10 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Cultivo y mantenimiento de jardines",
+          "Requisito": "Necesita agua, insumos y programas de cultivo."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Invernaderos y cultivos",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Cultivo y mantenimiento de jardines",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "64c7ac92c08eb704",
+            "name": "Cultivo y mantenimiento de jardines",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Necesita agua, insumos y programas de cultivo. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "VERDE-10",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-verde-10.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "c91f19b4da926b5e",
+    "name": "ABIS-11",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-abis-11.webp",
+    "system": {
+      "description": "Robot físico especializado en exploración y muestreo submarino. Profundidad y presión limitadas por el chasis.",
+      "attributes": {
+        "fue": 3,
+        "des": 5,
+        "vit": 5,
+        "agi": 5,
+        "int": 5,
+        "car": 0,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 31,
+        "max": 31
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Exploración y muestreo submarino"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "16 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Exploración y muestreo submarino",
+          "Requisito": "Profundidad y presión limitadas por el chasis."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Ambientes submarinos",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Exploración y muestreo submarino",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "cc5bba871b2ed1ad",
+            "name": "Exploración y muestreo submarino",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Profundidad y presión limitadas por el chasis. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 16,
+        "max": 16
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ABIS-11",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-abis-11.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "a342a4b63ec74c74",
+    "name": "NIVAL-12",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-nival-12.webp",
+    "system": {
+      "description": "Robot físico especializado en reconocimiento y mantenimiento polar. Requiere recarga y revisión de sellos térmicos.",
+      "attributes": {
+        "fue": 4,
+        "des": 4,
+        "vit": 5,
+        "agi": 4,
+        "int": 5,
+        "car": 0,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 31,
+        "max": 31
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Reconocimiento y mantenimiento polar"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "16 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Reconocimiento y mantenimiento polar",
+          "Requisito": "Requiere recarga y revisión de sellos térmicos."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Tundra y glaciares",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Reconocimiento y mantenimiento polar",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "f2a12b0899d04603",
+            "name": "Reconocimiento y mantenimiento polar",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere recarga y revisión de sellos térmicos. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 16,
+        "max": 16
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "NIVAL-12",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-nival-12.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "24e806cb694ae07e",
+    "name": "BRASA-13",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-brasa-13.webp",
+    "system": {
+      "description": "Robot físico especializado en inspección de zonas geotérmicas. Su chasis térmico no concede inmunidad al daño de fuego.",
+      "attributes": {
+        "fue": 5,
+        "des": 4,
+        "vit": 6,
+        "agi": 3,
+        "int": 5,
+        "car": 0,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 36,
+        "max": 36
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 3,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Inspección de zonas geotérmicas"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "18 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Inspección de zonas geotérmicas",
+          "Requisito": "Su chasis térmico no concede inmunidad al daño de fuego."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Forjas y zonas volcánicas",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Inspección de zonas geotérmicas",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "a18277cd60229d19",
+            "name": "Inspección de zonas geotérmicas",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Su chasis térmico no concede inmunidad al daño de fuego. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "BRASA-13",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-brasa-13.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "27fb3da540fcff25",
+    "name": "RESCATE-14",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-rescate-14.webp",
+    "system": {
+      "description": "Robot físico especializado en evacuación y transporte de heridos. Requiere acceso físico y suministros; no revive.",
+      "attributes": {
+        "fue": 5,
+        "des": 4,
+        "vit": 5,
+        "agi": 4,
+        "int": 5,
+        "car": 1,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 31,
+        "max": 31
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Evacuación y transporte de heridos"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "16 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Evacuación y transporte de heridos",
+          "Requisito": "Requiere acceso físico y suministros; no revive."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Zonas de emergencia",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Evacuación y transporte de heridos",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "ed85327808edac09",
+            "name": "Evacuación y transporte de heridos",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere acceso físico y suministros; no revive. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 16,
+        "max": 16
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "RESCATE-14",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-rescate-14.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "8db00135d9fe8f9b",
+    "name": "SUTURA-15",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-sutura-15.webp",
+    "system": {
+      "description": "Robot físico especializado en asistencia quirúrgica de precisión. Requiere instrumental estéril y supervisión autorizada.",
+      "attributes": {
+        "fue": 2,
+        "des": 7,
+        "vit": 3,
+        "agi": 2,
+        "int": 7,
+        "car": 0,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 27,
+        "max": 27
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 3,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 7,
+          "Función": "Asistencia quirúrgica de precisión"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "14 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Asistencia quirúrgica de precisión",
+          "Requisito": "Requiere instrumental estéril y supervisión autorizada."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Clínica equipada",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 4000,
+          "Alquiler diario X": 400
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Asistencia quirúrgica de precisión",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "809a5ff0d30687a9",
+            "name": "Asistencia quirúrgica de precisión",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere instrumental estéril y supervisión autorizada. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 14,
+        "max": 14
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "SUTURA-15",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-sutura-15.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "eb4f6573f95d7263",
+    "name": "CUSTODIO-16",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-custodio-16.webp",
+    "system": {
+      "description": "Robot físico especializado en protección de personas y perímetros. No concede defensas adicionales fuera de las reglas.",
+      "attributes": {
+        "fue": 6,
+        "des": 5,
+        "vit": 6,
+        "agi": 4,
+        "int": 4,
+        "car": 0,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 36,
+        "max": 36
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 3,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 6,
+          "Función": "Protección de personas y perímetros"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "18 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Protección de personas y perímetros",
+          "Requisito": "No concede defensas adicionales fuera de las reglas."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Instalaciones y escoltas",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3500,
+          "Alquiler diario X": 350
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Protección de personas y perímetros",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "581dea2c66d3df9b",
+            "name": "Protección de personas y perímetros",
+            "kind": "effect",
+            "profile": "agile",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "No concede defensas adicionales fuera de las reglas. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "CUSTODIO-16",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-custodio-16.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "ee2237f4f33be245",
+    "name": "PULSO-17",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-pulso-17.webp",
+    "system": {
+      "description": "Robot físico especializado en inspección de redes eléctricas. Requiere acceso autorizado y herramientas aisladas.",
+      "attributes": {
+        "fue": 3,
+        "des": 5,
+        "vit": 4,
+        "agi": 3,
+        "int": 5,
+        "car": 0,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 28,
+        "max": 28
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Inspección de redes eléctricas"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "12 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Inspección de redes eléctricas",
+          "Requisito": "Requiere acceso autorizado y herramientas aisladas."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Talleres y redes de energía",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Inspección de redes eléctricas",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "f5399f5fffe0de10",
+            "name": "Inspección de redes eléctricas",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere acceso autorizado y herramientas aisladas. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "PULSO-17",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-pulso-17.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "acf81a49bc178d10",
+    "name": "TELA-18",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-tela-18.webp",
+    "system": {
+      "description": "Robot físico especializado en confección y reparación textil. Requiere fibras, patrones y suministros.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 3,
+        "agi": 2,
+        "int": 4,
+        "car": 0,
+        "ast": 3,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 25,
+        "max": 25
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Confección y reparación textil"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "10 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Confección y reparación textil",
+          "Requisito": "Requiere fibras, patrones y suministros."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Taller textil",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Confección y reparación textil",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "93b966a428b8f2e4",
+            "name": "Confección y reparación textil",
+            "kind": "effect",
+            "profile": "agile",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere fibras, patrones y suministros. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "TELA-18",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-tela-18.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "84f82d6f2c408ac2",
+    "name": "COC-19",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-coc-19.webp",
+    "system": {
+      "description": "Robot físico especializado en preparación y conservación de alimentos. No genera ingredientes; respeta recetas conocidas.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 3,
+        "int": 4,
+        "car": 1,
+        "ast": 2,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 25,
+        "max": 25
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 4,
+          "Función": "Preparación y conservación de alimentos"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "10 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Preparación y conservación de alimentos",
+          "Requisito": "No genera ingredientes; respeta recetas conocidas."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Cocinas equipadas",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Preparación y conservación de alimentos",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "50286d5721c77b93",
+            "name": "Preparación y conservación de alimentos",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "No genera ingredientes; respeta recetas conocidas. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "COC-19",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-coc-19.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "01edacd300abdd06",
+    "name": "ECO-20",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-eco-20.webp",
+    "system": {
+      "description": "Robot físico especializado en muestreo y registro de biodiversidad. Requiere recipientes y protocolos de muestreo.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 4,
+        "agi": 4,
+        "int": 5,
+        "car": 0,
+        "ast": 5,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 28,
+        "max": 28
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 5,
+          "Función": "Muestreo y registro de biodiversidad"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "14 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Muestreo y registro de biodiversidad",
+          "Requisito": "Requiere recipientes y protocolos de muestreo."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Laboratorio de campo",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 3000,
+          "Alquiler diario X": 300
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Muestreo y registro de biodiversidad",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "d6926c52c8dd3c36",
+            "name": "Muestreo y registro de biodiversidad",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Requiere recipientes y protocolos de muestreo. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 14,
+        "max": 14
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "ECO-20",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-eco-20.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "65f0656cb4380e11",
+    "name": "MENSAJERO-21",
+    "type": "creature",
+    "img": "systems/horizonte-estelar/assets/retratos/robot-mensajero-21.webp",
+    "system": {
+      "description": "Robot físico especializado en entrega de correspondencia y paquetes. Carga y autonomía limitadas por el chasis.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 5,
+        "int": 4,
+        "car": 0,
+        "ast": 4,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 25,
+        "max": 25
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 2,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Tipo": "Robot",
+          "Competencia": 4,
+          "Función": "Entrega de correspondencia y paquetes"
+        },
+        "combate": {
+          "Acción": "Solo perfil y estación autorizados; no concede acciones adicionales."
+        },
+        "recursos": {
+          "Mantenimiento": "Técnico, repuestos y revisión del chasis",
+          "Energía": "12 unidades; suministro compatible",
+          "Integridad": "Reparación compatible; no curación biológica"
+        },
+        "formacion": {
+          "Programación": "Entrega de correspondencia y paquetes",
+          "Requisito": "Carga y autonomía limitadas por el chasis."
+        },
+        "ecologia": {
+          "Vínculo": "Programación y permisos; autonomía según modelo",
+          "habitat": "Rutas urbanas y orbitales autorizadas",
+          "favorableClimate": "Entorno compatible con el diseño",
+          "hostileClimate": "Fuera de especificaciones del chasis o terminal",
+          "adaptations": "Herramientas y sensores de su especialidad",
+          "diet": "Recarga eléctrica compatible",
+          "temperament": "Cooperativo bajo permisos autorizados"
+        },
+        "notas": {
+          "Valor X": 2500,
+          "Alquiler diario X": 250
+        },
+        "identity": {
+          "classification": "Constructo mecánico",
+          "size": "Variable según modelo",
+          "role": "Entrega de correspondencia y paquetes",
+          "origin": "Fabricación tecnológica"
+        },
+        "creatureActions": [
+          {
+            "id": "f0a2f2042370989e",
+            "name": "Entrega de correspondencia y paquetes",
+            "kind": "effect",
+            "profile": "mental",
+            "damage": "",
+            "damageType": "",
+            "bonus": 0,
+            "range": "Según herramientas y estación",
+            "effect": "Carga y autonomía limitadas por el chasis. Resuelve la actividad mediante las reglas de competencia y acción correspondientes."
+          }
+        ]
+      },
+      "energy": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "MENSAJERO-21",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/robot-mensajero-21.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  }
+]

@@ -1,0 +1,1 @@
+0.1.67: 39/59 pruebas superadas, 20 fallos históricos (0.1.66: 38/58; mismos casos con fallo). backgrounds-073.test.mjs verifica 16 trasfondos, campos editables, vínculos, permisos y registro de ficha, mediante simulación; no se ha probado Foundry real. 23 compendios y 479 documentos; validación estructural JSON/HBS correcta.

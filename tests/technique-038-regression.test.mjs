@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {techniqueConfig,techniqueState,techniqueDamage,validateTechnique} from '../scripts/techniques.mjs';
+import {combatParams,combatDialogHTML} from '../scripts/combat.mjs';
+import {chatCard} from '../scripts/checks.mjs';
+import {calculate} from '../scripts/rules.mjs';
+const source=JSON.parse(fs.readFileSync('data/tecnicas.json')).find(i=>i.name==='Golpe de Ki');
+const item={...structuredClone(source),id:'ki-test'};const legacy=structuredClone(item);delete legacy.system.details.techniqueCombat;legacy.system.details.principal['Coste Éter']=2;
+const actor={type:'avatar',isOwner:true,items:new Map([[item.id,item]]),system:{attributes:{ki:2,fue:3,des:3,int:3},access:{ki:true},affinity:'ki',etherMode:'auto',ether:{ki:8},xp:{},health:{value:12,max:12},kinetic:{value:0,max:0}},async update(c){for(const [p,v] of Object.entries(c)){const keys=p.split('.');let obj=this;for(const k of keys.slice(0,-1))obj=obj[k];obj[keys.at(-1)]=v;}}};actor.items[Symbol.iterator]=actor.items.values;
+assert.equal(techniqueConfig(legacy).cost,3);assert.equal(techniqueState(actor,item).damage,'2d3+2');assert.deepEqual(techniqueState(actor,item).spend,{'system.ether.ki':5});
+assert.equal(techniqueDamage({...techniqueConfig(item),damage:'2d3+3'},{ki:4}),'2d3+7');assert.equal(techniqueDamage({...techniqueConfig(item),damage:'4'},{ki:4}),'8');assert.throws(()=>validateTechnique({...techniqueConfig(item),damage:'1d6;alert(1)'}));
+actor.system.ether.ki=2;assert.throws(()=>techniqueState(actor,item),/insuficiente/);actor.system.ether.ki=8;actor.system.access.ki=false;assert.throws(()=>techniqueState(actor,item),/acceso/);actor.system.access.ki=true;
+actor.system.etherMode='manual';actor.system.etherPool={value:9,max:17};assert.deepEqual(techniqueState(actor,item).spend,{'system.etherPool.value':6});actor.system.etherMode='auto';
+const pending=structuredClone(item);pending.system.details.learning={grades:[{marks:3}]};assert.throws(()=>techniqueState(actor,pending),/aprendido/);
+const state=techniqueState(actor,item),a=calculate('avatar',actor.system).a,aim={target:{name:'Objetivo',uuid:'Scene.a.Token.b',dc:10}},form={mode:'normal',zone:'torso',mod:'0',trait:''};assert.equal(combatParams('Golpe de Ki',state.profile,a,form,[],[],false,aim).bonus,2);assert.match(combatDialogHTML('Golpe de Ki',state.profile,a,[],[],false,aim),/Éter: 3/);
+let response=form,messages=[],warnings=[],natural=[6,6,6];class Sheet{};class Roll{constructor(formula){this.formula=formula;}async evaluate(){this.dice=[{results:natural.map(result=>({result}))}];this.total=natural.reduce((s,n)=>s+n,0)+2;return this;}async toMessage(data){messages.push(data);return {getFlag:()=>null,setFlag:async()=>{}};}}
+globalThis.foundry={dice:{Roll},applications:{api:{DocumentSheetV2:Sheet,HandlebarsApplicationMixin:B=>class extends B{},DialogV2:{wait:async()=>response}}}};
+const token={name:'Objetivo',document:{uuid:'Scene.a.Token.b'},actor:{type:'avatar',system:{attributes:{},access:{}}}};
+globalThis.game={user:{targets:new Set([token]),isGM:true},packs:new Map()};globalThis.ui={notifications:{warn:m=>warnings.push(m)}};globalThis.CONFIG={ChatMessage:{documentClass:{getSpeaker:()=>({})}}};
+const {techniqueAction,rerollTest}=await import('../scripts/sheets.mjs');const app={document:actor,_heEditMode:false,async render(){}};const event={preventDefault(){}},button={dataset:{itemId:item.id}};
+response=false;await techniqueAction.call(app,event,button);assert.equal(actor.system.ether.ki,8);assert.equal(messages.length,0);
+response=form;await techniqueAction.call(app,event,button);assert.equal(actor.system.ether.ki,5);assert.equal(messages.length,1);let check=messages[0].flags['horizonte-estelar'].check;assert.equal(check.params.damageFormula,'2d3+2');assert.equal(check.params.etherCost,3);assert.match(chatCard(check.params,check.groups,check.total),/Daño de la técnica: 2d3\+2/);assert.match(chatCard(check.params,check.groups,check.total),/Éter consumido: 3/);
+natural=[1,1,1];await techniqueAction.call(app,event,button);assert.equal(actor.system.ether.ki,2);check=messages[1].flags['horizonte-estelar'].check;assert.doesNotMatch(chatCard(check.params,check.groups,check.total),/data-he-apply-damage/);assert.equal(messages.length,2);
+await techniqueAction.call(app,event,button);assert.equal(messages.length,2);assert.match(warnings.at(-1),/insuficiente/);actor.system.inspiration=true;natural=[6,6,6];await rerollTest.call(app,event);assert.equal(actor.system.ether.ki,2);assert.equal(actor.system.inspiration,false);assert.equal(messages.length,3);assert.equal(messages[2].flags['horizonte-estelar'].check.repeated,true);
+assert.equal(JSON.parse(fs.readFileSync('system.json')).version,'0.1.31');console.log('OK: Golpe de Ki antiguo y actual, ataque automático, coste en reserva Ki/manual, requisitos, cancelación, éxito/fallo, chat y bloqueo por Éter insuficiente (simulación).');

@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {addCombatItem} from '../scripts/combat-items.mjs';
+import {combatRows} from '../scripts/combat.mjs';
+let seq=0,created=0,opened=0;
+const collection=new Map();collection[Symbol.iterator]=collection.values;
+const actor={uuid:'Actor.test',type:'avatar',documentName:'Actor',isOwner:true,items:collection,system:{attributes:{},access:{}},async createEmbeddedDocuments(type,sources){assert.equal(type,'Item');return sources.map(s=>{created++;const item=mk(s,this);collection.set(item.id,item);return item;});}};
+function mk(s,parent=null){const id=s._id??String(++seq);return {...structuredClone(s),id,documentName:'Item',parent,uuid:parent?`${parent.uuid}.Item.${id}`:s.uuid??`Item.${id}`,system:{durability:{max:0,value:0},...structuredClone(s.system)},sheet:{async render(){opened++;}},getFlag(scope,k){return this.flags?.[scope]?.[k];},async update(c){this.system.equipped=c['system.equipped'];},toObject(){return structuredClone(s);}};}
+const src=mk({name:'Daga',type:'weapon',uuid:'Compendium.horizonte-estelar.armas.Item.daga',_id:'daga',system:{physical:true,equipped:false,details:{propiedades:{Impacto:1,Daño:'1d6'}}}});
+const armor=mk({name:'Escudo',type:'armor',system:{physical:true,equipped:false,blockBonus:2}});
+const technique=mk({name:'Barrera',type:'technique',system:{physical:false}});
+const w=await addCombatItem(actor,'weapon',src);assert.equal(w.system.equipped,true);assert.equal(src.system.equipped,false);assert.equal(w.system.details.propiedades.Impacto,1);assert.equal(w.getFlag('horizonte-estelar','combatSource'),src.uuid);assert.equal(collection.size,1);
+assert.equal(await addCombatItem(actor,'weapon',src),w);assert.equal(collection.size,1);
+await w.update({'system.equipped':false});assert.equal(await addCombatItem(actor,'weapon',w),w);assert.equal(w.system.equipped,true);assert.equal(collection.size,1);
+const a=await addCombatItem(actor,'armor',armor);const t=await addCombatItem(actor,'technique',technique);assert.equal(a.system.equipped,true);assert.equal(t.system.physical,false);assert.equal(t.system.equipped,false);assert.equal(combatRows(actor).weapons.length,1);assert.equal(combatRows(actor).armor.length,1);
+await assert.rejects(addCombatItem(actor,'armor',src),/no corresponde/);await assert.rejects(addCombatItem(actor,'generic',src));await assert.rejects(addCombatItem({...actor,isOwner:false},'weapon',src));assert.equal(collection.size,3);
+for(const type of ['weapon','armor','technique']){const i=await addCombatItem(actor,type);assert.equal(i.type,type);assert.equal(i.system.physical,type!=='technique');assert.equal(i.system.equipped,type!=='technique');}
+assert.equal(collection.size,6);
+const old=mk({name:'Espada importada',type:'weapon',_stats:{compendiumSource:'Compendium.test.armas.Item.espada'},system:{equipped:false}},actor);collection.set(old.id,old);const oldSource=mk({name:'Espada',type:'weapon',uuid:'Compendium.test.armas.Item.espada',system:{}});assert.equal(await addCombatItem(actor,'weapon',oldSource),old);assert.equal(old.system.equipped,true);
+w.system.durability={max:10,value:0};assert.ok(combatRows(actor).brokenWeapons.some(x=>x.id===w.id));assert.ok(!combatRows(actor).weapons.some(x=>x.id===w.id));
+class Sheet{};globalThis.foundry={applications:{api:{DocumentSheetV2:Sheet,HandlebarsApplicationMixin:B=>class extends B{}}}};globalThis.game={packs:new Map()};let warnings=[];globalThis.ui={notifications:{warn:m=>warnings.push(m)}};globalThis.CONFIG={Item:{documentClass:{fromDropData:async()=>src}}};
+const {createCombatItem,handleCombatDrop}=await import('../scripts/sheets.mjs');const app={document:actor,_heEditMode:true,async render(){}};const event={preventDefault(){},stopImmediatePropagation(){},dataTransfer:{getData:()=>JSON.stringify({type:'Item',uuid:src.uuid})}};
+await createCombatItem.call(app,event,{dataset:{heCombatCreate:'technique'}});assert.equal(opened,1);const count=collection.size;await handleCombatDrop(app,event,{dataset:{heCombatDrop:'weapon'}});assert.equal(collection.size,count);app._heEditMode=false;await createCombatItem.call(app,event,{dataset:{heCombatCreate:'armor'}});assert.equal(collection.size,count);await handleCombatDrop(app,event,{dataset:{heCombatDrop:'armor'}});assert.equal(collection.size,count);assert.equal(warnings.length,0);
+const template=fs.readFileSync(new URL('../templates/actor-025.hbs',import.meta.url),'utf8');for(const type of ['weapon','armor','technique']){assert.ok(template.includes(`data-he-combat-drop="${type}"`));assert.ok(template.includes(`data-he-combat-create="${type}"`));}assert.equal(JSON.parse(fs.readFileSync(new URL('../system.json',import.meta.url),'utf8')).version,'0.1.18');console.log('OK: creación, arrastre, equipo, reutilización por UUID/procedencia, tipos, permisos, modo bloqueado, objetos rotos y apertura de ficha (simulado).');

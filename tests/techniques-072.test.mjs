@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {techniqueDefinition,techniqueDefinitionChanges,techniqueConfig,techniqueSummary,techniqueState,validateTechnique} from '../scripts/techniques.mjs';
+import {etherState} from '../scripts/rules.mjs';
+import {blueprintData} from '../scripts/blueprints.mjs';
+const item={type:'technique',name:'Mixta',system:{details:{techniqueCombat:{enabled:true,mode:'check',affinity:'psy',mental:'int',costs:{psy:2,ki:1,per:0},profileKeys:['psy','int','ki'],damage:'',kiMultiplier:0,damageType:'',bonus:0}}}};
+const actor={type:'avatar',system:{attributes:{int:2,psy:3,ki:2},access:{psy:true,ki:true},affinity:'psy',etherMode:'auto',ether:{psy:6,ki:2},xp:{},health:{value:12,max:12},kinetic:{value:0,max:0}}};
+const pools=etherState(actor.type,actor.system).pools;const state=techniqueState(actor,item);assert.equal(state.config.cost,3);assert.equal(state.damage,'');assert.deepEqual(state.spend,{'system.ether.psy':pools.find(p=>p.key==='psy').value-2,'system.ether.ki':pools.find(p=>p.key==='ki').value-1});
+actor.system.ether.ki=0;assert.throws(()=>techniqueState(actor,item),/insuficiente/);assert.equal(actor.system.ether.psy,6);actor.system.ether.ki=2;
+actor.system.access.ki=false;assert.throws(()=>techniqueState(actor,item),/acceso/);actor.system.access.ki=true;
+const original=item.system.details.techniqueCombat;item.system.details.techniqueCombat={...original,costs:{psy:5,ki:4,per:0}};assert.throws(()=>techniqueState(actor,item),/capacidad modular/);item.system.details.techniqueCombat=original;
+actor.system.etherMode='manual';actor.system.etherPool={value:9,max:12};assert.throws(()=>techniqueState(actor,item),/reservas independientes/);actor.system.etherMode='auto';
+item.system.details.techniqueCombat={...original,mode:'effect'};assert.equal(techniqueState(actor,item).damage,'');assert.throws(()=>validateTechnique({...original,mode:'attack'}),/fórmula/);assert.throws(()=>validateTechnique({...original,profileKeys:['psy','psy','ki']}),/distintos/);
+item.system.details.learning={grades:[{marks:3}]};assert.throws(()=>techniqueState(actor,item),/aprendido/);item.system.details.study={grade:1,marks:0};assert.equal(techniqueState(actor,item).config.cost,3);
+let change=techniqueDefinitionChanges(item,'modules',{name:'Alcance',affinity:'psy',cost:1,purpose:'Alcance',requirements:'Aprendido',marks:3,effect:'Mayor alcance'});item.system.details.techniqueDefinition=change['system.details.techniqueDefinition'];assert.equal(techniqueDefinition(item).modules[0].cost,1);assert.equal(techniqueState(actor,item).config.cost,3);change=techniqueDefinitionChanges(item,'modules',{remove:true},0);assert.equal(change['system.details.techniqueDefinition'].modules.length,0);
+const catalog=JSON.parse(fs.readFileSync('data/tecnicas.json'));const legacy=catalog.find(x=>x.name==='Golpe de Ki');assert.equal(techniqueConfig(legacy).cost,3);assert.equal(techniqueSummary(legacy).costs.ki,3);
+const manifest=JSON.parse(fs.readFileSync('system.json'));assert.equal(manifest.documentTypes.Item.recipe,undefined);const plans=JSON.parse(fs.readFileSync('data/recetas.json'));assert.equal(plans.length,7);assert.ok(plans.every(x=>x.type==='blueprint'));for(const id of ['78a969ca5343e48c','e35d0ce7292f334f'])assert.ok(blueprintData(plans.find(x=>x._id===id)).profile.product);
+console.log('OK: costes mixtos, capacidad, acceso, reserva insuficiente, modos no ofensivos, aprendizaje, módulos y conversión de recetas.');

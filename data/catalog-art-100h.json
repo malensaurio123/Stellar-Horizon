@@ -1,0 +1,132 @@
+{
+  "profesiones": [
+    {
+      "id": "3cfb7e8859a06faa",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-guerrero.webp",
+      "token": false
+    },
+    {
+      "id": "ad7135bc7ed24ffc",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-barbaro.webp",
+      "token": false
+    },
+    {
+      "id": "931322527021f990",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-caballero.webp",
+      "token": false
+    },
+    {
+      "id": "da1bda213e4e1a4b",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-monje-marcial.webp",
+      "token": false
+    },
+    {
+      "id": "7a8cd2d52f0fb017",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-picaro.webp",
+      "token": false
+    },
+    {
+      "id": "ccf2298efcc5e973",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-explorador.webp",
+      "token": false
+    },
+    {
+      "id": "cc45fca3859b2ab8",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-cazador.webp",
+      "token": false
+    },
+    {
+      "id": "47c4c112f0d5de02",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-bardo.webp",
+      "token": false
+    },
+    {
+      "id": "4f60303f75f87d7b",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-mago.webp",
+      "token": false
+    },
+    {
+      "id": "1dbf7cb62e950eb5",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-hechicero.webp",
+      "token": false
+    },
+    {
+      "id": "f336e2923447efaf",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-sanador.webp",
+      "token": false
+    },
+    {
+      "id": "79ab6e07f9c8361d",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-alquimista.webp",
+      "token": false
+    },
+    {
+      "id": "36accc363f971c4b",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-herrero.webp",
+      "token": false
+    },
+    {
+      "id": "317435db9d46c6b9",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-artifice.webp",
+      "token": false
+    },
+    {
+      "id": "55f13cfb1349a0ca",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-tecnomante.webp",
+      "token": false
+    },
+    {
+      "id": "7db17f6c0c28b879",
+      "old": [
+        "icons/svg/item-bag.svg"
+      ],
+      "img": "systems/horizonte-estelar/assets/retratos/profesion-soldado.webp",
+      "token": false
+    }
+  ]
+}

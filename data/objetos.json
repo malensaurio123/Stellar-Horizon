@@ -1,0 +1,812 @@
+[
+  {
+    "_id": "4a2fc438f52fcdad",
+    "name": "Cuaderno de viaje",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-cuaderno-de-viaje.webp",
+    "system": {
+      "description": "Registro personal de expediciones.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.2,
+      "price": 10,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.3
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "56c5f50f83d03ed0",
+    "name": "Carta estelar impresa",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-carta-estelar-impresa.webp",
+    "system": {
+      "description": "Mapa de rutas conocidas.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.1,
+      "price": 35,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.15
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "407da80d588a35ef",
+    "name": "Moneda conmemorativa de Xerish",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-moneda-conmemorativa-de-xerish.webp",
+    "system": {
+      "description": "Recuerdo de una feria galáctica.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.02,
+      "price": 12,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.03
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "aafb2b76948dbf3a",
+    "name": "Medallón de viajero",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-medallon-de-viajero.webp",
+    "system": {
+      "description": "Recuerdo personal.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.04,
+      "price": 15,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.06
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "169fa81bd162ecef",
+    "name": "Fotografía holográfica",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-fotografia-holografica.webp",
+    "system": {
+      "description": "Recuerdo de una expedición.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.05,
+      "price": 20,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.075
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "00abdfdc14d9c63a",
+    "name": "Juego de dados",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-juego-de-dados.webp",
+    "system": {
+      "description": "Accesorio de entretenimiento.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.1,
+      "price": 8,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.15
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "5801339e6612832e",
+    "name": "Set de cubiertos",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-set-de-cubiertos.webp",
+    "system": {
+      "description": "Utensilios de viaje.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.2,
+      "price": 10,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.3
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "f94399e44f9a3e31",
+    "name": "Taza de estación",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-taza-de-estacion.webp",
+    "system": {
+      "description": "Recipiente doméstico.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.2,
+      "price": 6,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.3
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "45477bd4dad49f36",
+    "name": "Manta de hogar",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-manta-de-hogar.webp",
+    "system": {
+      "description": "Tejido doméstico.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.9,
+      "price": 20,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 1.35
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "cb5b527a42750b11",
+    "name": "Almohada plegable",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-almohada-plegable.webp",
+    "system": {
+      "description": "Accesorio de descanso.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.3,
+      "price": 15,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.45
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "dca2f3e8bd72b047",
+    "name": "Reloj de bolsillo",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-reloj-de-bolsillo.webp",
+    "system": {
+      "description": "Medición del tiempo.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.1,
+      "price": 35,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.15
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "7a4423682d6fe6fe",
+    "name": "Broche de familia",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-broche-de-familia.webp",
+    "system": {
+      "description": "Adorno personal.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.03,
+      "price": 20,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.045
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "c43f2b1bf512e1c5",
+    "name": "Insignia de gremio",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-insignia-de-gremio.webp",
+    "system": {
+      "description": "Identificación narrativa.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.02,
+      "price": 15,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.03
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "89b6738440b6355f",
+    "name": "Pañuelo bordado",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-panuelo-bordado.webp",
+    "system": {
+      "description": "Prenda decorativa.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.05,
+      "price": 6,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.075
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "74b367b7a3328d76",
+    "name": "Cuerda decorativa",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-cuerda-decorativa.webp",
+    "system": {
+      "description": "Accesorio artesanal.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.1,
+      "price": 5,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.15
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "1ea3b98376adee10",
+    "name": "Caja musical",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-caja-musical.webp",
+    "system": {
+      "description": "Objeto de entretenimiento.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.4,
+      "price": 45,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.6
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "acec53523b70dc02",
+    "name": "Tablero de estrategia",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-tablero-de-estrategia.webp",
+    "system": {
+      "description": "Juego de mesa.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.8,
+      "price": 40,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 1.2
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "68f060fb7896578f",
+    "name": "Figura de nave",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-figura-de-nave.webp",
+    "system": {
+      "description": "Miniatura decorativa.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.3,
+      "price": 25,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.45
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "a77ab2ae48be4855",
+    "name": "Lámpara ornamental",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-lampara-ornamental.webp",
+    "system": {
+      "description": "Iluminación de hogar.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.6,
+      "price": 30,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.9
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "7a503a4e36bd8f9b",
+    "name": "Vasija cerámica",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-vasija-ceramica.webp",
+    "system": {
+      "description": "Objeto doméstico.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.8,
+      "price": 15,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 1.2
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "ddbd1e012b85dc49",
+    "name": "Jarrón de vidrio",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-jarron-de-vidrio.webp",
+    "system": {
+      "description": "Decoración doméstica.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.7,
+      "price": 25,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 1.05
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "5445d43b7b01b73c",
+    "name": "Libro de cuentas vacío",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-libro-de-cuentas-vacio.webp",
+    "system": {
+      "description": "Registro comercial.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.3,
+      "price": 12,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.45
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "a360007ee1656df9",
+    "name": "Pluma de escritura",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-pluma-de-escritura.webp",
+    "system": {
+      "description": "Instrumento de escritura.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.03,
+      "price": 8,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.045
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "442a94f16c1e4b56",
+    "name": "Tintero sellado",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-tintero-sellado.webp",
+    "system": {
+      "description": "Tinta de escritura.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.1,
+      "price": 7,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.15
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "9bedeebe5e3ada25",
+    "name": "Rollo de papel",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-rollo-de-papel.webp",
+    "system": {
+      "description": "Material de escritura.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.2,
+      "price": 5,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.3
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "c5b2e1a95d4d614e",
+    "name": "Postal de Crysal",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-postal-de-crysal.webp",
+    "system": {
+      "description": "Recuerdo turístico.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.01,
+      "price": 3,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.015
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "af7594013a67b793",
+    "name": "Collar de cuentas",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-collar-de-cuentas.webp",
+    "system": {
+      "description": "Adorno personal.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.06,
+      "price": 12,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.09
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "bd37219d3ebe26d4",
+    "name": "Estatuilla de ciervo",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-estatuilla-de-ciervo.webp",
+    "system": {
+      "description": "Decoración artesanal.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.2,
+      "price": 22,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.3
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "2493b4589f7ae0e2",
+    "name": "Llavero orbital",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-llavero-orbital.webp",
+    "system": {
+      "description": "Recuerdo de estación.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.03,
+      "price": 5,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.045
+        }
+      }
+    },
+    "effects": []
+  },
+  {
+    "_id": "ee471d55e3c5ed07",
+    "name": "Paquete de tela decorativa",
+    "type": "generic",
+    "img": "systems/horizonte-estelar/assets/retratos/objeto-paquete-de-tela-decorativa.webp",
+    "system": {
+      "description": "Tejido para obsequio.",
+      "notes": "",
+      "quantity": 1,
+      "weight": 0.4,
+      "price": 18,
+      "rarity": "Común",
+      "quality": "Estándar",
+      "durability": {
+        "value": 0,
+        "max": 0
+      },
+      "physical": true,
+      "equipped": false,
+      "details": {
+        "storageDimensions": {
+          "volume": 0.6
+        }
+      }
+    },
+    "effects": []
+  }
+]

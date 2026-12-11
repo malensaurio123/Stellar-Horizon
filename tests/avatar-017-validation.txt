@@ -1,0 +1,1 @@
+OK: Vida (factor anterior 0), XP de Vida/Éter/Percepción, restricciones, descansos, identidad y contexto de ficha; API de catálogo simulada.

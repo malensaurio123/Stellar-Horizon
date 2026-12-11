@@ -1,0 +1,23 @@
+export const BLUEPRINT_COMPLEXITY=['Sin definir','Sencilla','Profesional','Especializada'];
+export const BLUEPRINT_WORKSHOPS=['Sin definir','No requerida','Improvisado','Artesanal','Profesional','Industrial','Arcanotecnológico/especializado'];
+export const BLUEPRINT_QUALITY=['Deficiente','Estándar','Buena','Excelente','Excepcional'];
+export const BLUEPRINT_ATTRIBUTES=['FUE','DES','VIT','AGI','INT','CAR','AST','SUERTE','Psy','Ki','PER'];
+const str=v=>String(v??'').trim(), rows=v=>Array.isArray(v)?v:[];
+const num=(v,min=0,max=1e9,integer=false)=>{const n=Number(v);if(v===''||v==null||!Number.isFinite(n)||n<min||n>max||(integer&&!Number.isSafeInteger(n)))throw Error('Valor numérico inválido.');return n;};
+const choose=(v,a)=>{if(!a.includes(v))throw Error('Opción inválida.');return v;};
+const name=v=>{const s=str(v);if(!s)throw Error('Introduce un nombre.');return s;};
+const round=v=>Math.round(v*100)/100;
+export function blueprintData(item){const d=item.system?.details??{},b=d.blueprint??{},p=b.profile??{},r=b.requirements??{},q=b.quality??{},c=b.costs??{};const materials=rows(b.materials).map(m=>({...m,subtotal:round(m.quantity*m.price)}));const stages=rows(b.stages);const materialCost=round(materials.reduce((sum,m)=>sum+m.subtotal,0));const costs={services:0,installation:0,energy:0,other:0,...c};const profile={product:str(d.principal?.Producto),productUuid:'',quantity:1,complexity:'Sin definir',time:'',author:'',restrictions:'',...p};return {profile,requirements:{knowledge:str(d.propiedades?.Requisitos),tools:'',workshop:'Sin definir',conditions:'',energy:'',...r},quality:{target:'Estándar',materialsMax:'',toolsMax:'',knowledgeMax:'',effects:'',defects:'',...q},costs,materials,minimums:rows(b.minimums),stages,materialCost,directCost:round(materialCost*profile.quantity+costs.services+costs.installation+costs.energy+costs.other),stageHours:round(stages.reduce((sum,s)=>sum+s.hours,0)),legacyStages:str(d.fabricacion?.Etapas),legacyComplications:str(d.fabricacion?.Complicaciones),hasStages:stages.length>0};}
+export function blueprintChanges(item,section,f,index=-1){if(item.type!=='blueprint')throw Error('Solo planos.');const b=structuredClone(item.system?.details?.blueprint??{});const d=blueprintData(item);let value;
+ switch(section){
+ case 'profile':value={product:name(f.product),productUuid:str(f.productUuid),quantity:num(f.quantity,1,999999,true),complexity:choose(f.complexity,BLUEPRINT_COMPLEXITY),time:str(f.time),author:str(f.author),restrictions:str(f.restrictions)};break;
+ case 'requirements':value={knowledge:str(f.knowledge),tools:str(f.tools),workshop:choose(f.workshop,BLUEPRINT_WORKSHOPS),conditions:str(f.conditions),energy:str(f.energy)};break;
+ case 'quality':value={target:choose(f.target,BLUEPRINT_QUALITY),materialsMax:str(f.materialsMax),toolsMax:str(f.toolsMax),knowledgeMax:str(f.knowledgeMax),effects:str(f.effects),defects:str(f.defects)};for(const k of ['materialsMax','toolsMax','knowledgeMax'])if(value[k])choose(value[k],BLUEPRINT_QUALITY);break;
+ case 'costs':value=Object.fromEntries(['services','installation','energy','other'].map(k=>[k,num(f[k])]));break;
+ case 'materials':value={name:name(f.name),uuid:str(f.uuid),quantity:num(f.quantity,0.000001),unit:name(f.unit),price:num(f.price),substitute:str(f.substitute),function:str(f.function)};break;
+ case 'minimums':value={attribute:choose(f.attribute,BLUEPRINT_ATTRIBUTES),minimum:num(f.minimum,0,10,true),condition:str(f.condition)};if(d.minimums.some((m,i)=>i!==index&&m.attribute===value.attribute))throw Error('El atributo ya tiene un requisito.');break;
+ case 'stages':value={name:name(f.name),attribute:choose(f.attribute,['Sin prueba',...BLUEPRINT_ATTRIBUTES]),dc:f.attribute==='Sin prueba'?null:num(f.dc,1,999,true),hours:num(f.hours),requirements:str(f.requirements),resources:str(f.resources),responsible:str(f.responsible),complications:str(f.complications),resolution:str(f.resolution)};break;
+ default:throw Error('Sección inválida.');}
+ if(['materials','minimums','stages'].includes(section)){const list=d[section].map(({subtotal,...x})=>x);if(index===-1)list.push(value);else{if(!Number.isInteger(index)||!list[index])throw Error('Registro inexistente.');list[index]=value;}b[section]=list;}else b[section]=value;
+ return {'system.details.blueprint':b};}
+export function blueprintRemove(item,section,index){if(item.type!=='blueprint'||!['materials','minimums','stages'].includes(section))throw Error('Sección inválida.');const b=structuredClone(item.system?.details?.blueprint??{});if(!Number.isInteger(index)||!b[section]?.[index])throw Error('Registro inexistente.');b[section].splice(index,1);return {'system.details.blueprint':b};}

@@ -1,0 +1,34 @@
+/* Identidad visual */
+.he-sheet,.he-resource-dialog,.he-check-dialog,.he-choice-dialog{--he-bg:#091722;--he-panel:#102735;--he-line:#2b5364;--he-cyan:#8de4ef;--he-text:#e1eef3;--he-muted:#a3bcc7;color-scheme:dark;font-family:system-ui,Segoe UI,sans-serif;}
+.he-sheet .he-tablet{padding:12px;gap:10px;background:linear-gradient(145deg,#0a1a27,#102a38);box-shadow:none;border:1px solid #356879;}
+.he-sheet .he-header,.he-sheet .he-index,.he-sheet .he-panel{border-radius:9px;border:1px solid var(--he-line);background:var(--he-panel);box-shadow:0 2px 6px #0002;}
+.he-sheet .he-header{padding:12px;}.he-sheet .he-panel{padding:12px;margin-bottom:10px;}.he-sheet .he-panel h3{color:var(--he-cyan);font-size:14px;font-weight:650;letter-spacing:.025em;border-bottom:1px solid var(--he-line);padding-bottom:7px;margin:0 0 10px;}
+.he-sheet .he-index{padding:8px;gap:4px;}.he-sheet .he-index button{border-radius:6px;min-height:32px;text-align:left;}.he-sheet .he-index button.active{background:#1e4353;color:#e5faff;border-color:#5096a9;}
+.he-sheet .he-entry,.he-sheet .he-attr,.he-sheet .he-record>div{border-radius:6px;min-width:0;}.he-sheet .he-record dt{color:var(--he-muted);}.he-sheet .he-record dd{overflow-wrap:anywhere;}.he-sheet .he-portrait{border-radius:9px;box-shadow:none;}
+.he-sheet :is(input:not([type=checkbox]):not([type=radio]),select,textarea),:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) :is(input:not([type=checkbox]):not([type=radio]),select,textarea){background:#091d29;color:var(--he-text);border:1px solid #3c6173;border-radius:6px;padding:5px 8px;min-height:28px;}
+.he-sheet :is(input,select,textarea):focus,:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) :is(input,select,textarea):focus{outline:1px solid #8de4ef;outline-offset:1px;box-shadow:none;}
+.he-sheet button:not(:disabled):hover,:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) button:not(:disabled):hover{border-color:#83c9d9;color:#e9fbff;}
+.he-sheet .he-attr input{padding:2px;text-align:center;}.he-sheet input.he-title{font-size:21px;background:transparent;border:0;border-bottom:1px solid #365e70;border-radius:0;}
+/* Ventanas de configuración */
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) .window-content{background:var(--he-bg);color:var(--he-text);padding:14px;overflow:auto;}
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) .window-header{background:#122c3a;border-bottom:1px solid #3e7588;color:var(--he-cyan);}
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) :is(.he-dialog-fields,.he-check-dialog-body,.he-choice){display:grid;gap:10px;min-width:0;padding:12px;border:1px solid var(--he-line);border-radius:9px;background:var(--he-panel);}
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) label{color:#c4dbe4;min-width:0;overflow-wrap:anywhere;font-size:12px;}
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) :is(h3,h4,summary){color:var(--he-cyan);font-weight:600;}
+:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) button{border-radius:6px;min-height:30px;}
+/* Ayuda en el manual */
+.he-sheet :is(.he-adjust-hint,.he-narrative-hint,.he-combat-drop-hint,.he-inventory-drop-hint),:is(.he-resource-dialog,.he-check-dialog,.he-choice-dialog) .he-check-note{display:none!important;}
+.he-check-dialog .he-aim-chance{display:none!important;}
+
+/* Chat de combate libre */
+.he-roll-card.he-free-roll .he-roll-numbers{grid-template-columns:1fr;}
+.he-roll-card.he-free-roll .he-roll-result{background:#142e3b;border-color:#42677c;color:#b9e7f6;}
+.he-roll-card.he-free-roll.critical .he-roll-result{color:#f1d08b;border-color:#b7964d;}
+.he-roll-card.he-free-roll.fumble .he-roll-result{color:#ffb0a2;border-color:#ae6c63;}
+.he-free-damage .he-damage-value{font-size:25px;font-weight:800;color:#ffd1a1;font-variant-numeric:tabular-nums;}
+.he-free-damage .he-free-damage-record{text-align:left;background:#102d3c;padding:5px 7px;border-radius:4px;border:1px solid #315568;}
+.he-free-damage .he-free-damage-record strong{color:#c4e5ee;}
+.he-free-damage [data-he-target-name]{overflow-wrap:anywhere;}
+
+/* --- Chat compacto --- */
+.he-compact-chat .he-roll-card .he-check-sets { display: none; }

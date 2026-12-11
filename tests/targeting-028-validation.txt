@@ -1,0 +1,2 @@
+OK: 13.038 probabilidades, zonas, objetivo, bonos, modos, validación, actualización del diálogo, chat y defensa enfrentada.
+OK: flujo arma de ficha, mensaje nativo único, objetivo visible y protección de datos no autorizados.

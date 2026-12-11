@@ -1,0 +1,3734 @@
+[
+  {
+    "_id": "a5dc1e5b8eb8262e",
+    "name": "Mara, herrera",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-mara-herrera.webp",
+    "system": {
+      "description": "Mara, herrera — herrera de Vulkar. Franca y exigente; juzga el trabajo por sus resultados. Su actividad se desarrolla en Taller de la Brasa.",
+      "attributes": {
+        "fue": 4,
+        "des": 5,
+        "vit": 4,
+        "agi": 2,
+        "int": 4,
+        "car": 2,
+        "ast": 3,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Profesional NPC disponible para encargos de metalurgia."
+        },
+        "npcProfile": {
+          "species": "Enano",
+          "occupation": "Herrera",
+          "location": "Vulkar",
+          "faction": "Taller de la Brasa",
+          "attitude": "Amistosa",
+          "personality": "Franca y exigente; juzga el trabajo por sus resultados.",
+          "relationships": "Ivo, piloto; Nara, alquimista",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "f1dcf60fe012ecb2",
+              "name": "Acero templado",
+              "quantity": 5,
+              "price": 30,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.6dbae798a060f9b6"
+            },
+            {
+              "id": "ecd5c9a844a7d91e",
+              "name": "Cobre",
+              "quantity": 5,
+              "price": 12,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "9b0199f10d2a0cf4",
+              "name": "Acero templado",
+              "quantity": 3,
+              "price": 21.0,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.6dbae798a060f9b6"
+            },
+            {
+              "id": "ef8077715748fac7",
+              "name": "Cobre",
+              "quantity": 3,
+              "price": 8.4,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            }
+          ],
+          "services": [
+            {
+              "id": "4be77a3f506cb918",
+              "name": "Revisión y reparación de herramientas",
+              "price": 35,
+              "currency": "Xenny",
+              "time": "2 horas",
+              "requirements": "Traer la pieza y materiales de reparación.",
+              "description": "Herrera: revisión y reparación de herramientas conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "acb1b81a1ffda04f",
+              "name": "Metal sin marca",
+              "status": "Disponible",
+              "objective": "Recuperar una muestra de metal de un puesto minero abandonado.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "90 Xenny y diagnóstico de una pieza",
+              "deadline": "Vulkar",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Enano",
+      "job": "Herrera",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Mara, herrera",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-mara-herrera.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "cc715e83f3283fea",
+    "name": "Ivo, piloto",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-ivo-piloto.webp",
+    "system": {
+      "description": "Ivo, piloto — piloto de Marea Nacarada. Bromista, prudente al evaluar rutas y meteorología. Su actividad se desarrolla en Transporte independiente.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 3,
+        "agi": 5,
+        "int": 4,
+        "car": 2,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Piloto contratado; familiarización convencional."
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Piloto",
+          "location": "Marea Nacarada",
+          "faction": "Transporte independiente",
+          "attitude": "Neutral",
+          "personality": "Bromista, prudente al evaluar rutas y meteorología.",
+          "relationships": "Mara, herrera; Varek Thal",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "238fba274b59cfe6",
+              "name": "Transporte local contratado",
+              "price": 70,
+              "currency": "Xenny",
+              "time": "1 trayecto",
+              "requirements": "Ruta y carga declaradas.",
+              "description": "Piloto: transporte local contratado conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "3e81df468f82bb09",
+              "name": "Carga extraviada",
+              "status": "Disponible",
+              "objective": "Localizar un contenedor perdido en un puerto flotante.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "120 Xenny y transporte local",
+              "deadline": "Marea Nacarada",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Piloto",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Ivo, piloto",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-ivo-piloto.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "f48464f28d1819ae",
+    "name": "Nara, alquimista",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-nara-alquimista.webp",
+    "system": {
+      "description": "Nara, alquimista — alquimista de Nethyra IV. Curiosa, metódica; anota cada hallazgo. Su actividad se desarrolla en Laboratorio de humedal.",
+      "attributes": {
+        "fue": 1,
+        "des": 4,
+        "vit": 2,
+        "agi": 2,
+        "int": 5,
+        "car": 3,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": false,
+        "ki": false,
+        "per": false
+      },
+      "health": {
+        "value": 18,
+        "max": 18
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Profesional NPC que fabrica y estudia preparados."
+        },
+        "npcProfile": {
+          "species": "Gnomo",
+          "occupation": "Alquimista",
+          "location": "Nethyra IV",
+          "faction": "Laboratorio de humedal",
+          "attitude": "Amistosa",
+          "personality": "Curiosa, metódica; anota cada hallazgo.",
+          "relationships": "Mara, herrera; Elian Voss",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "e51f314d63709863",
+              "name": "Agua purificada",
+              "quantity": 5,
+              "price": 3,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.98a67d1cd6a7f89b"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "f66ae66fa551b16c",
+              "name": "Agua purificada",
+              "quantity": 3,
+              "price": 2.1,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.98a67d1cd6a7f89b"
+            }
+          ],
+          "services": [
+            {
+              "id": "03045c07cee63e1f",
+              "name": "Identificación de reactivos ficticios",
+              "price": 30,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Entregar muestra sellada.",
+              "description": "Alquimista: identificación de reactivos ficticios conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "53e8751d249a3222",
+              "name": "Esporas raras",
+              "status": "Disponible",
+              "objective": "Recoger muestras de hongos de un humedal autorizado.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "80 Xenny y análisis de muestras",
+              "deadline": "Nethyra IV",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Gnomo",
+      "job": "Alquimista",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Nara, alquimista",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-nara-alquimista.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "fca3ee39a74088dd",
+    "name": "Brakka Dorn",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-brakka-dorn.webp",
+    "system": {
+      "description": "Brakka Dorn — capitana de escolta de Vulkar. Directa, protectora con su equipo; exige acuerdos claros. Su actividad se desarrolla en Compañía del Paso.",
+      "attributes": {
+        "fue": 5,
+        "des": 4,
+        "vit": 5,
+        "agi": 3,
+        "int": 3,
+        "car": 4,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 1,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "ki",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 27,
+        "max": 27
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 11,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Capitana de escolta"
+        },
+        "npcProfile": {
+          "species": "Orco",
+          "occupation": "Capitana de escolta",
+          "location": "Vulkar",
+          "faction": "Compañía del Paso",
+          "attitude": "Neutral",
+          "personality": "Directa, protectora con su equipo; exige acuerdos claros.",
+          "relationships": "Mara, herrera; Darek Ignis",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "cd3597e3f2577f9b",
+              "name": "Escolta de caravana",
+              "price": 110,
+              "currency": "Xenny",
+              "time": "1 jornada",
+              "requirements": "Ruta acordada y suministros.",
+              "description": "Capitana de escolta: escolta de caravana conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "6915126d325d6b3f",
+              "name": "Paso bloqueado",
+              "status": "Disponible",
+              "objective": "Acompañar una caravana hasta un refugio seguro.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "160 Xenny",
+              "deadline": "Vulkar",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Orco",
+      "job": "Capitana de escolta",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Brakka Dorn",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-brakka-dorn.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "2d4a8f11c1d3c1a7",
+    "name": "Elian Voss",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-elian-voss.webp",
+    "system": {
+      "description": "Elian Voss — médico de Elaris. Sereno, habla con precisión y escucha antes de intervenir. Su actividad se desarrolla en Clínica del Bosque.",
+      "attributes": {
+        "fue": 1,
+        "des": 4,
+        "vit": 3,
+        "agi": 2,
+        "int": 6,
+        "car": 3,
+        "ast": 4,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 14
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Médico"
+        },
+        "npcProfile": {
+          "species": "Elfo",
+          "occupation": "Médico",
+          "location": "Elaris",
+          "faction": "Clínica del Bosque",
+          "attitude": "Amistosa",
+          "personality": "Sereno, habla con precisión y escucha antes de intervenir.",
+          "relationships": "Nara, alquimista; Aurelia Sol",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "2e0c92a436290840",
+              "name": "Consulta y diagnóstico",
+              "price": 40,
+              "currency": "Xenny",
+              "time": "30 minutos",
+              "requirements": "Paciente y antecedentes disponibles.",
+              "description": "Médico: consulta y diagnóstico conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "13b4903d7c5f46bc",
+              "name": "Medicinas pendientes",
+              "status": "Disponible",
+              "objective": "Entregar suministros sanitarios a un puesto remoto.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "100 Xenny y una consulta",
+              "deadline": "Elaris",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Elfo",
+      "job": "Médico",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Elian Voss",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-elian-voss.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "bb7f0c16be294f8b",
+    "name": "Perrin Tallo",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-perrin-tallo.webp",
+    "system": {
+      "description": "Perrin Tallo — comerciante de Arenis. Afable, negocia con humor y recuerda los favores. Su actividad se desarrolla en Caravana del Alba.",
+      "attributes": {
+        "fue": 2,
+        "des": 3,
+        "vit": 3,
+        "agi": 3,
+        "int": 4,
+        "car": 5,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 12
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Comerciante"
+        },
+        "npcProfile": {
+          "species": "Mediano",
+          "occupation": "Comerciante",
+          "location": "Arenis",
+          "faction": "Caravana del Alba",
+          "attitude": "Amistosa",
+          "personality": "Afable, negocia con humor y recuerda los favores.",
+          "relationships": "Brakka Dorn; Oren Vale",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "3251a2318af0a42d",
+              "name": "Cuerda de exploración",
+              "quantity": 5,
+              "price": 30,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.equipo.Item.dd7cc20848b090a7"
+            },
+            {
+              "id": "b5d15c45b9a8eff1",
+              "name": "Mochila pequeña",
+              "quantity": 5,
+              "price": 45,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.contenedores.Item.9a36267f7c05d5ce"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "013414a9a4a71d32",
+              "name": "Cuerda de exploración",
+              "quantity": 3,
+              "price": 21.0,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.equipo.Item.dd7cc20848b090a7"
+            },
+            {
+              "id": "63a80398054e611b",
+              "name": "Mochila pequeña",
+              "quantity": 3,
+              "price": 31.5,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.contenedores.Item.9a36267f7c05d5ce"
+            }
+          ],
+          "services": [
+            {
+              "id": "65ffbc09808c9aa9",
+              "name": "Tasación de mercancías",
+              "price": 15,
+              "currency": "Xenny",
+              "time": "30 minutos",
+              "requirements": "Presentar bienes lícitos.",
+              "description": "Comerciante: tasación de mercancías conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "53577c6b1299facb",
+              "name": "Mercado interrumpido",
+              "status": "Disponible",
+              "objective": "Investigar por qué no llegó una caravana de artesanos.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "85 Xenny",
+              "deadline": "Arenis",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Mediano",
+      "job": "Comerciante",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Perrin Tallo",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-perrin-tallo.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "4db21917c6acd4c1",
+    "name": "Sahra Viento",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-sahra-viento.webp",
+    "system": {
+      "description": "Sahra Viento — exploradora de Nimbo. Observadora, impaciente ante el ruido innecesario. Su actividad se desarrolla en Exploradores de la Cornisa.",
+      "attributes": {
+        "fue": 3,
+        "des": 5,
+        "vit": 4,
+        "agi": 5,
+        "int": 3,
+        "car": 2,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 11
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Exploradora"
+        },
+        "npcProfile": {
+          "species": "Felari",
+          "occupation": "Exploradora",
+          "location": "Nimbo",
+          "faction": "Exploradores de la Cornisa",
+          "attitude": "Neutral",
+          "personality": "Observadora, impaciente ante el ruido innecesario.",
+          "relationships": "Rhekk Saren; Ivo, piloto",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "510e6845b87a10d7",
+              "name": "Guía de senderos",
+              "price": 60,
+              "currency": "Xenny",
+              "time": "1 jornada",
+              "requirements": "Equipo de montaña adecuado.",
+              "description": "Exploradora: guía de senderos conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "5a2d893fef1bb14f",
+              "name": "Señales en la cima",
+              "status": "Disponible",
+              "objective": "Registrar señales de una ruta y regresar sin alterar la fauna.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "130 Xenny",
+              "deadline": "Nimbo",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Felari",
+      "job": "Exploradora",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Sahra Viento",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-sahra-viento.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "ef31aa232bb9a00f",
+    "name": "Rhekk Saren",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-rhekk-saren.webp",
+    "system": {
+      "description": "Rhekk Saren — guía de desierto de Arenis. Lacónico, conoce pozos y rutas; respeta los pactos. Su actividad se desarrolla en Guías del Oasis.",
+      "attributes": {
+        "fue": 3,
+        "des": 4,
+        "vit": 4,
+        "agi": 4,
+        "int": 3,
+        "car": 2,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 11
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Guía de desierto"
+        },
+        "npcProfile": {
+          "species": "Ssakari (reptiloide)",
+          "occupation": "Guía de desierto",
+          "location": "Arenis",
+          "faction": "Guías del Oasis",
+          "attitude": "Neutral",
+          "personality": "Lacónico, conoce pozos y rutas; respeta los pactos.",
+          "relationships": "Perrin Tallo; Sahra Viento",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "cd385336c21888fe",
+              "name": "Guía de travesía",
+              "price": 55,
+              "currency": "Xenny",
+              "time": "1 jornada",
+              "requirements": "Agua y protección climática.",
+              "description": "Guía de desierto: guía de travesía conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "408fa92cca95b50b",
+              "name": "Oasis silencioso",
+              "status": "Disponible",
+              "objective": "Comprobar el estado de un oasis aislado.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "110 Xenny",
+              "deadline": "Arenis",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Ssakari (reptiloide)",
+      "job": "Guía de desierto",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Rhekk Saren",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-rhekk-saren.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "052e6d8927cd5b47",
+    "name": "Aurelia Sol",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-aurelia-sol.webp",
+    "system": {
+      "description": "Aurelia Sol — diplomática de Xerish Arcadia. Ceremoniosa, paciente, evita promesas imprecisas. Su actividad se desarrolla en Delegación local.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 2,
+        "int": 5,
+        "car": 6,
+        "ast": 5,
+        "sue": 2,
+        "psy": 1,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 13,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Diplomática"
+        },
+        "npcProfile": {
+          "species": "Solariano",
+          "occupation": "Diplomática",
+          "location": "Xerish Arcadia",
+          "faction": "Delegación local",
+          "attitude": "Neutral",
+          "personality": "Ceremoniosa, paciente, evita promesas imprecisas.",
+          "relationships": "Elian Voss; Soren Nox",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "d64917d510ed7ac4",
+              "name": "Mediación cultural",
+              "price": 95,
+              "currency": "Xenny",
+              "time": "2 horas",
+              "requirements": "Partes dispuestas a dialogar.",
+              "description": "Diplomática: mediación cultural conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "d86d72a0650c082f",
+              "name": "Acuerdo de paso",
+              "status": "Disponible",
+              "objective": "Recabar testimonios para negociar un corredor comercial.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "180 Xenny y una presentación",
+              "deadline": "Xerish Arcadia",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Solariano",
+      "job": "Diplomática",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Aurelia Sol",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-aurelia-sol.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "f79f0aa775c3e20e",
+    "name": "Soren Nox",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-soren-nox.webp",
+    "system": {
+      "description": "Soren Nox — archivista de Silva Nox. Reservado, exige fuentes; aprecia la puntualidad. Su actividad se desarrolla en Archivo del Umbral.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 2,
+        "int": 6,
+        "car": 3,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 14
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Archivista"
+        },
+        "npcProfile": {
+          "species": "Nocthyr",
+          "occupation": "Archivista",
+          "location": "Silva Nox",
+          "faction": "Archivo del Umbral",
+          "attitude": "Desconfiada",
+          "personality": "Reservado, exige fuentes; aprecia la puntualidad.",
+          "relationships": "Aurelia Sol; Iris Velthorn",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "335d383344450fa0",
+              "name": "Consulta de archivo",
+              "price": 25,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Solicitud y autorización según registro.",
+              "description": "Archivista: consulta de archivo conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "8dc43a92b8047933",
+              "name": "Folios perdidos",
+              "status": "Disponible",
+              "objective": "Localizar un volumen catalogado en un depósito.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "75 Xenny",
+              "deadline": "Silva Nox",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Nocthyr",
+      "job": "Archivista",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Soren Nox",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-soren-nox.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "2f4d79b2bd1c3db4",
+    "name": "Lyra Hex",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-lyra-hex.webp",
+    "system": {
+      "description": "Lyra Hex — ingeniera de Lumen Prime. Entusiasta de los mecanismos; explica con diagramas. Su actividad se desarrolla en Taller de Sistemas.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 3,
+        "agi": 3,
+        "int": 6,
+        "car": 2,
+        "ast": 4,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 14
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Ingeniera"
+        },
+        "npcProfile": {
+          "species": "Cybion",
+          "occupation": "Ingeniera",
+          "location": "Lumen Prime",
+          "faction": "Taller de Sistemas",
+          "attitude": "Amistosa",
+          "personality": "Entusiasta de los mecanismos; explica con diagramas.",
+          "relationships": "Ivo, piloto; Ryn Velcaire",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "9331332e03ff3f64",
+              "name": "Diagnóstico de equipo tecnológico",
+              "price": 55,
+              "currency": "Xenny",
+              "time": "2 horas",
+              "requirements": "Dispositivo y alimentación compatible.",
+              "description": "Ingeniera: diagnóstico de equipo tecnológico conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "9661921442c260d3",
+              "name": "Sensor intermitente",
+              "status": "Disponible",
+              "objective": "Revisar con ella un sensor de estación fuera de servicio.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "120 Xenny",
+              "deadline": "Lumen Prime",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Cybion",
+      "job": "Ingeniera",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Lyra Hex",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-lyra-hex.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "48a07da2fccf0f9f",
+    "name": "Borgun Roca",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-borgun-roca.webp",
+    "system": {
+      "description": "Borgun Roca — minero de Nimbo. Paciente, práctico; advierte de desprendimientos. Su actividad se desarrolla en Cooperativa de Altura.",
+      "attributes": {
+        "fue": 6,
+        "des": 3,
+        "vit": 6,
+        "agi": 2,
+        "int": 3,
+        "car": 2,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 1,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "ki",
+      "access": {
+        "psy": false,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 30,
+        "max": 30
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 11,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Minero"
+        },
+        "npcProfile": {
+          "species": "Gigante (Jotnar)",
+          "occupation": "Minero",
+          "location": "Nimbo",
+          "faction": "Cooperativa de Altura",
+          "attitude": "Neutral",
+          "personality": "Paciente, práctico; advierte de desprendimientos.",
+          "relationships": "Mara, herrera; Sahra Viento",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "db69d4e06d427889",
+              "name": "Cuarzo",
+              "quantity": 5,
+              "price": 10,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.a604401e3d232f69"
+            },
+            {
+              "id": "97d25e01a402e96c",
+              "name": "Cobre",
+              "quantity": 5,
+              "price": 12,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "34dc0b6fef396050",
+              "name": "Cuarzo",
+              "quantity": 3,
+              "price": 7.0,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.a604401e3d232f69"
+            },
+            {
+              "id": "09127ebdaaacdd36",
+              "name": "Cobre",
+              "quantity": 3,
+              "price": 8.4,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            }
+          ],
+          "services": [
+            {
+              "id": "f9d958f885750866",
+              "name": "Inspección de veta",
+              "price": 65,
+              "currency": "Xenny",
+              "time": "3 horas",
+              "requirements": "Acceso autorizado a la explotación.",
+              "description": "Minero: inspección de veta conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "af3a81d71ccef550",
+              "name": "Veta oculta",
+              "status": "Disponible",
+              "objective": "Cartografiar una galería habilitada junto a un supervisor.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "140 Xenny",
+              "deadline": "Nimbo",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Gigante (Jotnar)",
+      "job": "Minero",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Borgun Roca",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-borgun-roca.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "d29f2495b58e0c03",
+    "name": "Serena Luz",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-serena-luz.webp",
+    "system": {
+      "description": "Serena Luz — sanadora de Lumen Prime. Compasiva, habla despacio; prioriza el consentimiento. Su actividad se desarrolla en Casa del Resplandor.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 3,
+        "int": 5,
+        "car": 5,
+        "ast": 4,
+        "sue": 2,
+        "psy": 1,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": false,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 13,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Sanadora"
+        },
+        "npcProfile": {
+          "species": "Luminari",
+          "occupation": "Sanadora",
+          "location": "Lumen Prime",
+          "faction": "Casa del Resplandor",
+          "attitude": "Amistosa",
+          "personality": "Compasiva, habla despacio; prioriza el consentimiento.",
+          "relationships": "Elian Voss; Aurelia Sol",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "3e6a62a6f9e29e8b",
+              "name": "Asistencia de recuperación",
+              "price": 50,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Evaluación previa del paciente.",
+              "description": "Sanadora: asistencia de recuperación conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "5920b18522906eda",
+              "name": "Refugio de luz",
+              "status": "Disponible",
+              "objective": "Acompañar un envío de suministros a un refugio.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "100 Xenny",
+              "deadline": "Lumen Prime",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Luminari",
+      "job": "Sanadora",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Serena Luz",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-serena-luz.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "0733bd7d0016e4cd",
+    "name": "Varek Thal",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-varek-thal.webp",
+    "system": {
+      "description": "Varek Thal — navegante de Marea Nacarada. Formal, fascinado por mapas y mareas. Su actividad se desarrolla en Cartógrafos de Corriente.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 3,
+        "int": 5,
+        "car": 3,
+        "ast": 6,
+        "sue": 1,
+        "psy": 1,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 13,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Navegante"
+        },
+        "npcProfile": {
+          "species": "Thalox",
+          "occupation": "Navegante",
+          "location": "Marea Nacarada",
+          "faction": "Cartógrafos de Corriente",
+          "attitude": "Neutral",
+          "personality": "Formal, fascinado por mapas y mareas.",
+          "relationships": "Ivo, piloto; Sahra Viento",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "83abecb285c15f48",
+              "name": "Planificación de ruta marítima",
+              "price": 45,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Destino y datos de la nave.",
+              "description": "Navegante: planificación de ruta marítima conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "7bf375c59f269bb3",
+              "name": "Corriente nueva",
+              "status": "Disponible",
+              "objective": "Registrar una corriente anómala desde un punto seguro.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "125 Xenny",
+              "deadline": "Marea Nacarada",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Thalox",
+      "job": "Navegante",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Varek Thal",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-varek-thal.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "581a2048bc83846f",
+    "name": "Darek Ignis",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-darek-ignis.webp",
+    "system": {
+      "description": "Darek Ignis — guardia de Vulkar. Disciplinado, desconfiado de los atajos. Su actividad se desarrolla en Guardia del Puesto.",
+      "attributes": {
+        "fue": 5,
+        "des": 4,
+        "vit": 5,
+        "agi": 3,
+        "int": 3,
+        "car": 3,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 1,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "ki",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 27,
+        "max": 27
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 11,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Guardia"
+        },
+        "npcProfile": {
+          "species": "Draekari",
+          "occupation": "Guardia",
+          "location": "Vulkar",
+          "faction": "Guardia del Puesto",
+          "attitude": "Neutral",
+          "personality": "Disciplinado, desconfiado de los atajos.",
+          "relationships": "Brakka Dorn; Borgun Roca",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "73e2fa18b2dc7936",
+              "name": "Coordinación de acceso a puesto",
+              "price": 20,
+              "currency": "Xenny",
+              "time": "30 minutos",
+              "requirements": "Permisos de tránsito.",
+              "description": "Guardia: coordinación de acceso a puesto conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "26c6aa0756a633d9",
+              "name": "Baliza apagada",
+              "status": "Disponible",
+              "objective": "Informar del estado de una baliza fronteriza.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "90 Xenny",
+              "deadline": "Vulkar",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Draekari",
+      "job": "Guardia",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Darek Ignis",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-darek-ignis.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "cc40ab7f8e6f6ab2",
+    "name": "Elyra Nheim",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-elyra-nheim.webp",
+    "system": {
+      "description": "Elyra Nheim — investigadora de éter de Lumen Prime. Analítica, curiosa; distingue observación de hipótesis. Su actividad se desarrolla en Instituto de Campos.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 3,
+        "int": 6,
+        "car": 3,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Investigadora de Éter"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Investigadora de Éter",
+          "location": "Lumen Prime",
+          "faction": "Instituto de Campos",
+          "attitude": "Neutral",
+          "personality": "Analítica, curiosa; distingue observación de hipótesis.",
+          "relationships": "Lyra Hex; Eira Noven",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "0a04dff1354cdaa1",
+              "name": "Análisis de anomalía",
+              "price": 80,
+              "currency": "Xenny",
+              "time": "3 horas",
+              "requirements": "Datos o muestra autorizada.",
+              "description": "Investigadora de Éter: análisis de anomalía conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "017760edad87a0c4",
+              "name": "Campo errático",
+              "status": "Disponible",
+              "objective": "Documentar una alteración energética sin exponerse.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "155 Xenny",
+              "deadline": "Lumen Prime",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Investigadora de Éter",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Elyra Nheim",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-elyra-nheim.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "ac982e6c57d125eb",
+    "name": "Darian Korvath",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-darian-korvath.webp",
+    "system": {
+      "description": "Darian Korvath — cocinero de caravana de Arenis. Hospitalario y ruidoso; conoce a los transportistas. Su actividad se desarrolla en Comedor del Oasis.",
+      "attributes": {
+        "fue": 3,
+        "des": 5,
+        "vit": 4,
+        "agi": 2,
+        "int": 3,
+        "car": 5,
+        "ast": 3,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Cocinero de caravana"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Cocinero de caravana",
+          "location": "Arenis",
+          "faction": "Comedor del Oasis",
+          "attitude": "Amistosa",
+          "personality": "Hospitalario y ruidoso; conoce a los transportistas.",
+          "relationships": "Perrin Tallo; Oren Vale",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "a0457c38cf106d3d",
+              "name": "Hierba de recuperación",
+              "quantity": 5,
+              "price": 12,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.b5544e71215de392"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "e0f33da8bddcef54",
+              "name": "Hierba de recuperación",
+              "quantity": 3,
+              "price": 8.4,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.b5544e71215de392"
+            }
+          ],
+          "services": [
+            {
+              "id": "2dbb0763d05f70c2",
+              "name": "Comida de expedición",
+              "price": 12,
+              "currency": "Xenny",
+              "time": "30 minutos",
+              "requirements": "Indicar restricciones alimentarias.",
+              "description": "Cocinero de caravana: comida de expedición conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "dd9ef560949d1974",
+              "name": "Provisiones de ruta",
+              "status": "Disponible",
+              "objective": "Conseguir ingredientes de comerciantes locales.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "65 Xenny y una comida",
+              "deadline": "Arenis",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Cocinero de caravana",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Darian Korvath",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-darian-korvath.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "6177a386e9762e86",
+    "name": "Mell Ataris",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-mell-ataris.webp",
+    "system": {
+      "description": "Mell Ataris — mensajera de Xerish Arcadia. Veloz al hablar; protege la privacidad de sus clientes. Su actividad se desarrolla en Red de Enlace.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 5,
+        "int": 3,
+        "car": 4,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Mensajera"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Mensajera",
+          "location": "Xerish Arcadia",
+          "faction": "Red de Enlace",
+          "attitude": "Amistosa",
+          "personality": "Veloz al hablar; protege la privacidad de sus clientes.",
+          "relationships": "Aurelia Sol; Aeris Lune",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "5c605d4dc528ad74",
+              "name": "Entrega de correspondencia",
+              "price": 22,
+              "currency": "Xenny",
+              "time": "1 jornada",
+              "requirements": "Destino y destinatario identificados.",
+              "description": "Mensajera: entrega de correspondencia conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "5b6f090b1be54827",
+              "name": "Mensaje retrasado",
+              "status": "Disponible",
+              "objective": "Entregar correspondencia a un contacto de la red.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "70 Xenny",
+              "deadline": "Xerish Arcadia",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Mensajera",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Mell Ataris",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-mell-ataris.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "599bb8e02490f041",
+    "name": "Cassia Relm",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-cassia-relm.webp",
+    "system": {
+      "description": "Cassia Relm — cuidadora de fauna de Elaris. Gentil, paciente con animales; firme ante el maltrato. Su actividad se desarrolla en Reserva del Bosque.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 4,
+        "agi": 4,
+        "int": 5,
+        "car": 3,
+        "ast": 4,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 13
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Cuidadora de fauna"
+        },
+        "npcProfile": {
+          "species": "Elfo",
+          "occupation": "Cuidadora de fauna",
+          "location": "Elaris",
+          "faction": "Reserva del Bosque",
+          "attitude": "Amistosa",
+          "personality": "Gentil, paciente con animales; firme ante el maltrato.",
+          "relationships": "Elian Voss; Sahra Viento",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "26a92ecb02648269",
+              "name": "Evaluación de montura",
+              "price": 35,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Animal presente y manejo seguro.",
+              "description": "Cuidadora de fauna: evaluación de montura conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "bdb5fd423be5580d",
+              "name": "Nido protegido",
+              "status": "Disponible",
+              "objective": "Observar un nido sin perturbarlo y registrar sus condiciones.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "80 Xenny",
+              "deadline": "Elaris",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Elfo",
+      "job": "Cuidadora de fauna",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Cassia Relm",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-cassia-relm.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "54efe5dc64342ad8",
+    "name": "Rothar Vek",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-rothar-vek.webp",
+    "system": {
+      "description": "Rothar Vek — capitán mercenario de Asterion. Sobrio, negocia límites y riesgos antes de aceptar. Su actividad se desarrolla en Escoltas independientes.",
+      "attributes": {
+        "fue": 5,
+        "des": 4,
+        "vit": 5,
+        "agi": 3,
+        "int": 3,
+        "car": 3,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 27,
+        "max": 27
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Capitán mercenario"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Capitán mercenario",
+          "location": "Asterion",
+          "faction": "Escoltas independientes",
+          "attitude": "Neutral",
+          "personality": "Sobrio, negocia límites y riesgos antes de aceptar.",
+          "relationships": "Brakka Dorn; Ivo, piloto",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "e8032fda660486d3",
+              "name": "Protección de convoy",
+              "price": 125,
+              "currency": "Xenny",
+              "time": "1 jornada",
+              "requirements": "Ruta y contrato definidos.",
+              "description": "Capitán mercenario: protección de convoy conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "247f7b4b591a50bc",
+              "name": "Convoy aislado",
+              "status": "Disponible",
+              "objective": "Escoltar un vehículo de suministros hasta su destino.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "180 Xenny",
+              "deadline": "Asterion",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Capitán mercenario",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Rothar Vek",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-rothar-vek.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "5c3c5517ea80c5aa",
+    "name": "Iris Velthorn",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-iris-velthorn.webp",
+    "system": {
+      "description": "Iris Velthorn — restauradora de reliquias de Elaris. Minuciosa, exige procedencia verificable. Su actividad se desarrolla en Archivo Patrimonial.",
+      "attributes": {
+        "fue": 1,
+        "des": 5,
+        "vit": 3,
+        "agi": 2,
+        "int": 5,
+        "car": 3,
+        "ast": 4,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 13
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Restauradora de reliquias"
+        },
+        "npcProfile": {
+          "species": "Elfo",
+          "occupation": "Restauradora de reliquias",
+          "location": "Elaris",
+          "faction": "Archivo Patrimonial",
+          "attitude": "Amistosa",
+          "personality": "Minuciosa, exige procedencia verificable.",
+          "relationships": "Soren Nox; Viera Solenne",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "d662e459cb555d07",
+              "name": "Conservación de reliquia",
+              "price": 85,
+              "currency": "Xenny",
+              "time": "4 horas",
+              "requirements": "Objeto y autorización de su propietario.",
+              "description": "Restauradora de reliquias: conservación de reliquia conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "9f71fc56711a973b",
+              "name": "Fragmento sin registro",
+              "status": "Disponible",
+              "objective": "Documentar la procedencia de una pieza recuperada.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "140 Xenny",
+              "deadline": "Elaris",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Elfo",
+      "job": "Restauradora de reliquias",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Iris Velthorn",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-iris-velthorn.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "2bb2bc0334391a00",
+    "name": "Tessa Morven",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-tessa-morven.webp",
+    "system": {
+      "description": "Tessa Morven — rescatista médica de Nimbo. Práctica, tranquiliza a otros bajo presión. Su actividad se desarrolla en Brigada de Rescate.",
+      "attributes": {
+        "fue": 2,
+        "des": 5,
+        "vit": 4,
+        "agi": 4,
+        "int": 5,
+        "car": 3,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Rescatista médica"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Rescatista médica",
+          "location": "Nimbo",
+          "faction": "Brigada de Rescate",
+          "attitude": "Amistosa",
+          "personality": "Práctica, tranquiliza a otros bajo presión.",
+          "relationships": "Serena Luz; Sahra Viento",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "a87f82ddb07509a4",
+              "name": "Asistencia de evacuación",
+              "price": 60,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Ubicación y situación del paciente.",
+              "description": "Rescatista médica: asistencia de evacuación conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "dfe421c2ea72a2db",
+              "name": "Refugio incomunicado",
+              "status": "Disponible",
+              "objective": "Establecer comunicación con un refugio de altura.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "125 Xenny",
+              "deadline": "Nimbo",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Rescatista médica",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Tessa Morven",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-tessa-morven.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "4cb352badb18cca9",
+    "name": "Kade Nareth",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-kade-nareth.webp",
+    "system": {
+      "description": "Kade Nareth — informante de Xerish Arcadia. Habla en frases cortas; nunca garantiza rumores. Su actividad se desarrolla en Red independiente.",
+      "attributes": {
+        "fue": 2,
+        "des": 3,
+        "vit": 3,
+        "agi": 4,
+        "int": 4,
+        "car": 4,
+        "ast": 6,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Informante"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Informante",
+          "location": "Xerish Arcadia",
+          "faction": "Red independiente",
+          "attitude": "Desconfiada",
+          "personality": "Habla en frases cortas; nunca garantiza rumores.",
+          "relationships": "Nix Hale; Mell Ataris",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "2d1b2f91ba42c1a6",
+              "name": "Consulta de contactos",
+              "price": 45,
+              "currency": "Xenny",
+              "time": "30 minutos",
+              "requirements": "Pregunta concreta y acuerdo previo.",
+              "description": "Informante: consulta de contactos conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "befa78d2334d0b70",
+              "name": "Rumor del puerto",
+              "status": "Disponible",
+              "objective": "Contrastar una noticia comercial con dos fuentes.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "90 Xenny",
+              "deadline": "Xerish Arcadia",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Informante",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Kade Nareth",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-kade-nareth.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "85315e66fd5bb5ee",
+    "name": "Luna Aster",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-luna-aster.webp",
+    "system": {
+      "description": "Luna Aster — barda de Elaris. Expresiva, colecciona melodías y relatos de viajeros. Su actividad se desarrolla en Compañía de Escena.",
+      "attributes": {
+        "fue": 1,
+        "des": 4,
+        "vit": 3,
+        "agi": 3,
+        "int": 3,
+        "car": 6,
+        "ast": 4,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Barda"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Barda",
+          "location": "Elaris",
+          "faction": "Compañía de Escena",
+          "attitude": "Amistosa",
+          "personality": "Expresiva, colecciona melodías y relatos de viajeros.",
+          "relationships": "Darian Korvath; Iris Velthorn",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "831c7b8c8fcff35e",
+              "name": "Actuación musical",
+              "price": 30,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Espacio y horario acordados.",
+              "description": "Barda: actuación musical conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "0201e6b3ae3db224",
+              "name": "Canción olvidada",
+              "status": "Disponible",
+              "objective": "Recoger una melodía tradicional con permiso de sus intérpretes.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "75 Xenny",
+              "deadline": "Elaris",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Barda",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Luna Aster",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-luna-aster.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "6cb9cb4aeeef036a",
+    "name": "Nix Hale",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-nix-hale.webp",
+    "system": {
+      "description": "Nix Hale — contrabandista de Arenis. Irónico, nunca revela sus contactos sin autorización. Su actividad se desarrolla en Red independiente.",
+      "attributes": {
+        "fue": 2,
+        "des": 4,
+        "vit": 3,
+        "agi": 4,
+        "int": 3,
+        "car": 4,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Contrabandista"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Contrabandista",
+          "location": "Arenis",
+          "faction": "Red independiente",
+          "attitude": "Desconfiada",
+          "personality": "Irónico, nunca revela sus contactos sin autorización.",
+          "relationships": "Kade Nareth; Oren Vale",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "a2b70846abc66e8d",
+              "name": "Tasación de mercancía de procedencia dudosa",
+              "price": 50,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Presentar objeto; no garantiza compra.",
+              "description": "Contrabandista: tasación de mercancía de procedencia dudosa conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "d204864ce6e038e5",
+              "name": "Mercancía reclamada",
+              "status": "Disponible",
+              "objective": "Resolver una disputa de propiedad con el titular legítimo.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "100 Xenny",
+              "deadline": "Arenis",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Contrabandista",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Nix Hale",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-nix-hale.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "ff87926c6694d062",
+    "name": "Viera Solenne",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-viera-solenne.webp",
+    "system": {
+      "description": "Viera Solenne — cartógrafa estelar de Xerish Arcadia. Ordenada, solicita coordenadas y registros fiables. Su actividad se desarrolla en Casa de Cartografía.",
+      "attributes": {
+        "fue": 1,
+        "des": 4,
+        "vit": 3,
+        "agi": 3,
+        "int": 5,
+        "car": 3,
+        "ast": 6,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 1
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "per",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 13
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Cartógrafa estelar"
+        },
+        "npcProfile": {
+          "species": "Elfo",
+          "occupation": "Cartógrafa estelar",
+          "location": "Xerish Arcadia",
+          "faction": "Casa de Cartografía",
+          "attitude": "Amistosa",
+          "personality": "Ordenada, solicita coordenadas y registros fiables.",
+          "relationships": "Varek Thal; Iris Velthorn",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "b2034820be1b88a2",
+              "name": "Actualización de mapas",
+              "price": 65,
+              "currency": "Xenny",
+              "time": "2 horas",
+              "requirements": "Datos de navegación disponibles.",
+              "description": "Cartógrafa estelar: actualización de mapas conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "5e8b4541130d2501",
+              "name": "Ruta incompleta",
+              "status": "Disponible",
+              "objective": "Comparar registros de una ruta comercial.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "125 Xenny",
+              "deadline": "Xerish Arcadia",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Elfo",
+      "job": "Cartógrafa estelar",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Viera Solenne",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-viera-solenne.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "be3626305fd9df31",
+    "name": "Ryn Velcaire",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-ryn-velcaire.webp",
+    "system": {
+      "description": "Ryn Velcaire — mecánica de Lumen Prime. Enérgica, prefiere soluciones reparables. Su actividad se desarrolla en Taller de Dársenas.",
+      "attributes": {
+        "fue": 3,
+        "des": 5,
+        "vit": 4,
+        "agi": 3,
+        "int": 5,
+        "car": 3,
+        "ast": 4,
+        "sue": 1,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 24,
+        "max": 24
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Mecánica"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Mecánica",
+          "location": "Lumen Prime",
+          "faction": "Taller de Dársenas",
+          "attitude": "Amistosa",
+          "personality": "Enérgica, prefiere soluciones reparables.",
+          "relationships": "Lyra Hex; Ivo, piloto",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "cd6e4aa7c15c20e6",
+              "name": "Mantenimiento de maquinaria",
+              "price": 55,
+              "currency": "Xenny",
+              "time": "3 horas",
+              "requirements": "Pieza y repuestos compatibles.",
+              "description": "Mecánica: mantenimiento de maquinaria conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "90919163495706b4",
+              "name": "Motor en reserva",
+              "status": "Disponible",
+              "objective": "Entregar un repuesto a un taller autorizado.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "100 Xenny",
+              "deadline": "Lumen Prime",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Mecánica",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Ryn Velcaire",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-ryn-velcaire.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "3207f7a9b7b4013b",
+    "name": "Aeris Lune",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-aeris-lune.webp",
+    "system": {
+      "description": "Aeris Lune — coordinadora de encargos de Xerish Arcadia. Organizada, confirma requisitos antes de comprometer recursos. Su actividad se desarrolla en Oficina de Enlace.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 3,
+        "int": 4,
+        "car": 5,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Coordinadora de encargos"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Coordinadora de encargos",
+          "location": "Xerish Arcadia",
+          "faction": "Oficina de Enlace",
+          "attitude": "Neutral",
+          "personality": "Organizada, confirma requisitos antes de comprometer recursos.",
+          "relationships": "Mell Ataris; Aurelia Sol",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "dc2443d474ef48a5",
+              "name": "Búsqueda de contacto profesional",
+              "price": 25,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Indicar servicio y ubicación.",
+              "description": "Coordinadora de encargos: búsqueda de contacto profesional conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "66d9b108da181666",
+              "name": "Red de proveedores",
+              "status": "Disponible",
+              "objective": "Confirmar la disponibilidad de tres profesionales.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "80 Xenny",
+              "deadline": "Xerish Arcadia",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Coordinadora de encargos",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Aeris Lune",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-aeris-lune.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "217846496aa0e5e0",
+    "name": "Oren Vale",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-oren-vale.webp",
+    "system": {
+      "description": "Oren Vale — tasador de Arenis. Cortés, evita valorar objetos sin inspección. Su actividad se desarrolla en Mercado de la Estrella.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 2,
+        "int": 5,
+        "car": 5,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Tasador"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Tasador",
+          "location": "Arenis",
+          "faction": "Mercado de la Estrella",
+          "attitude": "Neutral",
+          "personality": "Cortés, evita valorar objetos sin inspección.",
+          "relationships": "Perrin Tallo; Darian Korvath",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [
+            {
+              "id": "0ab4218d66168ce5",
+              "name": "Cobre",
+              "quantity": 5,
+              "price": 12,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            },
+            {
+              "id": "4b253c2a577ef929",
+              "name": "Cristal de vacío",
+              "quantity": 5,
+              "price": 1200,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.c8a2b0f0b1995f1a"
+            }
+          ],
+          "purchases": [
+            {
+              "id": "9238f5d6fa568314",
+              "name": "Cobre",
+              "quantity": 3,
+              "price": 8.4,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.0e6d48651be0f731"
+            },
+            {
+              "id": "83989388897ccab3",
+              "name": "Cristal de vacío",
+              "quantity": 3,
+              "price": 840.0,
+              "currency": "Xenny",
+              "condition": "Existencias sujetas a disponibilidad local.",
+              "itemUuid": "Compendium.horizonte-estelar.materiales.Item.c8a2b0f0b1995f1a"
+            }
+          ],
+          "services": [
+            {
+              "id": "4dd1ff6dfb052026",
+              "name": "Tasación de lote",
+              "price": 35,
+              "currency": "Xenny",
+              "time": "1 hora",
+              "requirements": "Presentar mercancía y procedencia.",
+              "description": "Tasador: tasación de lote conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "13c06ee5dfefc9d6",
+              "name": "Inventario discordante",
+              "status": "Disponible",
+              "objective": "Comparar un inventario con sus recibos de entrega.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "95 Xenny",
+              "deadline": "Arenis",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Tasador",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Oren Vale",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-oren-vale.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  },
+  {
+    "_id": "f9d8cf6ca9a08b94",
+    "name": "Eira Noven",
+    "type": "npc",
+    "img": "systems/horizonte-estelar/assets/retratos/npc-eira-noven.webp",
+    "system": {
+      "description": "Eira Noven — especialista en anomalías de Silva Nox. Contemplativa, cauta ante fenómenos desconocidos. Su actividad se desarrolla en Observatorio del Umbral.",
+      "attributes": {
+        "fue": 1,
+        "des": 3,
+        "vit": 3,
+        "agi": 3,
+        "int": 6,
+        "car": 3,
+        "ast": 5,
+        "sue": 2,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "xp": {
+        "fue": 0,
+        "des": 0,
+        "vit": 0,
+        "agi": 0,
+        "int": 0,
+        "car": 0,
+        "ast": 0,
+        "sue": 0,
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "generalXP": 0,
+      "lifeBonus": 0,
+      "mental": "int",
+      "affinity": "psy",
+      "access": {
+        "psy": true,
+        "ki": true,
+        "per": true
+      },
+      "health": {
+        "value": 21,
+        "max": 21
+      },
+      "kinetic": {
+        "value": 0,
+        "max": 0
+      },
+      "ether": {
+        "psy": 0,
+        "ki": 0,
+        "per": 0
+      },
+      "karma": 0,
+      "xenny": 0,
+      "challenge": 0,
+      "structure": 1,
+      "details": {
+        "principal": {
+          "Ámbito": "Virtual"
+        },
+        "formacion": {
+          "Formación": "Especialista en anomalías"
+        },
+        "npcProfile": {
+          "species": "Humano",
+          "occupation": "Especialista en anomalías",
+          "location": "Silva Nox",
+          "faction": "Observatorio del Umbral",
+          "attitude": "Neutral",
+          "personality": "Contemplativa, cauta ante fenómenos desconocidos.",
+          "relationships": "Elyra Nheim; Soren Nox",
+          "currency": "Xenny",
+          "conditions": "Disponibilidad según agenda y situación local. Tarifas orientativas por encargo, negociables con el director.",
+          "sales": [],
+          "purchases": [],
+          "services": [
+            {
+              "id": "acc73bbf54ab4665",
+              "name": "Lectura de registros energéticos",
+              "price": 75,
+              "currency": "Xenny",
+              "time": "2 horas",
+              "requirements": "Registros de observación.",
+              "description": "Especialista en anomalías: lectura de registros energéticos conforme a las condiciones acordadas."
+            }
+          ],
+          "quests": [
+            {
+              "id": "b2d65873959e791b",
+              "name": "Eco persistente",
+              "status": "Disponible",
+              "objective": "Recuperar registros de un observatorio sin alterar el lugar.",
+              "requirements": "Acordar condiciones con el NPC antes de salir.",
+              "reward": "150 Xenny",
+              "deadline": "Silva Nox",
+              "description": "Entregar el informe o los bienes solicitados al contacto que ofrece el encargo."
+            }
+          ]
+        }
+      },
+      "species": "Humano",
+      "job": "Especialista en anomalías",
+      "notes": "Mantiene acuerdos según las condiciones de cada encargo. El director puede adaptar precios, recompensas y disponibilidad a la campaña."
+    },
+    "effects": [],
+    "items": [],
+    "prototypeToken": {
+      "name": "Eira Noven",
+      "texture": {
+        "src": "systems/horizonte-estelar/assets/retratos/npc-eira-noven.webp"
+      },
+      "actorLink": false,
+      "disposition": 0
+    }
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "bestiario": [
+    {
+      "id": "deb396f7f43f6ef1",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/coloso-de-cordillera-dea2a.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/deb396f7f43f6ef1.webp",
+      "token": true
+    },
+    {
+      "id": "8e6eb015aa182289",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/coloso-de-raices-06d68.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/8e6eb015aa182289.webp",
+      "token": true
+    },
+    {
+      "id": "6cc7318f8b4414ef",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/corazon-de-la-selva-a688d.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/6cc7318f8b4414ef.webp",
+      "token": true
+    },
+    {
+      "id": "b85f2d1e47d8d22f",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/custodio-del-umbral-898ef.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/b85f2d1e47d8d22f.webp",
+      "token": true
+    },
+    {
+      "id": "400429c0bf621be9",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/delfin-de-eco-f2416.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/400429c0bf621be9.webp",
+      "token": true
+    },
+    {
+      "id": "6750b550632be619",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/devorador-de-estrellas-a98e8.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/6750b550632be619.webp",
+      "token": true
+    },
+    {
+      "id": "eea00e6d1b352426",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/devorador-de-oasis-18096.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/eea00e6d1b352426.webp",
+      "token": true
+    },
+    {
+      "id": "93c2e2230ec18fb4",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/dragon-de-caldera-c8397.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/93c2e2230ec18fb4.webp",
+      "token": true
+    },
+    {
+      "id": "28213d5434883c34",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/dragon-de-mareas-15efc.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/28213d5434883c34.webp",
+      "token": true
+    },
+    {
+      "id": "13c4926d32fe6899",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/dromon-de-obsidiana-c04fb.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/13c4926d32fe6899.webp",
+      "token": true
+    },
+    {
+      "id": "23e03661bb0bc825",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/elemental-de-brasas-37e04.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/23e03661bb0bc825.webp",
+      "token": true
+    },
+    {
+      "id": "99897e4393f61c8f",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/ent-de-la-umbria-d3e3e.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/99897e4393f61c8f.webp",
+      "token": true
+    },
+    {
+      "id": "1993605defbd6449",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/escarabajo-criolita-6de4e.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/1993605defbd6449.webp",
+      "token": true
+    },
+    {
+      "id": "624a4d4988b6add7",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/escarabajo-de-casco-a932f.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/624a4d4988b6add7.webp",
+      "token": true
+    },
+    {
+      "id": "e3c6ca8b038311df",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/escarabajo-titan-e99b3.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/e3c6ca8b038311df.webp",
+      "token": true
+    },
+    {
+      "id": "b0d0639c00cf38bb",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/escorpion-de-bronce-c3bb4.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/b0d0639c00cf38bb.webp",
+      "token": true
+    }
+  ]
+}

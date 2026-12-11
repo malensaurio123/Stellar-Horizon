@@ -1,0 +1,3 @@
+Pruebas Node: chat-020, avatar-019, avatar-018-regression, rules: OK.
+Chromium: tarjeta visible, bloque nativo oculto sin eliminar, tiradas ajenas visibles.
+Dice So Nice y Foundry: ejecución real pendiente; integración basada en Roll.toMessage documentada por el módulo.

@@ -1,0 +1,3 @@
+OK: 512 resultados naturales, dificultades, modos, aptitudes, dados conservados, etiquetas críticas, privacidad visual, cancelación, bloqueo, inspiración y plantilla. API Foundry simulada.
+OK: Vida (factor anterior 0), XP de Vida/Éter/Percepción, restricciones, descansos, identidad y contexto de ficha; API de catálogo simulada.
+OK: fórmulas iniciales, límite real, Vida titánica, carga, XP, Éter y distribución 3d8.

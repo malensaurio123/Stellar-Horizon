@@ -1,0 +1,2 @@
+OK: fórmulas y bonos de los tres recursos, límites, ajustes firmados y limpieza, reservas independientes, seis indicadores, permisos, configuración emergente y retrato (API simulada).
+OK: adaptadores de retrato V12 y V13/V14 (simulados).

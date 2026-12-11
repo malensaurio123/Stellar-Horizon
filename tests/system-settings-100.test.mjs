@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {defaults,registerSystemSettings,setting,mayResolveDamage} from '../scripts/settings.mjs';
+import {freeDamageTargets} from '../scripts/damage-chat.mjs';
+const entries=new Map(), values=new Map();
+globalThis.game={settings:{register(_id,key,opt){entries.set(key,opt)},get(_id,key){return values.get(key)}},users:{activeGM:{id:'gm'}}};
+registerSystemSettings();assert.equal(entries.size,6);assert.equal(entries.get('damageAuthority').scope,'world');assert.equal(entries.get('targetPriority').scope,'client');assert.equal(setting('damageAuthority'),'gm');
+const gm={id:'gm',isGM:true},other={id:'gm2',isGM:true},player={id:'p',isGM:false},m={isOwner:true,isContentVisible:true};
+assert(mayResolveDamage(gm,m));assert(!mayResolveDamage(other,m));assert(!mayResolveDamage(player,m));assert(!mayResolveDamage(gm,{...m,isContentVisible:false}));values.set('damageAuthority','owner');assert(mayResolveDamage(player,m));assert(!mayResolveDamage(player,{...m,isOwner:false}));
+const a={actor:{uuid:'Actor.a',type:'creature'}},b={actor:{uuid:'Actor.b',type:'creature'}};assert.deepEqual(freeDamageTargets({areaAttack:true},[a],[b]),[a]);values.set('targetPriority','controlled');assert.deepEqual(freeDamageTargets({areaAttack:true},[a],[b]),[b]);assert.deepEqual(freeDamageTargets({areaAttack:true},[a],[]),[a]);
+console.log('OK: ajustes, ámbitos, permisos, privacidad y selección.');

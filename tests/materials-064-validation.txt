@@ -1,0 +1,2 @@
+Materiales 0.1.58: 32 definiciones de catálogo comprobadas, prueba de perfil, precios, cantidades, almacenamiento y apilamiento superada.
+31 de 50 archivos de pruebas superados; 19 fallos históricos idénticos a 0.1.57. Compendios, data y manual sin cambios. Sin ejecución real de Foundry.

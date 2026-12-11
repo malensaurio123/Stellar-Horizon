@@ -1,0 +1,2 @@
+OK: 22 paquetes; 460 documentos; {'JournalEntry': 86, 'Item': 243, 'Actor': 131} ; 374 rutas de imagen distintas existentes; manifest y estructura de HBS comprobados.
+No se ha probado el render ni la ejecución del sistema dentro de Foundry VTT.

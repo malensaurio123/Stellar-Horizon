@@ -1,0 +1,522 @@
+[
+  {
+    "id": "23af3d1881c28165",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 0,
+      "int": 0,
+      "car": 1,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "087b966f44d0b6b3",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "7630ed7b2142f68b",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "8cad839d27edf19e",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 1
+    }
+  },
+  {
+    "id": "9a79a983aa0a550c",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "205ed9f8ae1f8eb3",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "5238837486d11ee7",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "20b1df39e037d817",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "66fe3c2d48ca6995",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "d04c4c537100018e",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "fa8edafadaca8439",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "4ae8cda347e72764",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "64ef0de44c0c8d15",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "6d911ae43d44468b",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "f0fd9741a8517921",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "1384ea882420fae6",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "4a97b21230ec9cd0",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 1,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "a6e2ff81769d9ff4",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "a9dae232fc098ca6",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "74b2c5a57a900437",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "24e09180d665b645",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "438801b32530edf8",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "67a3d1885a71ff1d",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "ec874606698b8c75",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 1,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "07b46e0288201c17",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "c81f0ef225a593ef",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "5fa3c92ad65f558c",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 0,
+      "int": 0,
+      "car": 1,
+      "ast": 1,
+      "sue": 0
+    }
+  },
+  {
+    "id": "bc1c6a5a03c152e4",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "8306d7de1e44bd44",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "409b5a33f07f7737",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "193524ac8b74ca99",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "411dbd45da8cbcd5",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "599921be4f62306b",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "bd670370d4f6c519",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 1,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "6398a53145722e1c",
+    "base": {
+      "fue": 1,
+      "des": 0,
+      "vit": 1,
+      "agi": 0,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "fe6711070aabc232",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "41d22cfdd7da2996",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "b04a19f36444c44a",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "8ca344836f151498",
+    "base": {
+      "fue": 0,
+      "des": 1,
+      "vit": 0,
+      "agi": 1,
+      "int": 0,
+      "car": 0,
+      "ast": 0,
+      "sue": 0
+    }
+  },
+  {
+    "id": "13657f154d1e9629",
+    "base": {
+      "fue": 0,
+      "des": 0,
+      "vit": 0,
+      "agi": 0,
+      "int": 1,
+      "car": 0,
+      "ast": 1,
+      "sue": 0
+    }
+  }
+]

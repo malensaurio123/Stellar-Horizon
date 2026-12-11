@@ -1,0 +1,1880 @@
+[
+  {
+    "_id": "47d994e6d892b1a9",
+    "name": "Guerrero",
+    "pages": [
+      {
+        "_id": "dd7c3ccbf672f53c",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Guerrero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-guerrero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.3cfb7e8859a06faa]{Guerrero}</p><h2>Perfil profesional</h2><p>Guerrero: formación profesional abierta. Identifica posturas y estilos de armas conocidos. Oportunidades: Instructores, guardias, mercenarios. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica posturas y estilos de armas conocidos</td></tr><tr><td>Oportunidades</td><td>Instructores, guardias, mercenarios</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Duelista</td></tr><tr><td>Aptitud orientativa</td><td>+1 Impacto cuerpo a cuerpo con arma entrenada</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "ee07a6f08e69fcca",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Esgrima</td><td>Estudio y práctica de esgrima</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Armas pesadas</td><td>Estudio y práctica de armas pesadas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Armas de asta</td><td>Estudio y práctica de armas de asta</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Escudos</td><td>Estudio y práctica de escudos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Combate dual</td><td>Estudio y práctica de combate dual</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Combate defensivo</td><td>Estudio y práctica de combate defensivo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Duelo</td><td>Estudio y práctica de duelo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Táctica marcial</td><td>Estudio y práctica de táctica marcial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Combate montado</td><td>Estudio y práctica de combate montado</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Maestría armamentística</td><td>Estudio y práctica de maestría armamentística</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "cbb49782150f7010",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 Impacto cuerpo a cuerpo con arma entrenada</td></tr><tr><td>Dominio</td><td>Duelista</td></tr><tr><td>Posibilidad ofensiva</td><td>Golpe de guardia</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.77f330a6ebf9e3d6]{Duelista} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "aa499894daf2f179",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de instructores, guardias, mercenarios. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Defender un paso de montaña, preparar una guardia y estudiar el estilo de un adversario con un instructor.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "c6c773e46a9cc5d4",
+    "name": "Bárbaro",
+    "pages": [
+      {
+        "_id": "0abea5d1647ba08f",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Bárbaro\" src=\"systems/horizonte-estelar/assets/retratos/emblema-barbaro.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.ad7135bc7ed24ffc]{Bárbaro}</p><h2>Perfil profesional</h2><p>Bárbaro: formación profesional abierta. Reconoce peligros de esfuerzo extremo. Oportunidades: Clanes, guías, expediciones; sin exigir origen primitivo. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce peligros de esfuerzo extremo</td></tr><tr><td>Oportunidades</td><td>Clanes, guías, expediciones; sin exigir origen primitivo</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Superviviente agreste</td></tr><tr><td>Aptitud orientativa</td><td>+1 FUE al romper o desplazar obstáculos manualmente</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "ad9d4722332b4a52",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Furia</td><td>Estudio y práctica de furia</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Potencia corporal</td><td>Estudio y práctica de potencia corporal</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Resistencia física</td><td>Estudio y práctica de resistencia física</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Armas brutales</td><td>Estudio y práctica de armas brutales</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Lucha y agarres</td><td>Estudio y práctica de lucha y agarres</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Intimidación</td><td>Estudio y práctica de intimidación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Supervivencia salvaje</td><td>Estudio y práctica de supervivencia salvaje</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Movilidad agreste</td><td>Estudio y práctica de movilidad agreste</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protección tribal</td><td>Estudio y práctica de protección tribal</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Disciplina del dolor</td><td>Estudio y práctica de disciplina del dolor</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "f458fbb16b9d29ce",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 FUE al romper o desplazar obstáculos manualmente</td></tr><tr><td>Dominio</td><td>Superviviente agreste</td></tr><tr><td>Posibilidad ofensiva</td><td>Embate brutal</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.915db16076900610]{Superviviente agreste} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "1f1f78d9f5dde858",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de clanes, guías, expediciones; sin exigir origen primitivo. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Acompañar una expedición en terreno abrupto, despejar obstáculos y aprender a reconocer rutas seguras.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "82cfa5d2cfccfc88",
+    "name": "Caballero",
+    "pages": [
+      {
+        "_id": "f0ad346f7b02733a",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Caballero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-caballero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.931322527021f990]{Caballero}</p><h2>Perfil profesional</h2><p>Caballero: formación profesional abierta. Conoce protocolos de órdenes marciales. Oportunidades: Órdenes, casas, seguridad. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Conoce protocolos de órdenes marciales</td></tr><tr><td>Oportunidades</td><td>Órdenes, casas, seguridad</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Escolta juramentado</td></tr><tr><td>Aptitud orientativa</td><td>+1 Bloqueo al proteger a un aliado</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "b7447bf47b9003a6",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Escudos</td><td>Estudio y práctica de escudos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protección de aliados</td><td>Estudio y práctica de protección de aliados</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Justa</td><td>Estudio y práctica de justa</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Combate montado</td><td>Estudio y práctica de combate montado</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Formaciones</td><td>Estudio y práctica de formaciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Liderazgo</td><td>Estudio y práctica de liderazgo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Juramentos</td><td>Estudio y práctica de juramentos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Armamento noble</td><td>Estudio y práctica de armamento noble</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Diplomacia de órdenes</td><td>Estudio y práctica de diplomacia de órdenes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Defensa de posiciones</td><td>Estudio y práctica de defensa de posiciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "1c02403e5c1c3d80",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 Bloqueo al proteger a un aliado</td></tr><tr><td>Dominio</td><td>Escolta juramentado</td></tr><tr><td>Posibilidad ofensiva</td><td>Impacto de escudo</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.d2547b04aeb0558a]{Escolta juramentado} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "0e7e9dcb997e167a",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de órdenes, casas, seguridad. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Escoltar a un viajero, revisar las vías de retirada y coordinar la protección de un aliado.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "a975734b5b83bd4a",
+    "name": "Monje marcial",
+    "pages": [
+      {
+        "_id": "d39aa9c34934e1eb",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Monje marcial\" src=\"systems/horizonte-estelar/assets/retratos/emblema-monje-marcial.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.da1bda213e4e1a4b]{Monje marcial}</p><h2>Perfil profesional</h2><p>Monje marcial: formación profesional abierta. Conoce rutinas de disciplina corporal. Oportunidades: Dojos; técnicas Ki si cumple requisitos. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Conoce rutinas de disciplina corporal</td></tr><tr><td>Oportunidades</td><td>Dojos; técnicas Ki si cumple requisitos</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Combate desarmado</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES en ejercicios de combate sin armas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "dd35f97b8c8a346a",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Combate desarmado</td><td>Estudio y práctica de combate desarmado</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ki corporal</td><td>Estudio y práctica de ki corporal</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Respiración</td><td>Estudio y práctica de respiración</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Equilibrio</td><td>Estudio y práctica de equilibrio</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Movilidad</td><td>Estudio y práctica de movilidad</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Desvío de impactos</td><td>Estudio y práctica de desvío de impactos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Llaves y agarres</td><td>Estudio y práctica de llaves y agarres</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Meditación</td><td>Estudio y práctica de meditación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Precisión</td><td>Estudio y práctica de precisión</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Enseñanza marcial</td><td>Estudio y práctica de enseñanza marcial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "bd5db4522d9a73ad",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES en ejercicios de combate sin armas</td></tr><tr><td>Dominio</td><td>Combate desarmado</td></tr><tr><td>Posibilidad ofensiva</td><td>Impacto de Ki</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.c6b5b5df28777836]{Combate desarmado} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "85523184d3d30ae2",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de dojos; técnicas ki si cumple requisitos. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Entrenar equilibrio, respiración y combate sin armas; documentar el progreso con un maestro.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "c0565cc7999b25d7",
+    "name": "Pícaro",
+    "pages": [
+      {
+        "_id": "2cccbe9ee4b29230",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Pícaro\" src=\"systems/horizonte-estelar/assets/retratos/emblema-picaro.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.7a8cd2d52f0fb017]{Pícaro}</p><h2>Perfil profesional</h2><p>Pícaro: formación profesional abierta. Reconoce mecanismos de seguridad familiares. Oportunidades: Redes locales, talleres, recuperación de objetos. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce mecanismos de seguridad familiares</td></tr><tr><td>Oportunidades</td><td>Redes locales, talleres, recuperación de objetos</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Cerrajero sigiloso</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES al manipular cerraduras conocidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "fec6cf86a443c933",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Sigilo</td><td>Estudio y práctica de sigilo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cerrajería</td><td>Estudio y práctica de cerrajería</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Infiltración</td><td>Estudio y práctica de infiltración</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Disfraces</td><td>Estudio y práctica de disfraces</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Juego de manos</td><td>Estudio y práctica de juego de manos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Evasión</td><td>Estudio y práctica de evasión</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Combate oportunista</td><td>Estudio y práctica de combate oportunista</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación urbana</td><td>Estudio y práctica de investigación urbana</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Redes de información</td><td>Estudio y práctica de redes de información</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Seguridad y trampas</td><td>Estudio y práctica de seguridad y trampas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "16f3c38f71013706",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES al manipular cerraduras conocidas</td></tr><tr><td>Dominio</td><td>Cerrajero sigiloso</td></tr><tr><td>Posibilidad ofensiva</td><td>Ataque oportunista</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.32cc9115bd33826b]{Cerrajero sigiloso} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "eaf6f04b72459939",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de redes locales, talleres, recuperación de objetos. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Reconocer un mecanismo de cierre con permiso, estudiar sigilo y practicar la manipulación fina.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "c301f55ec9b5d61c",
+    "name": "Explorador",
+    "pages": [
+      {
+        "_id": "f77bc22339f2f2aa",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Explorador\" src=\"systems/horizonte-estelar/assets/retratos/emblema-explorador.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.ccf2298efcc5e973]{Explorador}</p><h2>Perfil profesional</h2><p>Explorador: formación profesional abierta. Registra rutas y peligros naturales. Oportunidades: Guías, cartógrafos, expediciones. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Registra rutas y peligros naturales</td></tr><tr><td>Oportunidades</td><td>Guías, cartógrafos, expediciones</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Rastreador</td></tr><tr><td>Aptitud orientativa</td><td>+1 AST al orientarse en terreno desconocido</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "6b0620b3c15ca25a",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Orientación</td><td>Estudio y práctica de orientación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cartografía terrestre</td><td>Estudio y práctica de cartografía terrestre</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Supervivencia</td><td>Estudio y práctica de supervivencia</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Expediciones</td><td>Estudio y práctica de expediciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Montañismo</td><td>Estudio y práctica de montañismo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Buceo</td><td>Estudio y práctica de buceo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Exploración de ruinas</td><td>Estudio y práctica de exploración de ruinas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Rescate</td><td>Estudio y práctica de rescate</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Entornos extremos</td><td>Estudio y práctica de entornos extremos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Primer contacto</td><td>Estudio y práctica de primer contacto</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "c21fe705abb91b11",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 AST al orientarse en terreno desconocido</td></tr><tr><td>Dominio</td><td>Rastreador</td></tr><tr><td>Posibilidad ofensiva</td><td>Ataque de terreno</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.68afc35b836ae3fb]{Rastreador} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "c9ce0a193b0db0a6",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de guías, cartógrafos, expediciones. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Preparar equipo, comparar mapas y reconocer una ruta antes de guiar una expedición.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "8c7776d9f09ac05c",
+    "name": "Cazador",
+    "pages": [
+      {
+        "_id": "38ea8d13daa789a8",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Cazador\" src=\"systems/horizonte-estelar/assets/retratos/emblema-cazador.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.cc45fca3859b2ab8]{Cazador}</p><h2>Perfil profesional</h2><p>Cazador: formación profesional abierta. Identifica rastros de fauna conocida. Oportunidades: Cotos, gremios, suministros. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica rastros de fauna conocida</td></tr><tr><td>Oportunidades</td><td>Cotos, gremios, suministros</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Asesino de lobos</td></tr><tr><td>Aptitud orientativa</td><td>+1 Impacto a distancia contra presa previamente estudiada</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "04cf4b3a3a2d524c",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Rastreo</td><td>Estudio y práctica de rastreo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Estudio de presas</td><td>Estudio y práctica de estudio de presas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Tiro de precisión</td><td>Estudio y práctica de tiro de precisión</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Emboscadas</td><td>Estudio y práctica de emboscadas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Trampas de captura</td><td>Estudio y práctica de trampas de captura</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Caza mayor</td><td>Estudio y práctica de caza mayor</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Caza de monstruos</td><td>Estudio y práctica de caza de monstruos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Aprovechamiento de recursos</td><td>Estudio y práctica de aprovechamiento de recursos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Camuflaje</td><td>Estudio y práctica de camuflaje</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Caza en entornos extremos</td><td>Estudio y práctica de caza en entornos extremos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "b31e7703cde746c4",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 Impacto a distancia contra presa previamente estudiada</td></tr><tr><td>Dominio</td><td>Asesino de lobos</td></tr><tr><td>Posibilidad ofensiva</td><td>Disparo contra presa estudiada</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.6dca8950484405a2]{Asesino de lobos} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "e5e056fe03a5a424",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de cotos, gremios, suministros. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Estudiar huellas y hábitos de una especie, preparar equipo compatible y registrar el resultado de la expedición.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "81eed3944f3b73e2",
+    "name": "Bardo",
+    "pages": [
+      {
+        "_id": "09fb8cdbc27f102a",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Bardo\" src=\"systems/horizonte-estelar/assets/retratos/emblema-bardo.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.47c4c112f0d5de02]{Bardo}</p><h2>Perfil profesional</h2><p>Bardo: formación profesional abierta. Conoce repertorios y protocolos artísticos. Oportunidades: Teatros, tabernas, productores. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Conoce repertorios y protocolos artísticos</td></tr><tr><td>Oportunidades</td><td>Teatros, tabernas, productores</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Intérprete musical</td></tr><tr><td>Aptitud orientativa</td><td>+1 CAR en actuaciones ante público</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "fde5830c549103f6",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Interpretación musical</td><td>Estudio y práctica de interpretación musical</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Canto</td><td>Estudio y práctica de canto</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Danza</td><td>Estudio y práctica de danza</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Oratoria</td><td>Estudio y práctica de oratoria</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Composición</td><td>Estudio y práctica de composición</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Inspiración de aliados</td><td>Estudio y práctica de inspiración de aliados</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Artes ilusorias</td><td>Estudio y práctica de artes ilusorias</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Diplomacia artística</td><td>Estudio y práctica de diplomacia artística</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Historia oral</td><td>Estudio y práctica de historia oral</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Producción escénica</td><td>Estudio y práctica de producción escénica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2491058035873b31",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 CAR en actuaciones ante público</td></tr><tr><td>Dominio</td><td>Intérprete musical</td></tr><tr><td>Posibilidad ofensiva</td><td>Onda sónica</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.1c5d5fa1f7a19480]{Intérprete musical} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "cec58401aca7c620",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de teatros, tabernas, productores. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Preparar un repertorio musical, actuar ante un público y negociar una actuación con un establecimiento.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "a864a6e506168408",
+    "name": "Mago",
+    "pages": [
+      {
+        "_id": "ec1e64a0eb3c5a43",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Mago\" src=\"systems/horizonte-estelar/assets/retratos/emblema-mago.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.4f60303f75f87d7b]{Mago}</p><h2>Perfil profesional</h2><p>Mago: formación profesional abierta. Interpreta notación mágica familiar. Oportunidades: Academias, grimorios, maestros Psy. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Interpreta notación mágica familiar</td></tr><tr><td>Oportunidades</td><td>Academias, grimorios, maestros Psy</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Control elemental (estudio)</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al estudiar fórmulas mágicas conocidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "06a7ce2ca590208c",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Control elemental</td><td>Estudio y práctica de control elemental</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Telequinesis</td><td>Estudio y práctica de telequinesis</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ilusión</td><td>Estudio y práctica de ilusión</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protección arcana</td><td>Estudio y práctica de protección arcana</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Transmutación</td><td>Estudio y práctica de transmutación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Runas</td><td>Estudio y práctica de runas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación arcana</td><td>Estudio y práctica de investigación arcana</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Percepción mágica</td><td>Estudio y práctica de percepción mágica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Alteración espacial</td><td>Estudio y práctica de alteración espacial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ritualística</td><td>Estudio y práctica de ritualística</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "40326e2c707b1a61",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al estudiar fórmulas mágicas conocidas</td></tr><tr><td>Dominio</td><td>Control elemental (estudio)</td></tr><tr><td>Posibilidad ofensiva</td><td>Descarga elemental</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.ad11868e8d5deb58]{Control elemental (estudio)} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "c7692adea7d8b770",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de academias, grimorios, maestros psy. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Investigar un efecto elemental, estudiar su técnica y practicar sus módulos dentro de los límites de Éter.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "02e02aead649741e",
+    "name": "Hechicero",
+    "pages": [
+      {
+        "_id": "a7121996dc2cc2d1",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Hechicero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-hechicero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.1dbf7cb62e950eb5]{Hechicero}</p><h2>Perfil profesional</h2><p>Hechicero: formación profesional abierta. Identifica patrones de sus propias manifestaciones. Oportunidades: Círculos, maestros, investigación. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica patrones de sus propias manifestaciones</td></tr><tr><td>Oportunidades</td><td>Círculos, maestros, investigación</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Improvisación arcana</td></tr><tr><td>Aptitud orientativa</td><td>+1 AST al experimentar con efectos Psy conocidos</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "9dabccdb497a78cf",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Manifestación espontánea</td><td>Estudio y práctica de manifestación espontánea</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Canalización</td><td>Estudio y práctica de canalización</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Control de impulsos Psy</td><td>Estudio y práctica de control de impulsos psy</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Metamagia modular</td><td>Estudio y práctica de metamagia modular</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Resonancia</td><td>Estudio y práctica de resonancia</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Proyección energética</td><td>Estudio y práctica de proyección energética</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Transformación energética</td><td>Estudio y práctica de transformación energética</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Improvisación</td><td>Estudio y práctica de improvisación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Experimentación</td><td>Estudio y práctica de experimentación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Contención energética</td><td>Estudio y práctica de contención energética</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "4c5010f115401f6c",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 AST al experimentar con efectos Psy conocidos</td></tr><tr><td>Dominio</td><td>Improvisación arcana</td></tr><tr><td>Posibilidad ofensiva</td><td>Pulso de Psy</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.5a561a8529ebd637]{Improvisación arcana} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "ce141541c77b8f97",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de círculos, maestros, investigación. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Experimentar con efectos Psy conocidos, registrar una variación y verificar sus requisitos antes de utilizarla.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "65121c0536630fa0",
+    "name": "Sanador",
+    "pages": [
+      {
+        "_id": "837cc6ab1a42d289",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Sanador\" src=\"systems/horizonte-estelar/assets/retratos/emblema-sanador.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.f336e2923447efaf]{Sanador}</p><h2>Perfil profesional</h2><p>Sanador: formación profesional abierta. Identifica tratamientos básicos compatibles. Oportunidades: Clínicas, santuarios; curación requiere medios. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica tratamientos básicos compatibles</td></tr><tr><td>Oportunidades</td><td>Clínicas, santuarios; curación requiere medios</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Primeros auxilios</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar dolencias conocidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2b1deb3a2b7988a6",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Primeros auxilios</td><td>Estudio y práctica de primeros auxilios</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Restauración vital</td><td>Estudio y práctica de restauración vital</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Tratamiento de dolencias</td><td>Estudio y práctica de tratamiento de dolencias</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Regeneración</td><td>Estudio y práctica de regeneración</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Purificación</td><td>Estudio y práctica de purificación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Rehabilitación</td><td>Estudio y práctica de rehabilitación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protección preventiva</td><td>Estudio y práctica de protección preventiva</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Medicina de campaña</td><td>Estudio y práctica de medicina de campaña</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Sanación multiespecie</td><td>Estudio y práctica de sanación multiespecie</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación terapéutica</td><td>Estudio y práctica de investigación terapéutica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7784045672095e4e",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar dolencias conocidas</td></tr><tr><td>Dominio</td><td>Primeros auxilios</td></tr><tr><td>Posibilidad ofensiva</td><td>Pulso vital ofensivo</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.5abdb6e1d73451db]{Primeros auxilios} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "f65dc855722e2feb",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de clínicas, santuarios; curación requiere medios. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Evaluar una lesión, seleccionar un tratamiento y registrar la recuperación sin confundirla con eliminación de condiciones.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "3932b070b2d59730",
+    "name": "Alquimista",
+    "pages": [
+      {
+        "_id": "302a7d9a09374346",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Alquimista\" src=\"systems/horizonte-estelar/assets/retratos/emblema-alquimista.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.79ab6e07f9c8361d]{Alquimista}</p><h2>Perfil profesional</h2><p>Alquimista: formación profesional abierta. Reconoce reactivos de su tradición. Oportunidades: Boticas, laboratorios, recetas. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce reactivos de su tradición</td></tr><tr><td>Oportunidades</td><td>Boticas, laboratorios, recetas</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Destilación</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al preparar fórmulas aprendidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "fb58b5e847e7ab08",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Destilación</td><td>Estudio y práctica de destilación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Reactivos</td><td>Estudio y práctica de reactivos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Pociones</td><td>Estudio y práctica de pociones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Antídotos</td><td>Estudio y práctica de antídotos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Transmutación material</td><td>Estudio y práctica de transmutación material</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Conservación</td><td>Estudio y práctica de conservación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Catalizadores</td><td>Estudio y práctica de catalizadores</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Preparados ambientales</td><td>Estudio y práctica de preparados ambientales</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Análisis químico</td><td>Estudio y práctica de análisis químico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación de fórmulas</td><td>Estudio y práctica de investigación de fórmulas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "4e4835c223f4a269",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al preparar fórmulas aprendidas</td></tr><tr><td>Dominio</td><td>Destilación</td></tr><tr><td>Posibilidad ofensiva</td><td>Bomba ácida</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.3e89895d910c2b32]{Destilación} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7dae6a3291ae32b9",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de boticas, laboratorios, recetas. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Estudiar un preparado ficticio en un taller, comprobar sus insumos y registrar las etapas de elaboración.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "6147089cc4a2a3e8",
+    "name": "Herrero",
+    "pages": [
+      {
+        "_id": "712ed0ccc71a1235",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Herrero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-herrero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.36accc363f971c4b]{Herrero}</p><h2>Perfil profesional</h2><p>Herrero: formación profesional abierta. Identifica defectos de forja visibles. Oportunidades: Talleres, minas, pedidos. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica defectos de forja visibles</td></tr><tr><td>Oportunidades</td><td>Talleres, minas, pedidos</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Forja de armas</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES al trabajar metales conocidos</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "eb36cfac1691903e",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Forja de armas</td><td>Estudio y práctica de forja de armas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Forja de armaduras</td><td>Estudio y práctica de forja de armaduras</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Herramientas</td><td>Estudio y práctica de herramientas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Aleaciones</td><td>Estudio y práctica de aleaciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Fundición</td><td>Estudio y práctica de fundición</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Tratamiento térmico</td><td>Estudio y práctica de tratamiento térmico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Reparación</td><td>Estudio y práctica de reparación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Metalurgia exótica</td><td>Estudio y práctica de metalurgia exótica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ornamentación</td><td>Estudio y práctica de ornamentación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Control de calidad</td><td>Estudio y práctica de control de calidad</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "52558cc79aa9a2ed",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES al trabajar metales conocidos</td></tr><tr><td>Dominio</td><td>Forja de armas</td></tr><tr><td>Posibilidad ofensiva</td><td>Artefacto de impacto</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.861ebf54d4bb8de3]{Forja de armas} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "aaea9a6eb5347882",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de talleres, minas, pedidos. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Evaluar el metal de una pieza, seleccionar el plano y realizar etapas de fabricación o reparación.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "dce218963117783f",
+    "name": "Artífice",
+    "pages": [
+      {
+        "_id": "2777dd8c46217a1a",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Artífice\" src=\"systems/horizonte-estelar/assets/retratos/emblema-artifice.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.317435db9d46c6b9]{Artífice}</p><h2>Perfil profesional</h2><p>Artífice: formación profesional abierta. Lee planos de mecanismos familiares. Oportunidades: Talleres, inventores, recetas. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Lee planos de mecanismos familiares</td></tr><tr><td>Oportunidades</td><td>Talleres, inventores, recetas</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Ensamblaje fino</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES al ensamblar artefactos conocidos</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "a456c8a48e8deb9c",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Mecanismos</td><td>Estudio y práctica de mecanismos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ensamblaje fino</td><td>Estudio y práctica de ensamblaje fino</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Artefactos arcanos</td><td>Estudio y práctica de artefactos arcanos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Instrumental</td><td>Estudio y práctica de instrumental</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Automatismos</td><td>Estudio y práctica de automatismos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Prótesis</td><td>Estudio y práctica de prótesis</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Miniaturización</td><td>Estudio y práctica de miniaturización</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Restauración de artefactos</td><td>Estudio y práctica de restauración de artefactos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Diseño modular</td><td>Estudio y práctica de diseño modular</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Prototipado</td><td>Estudio y práctica de prototipado</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "d1a9f25649807130",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES al ensamblar artefactos conocidos</td></tr><tr><td>Dominio</td><td>Ensamblaje fino</td></tr><tr><td>Posibilidad ofensiva</td><td>Impacto de martillo</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.d3a377c1ec8f368c]{Ensamblaje fino} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "5fa6ff7580e06045",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de talleres, inventores, recetas. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Diagnosticar un artefacto, verificar componentes y ensamblar una pieza con herramientas compatibles.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "78a994c8456b6e6d",
+    "name": "Tecnomante",
+    "pages": [
+      {
+        "_id": "ecdd3bd64c368145",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Tecnomante\" src=\"systems/horizonte-estelar/assets/retratos/emblema-tecnomante.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.55f13cfb1349a0ca]{Tecnomante}</p><h2>Perfil profesional</h2><p>Tecnomante: formación profesional abierta. Interpreta diagramas de interfaz arcana compatibles. Oportunidades: Laboratorios, maestros; requiere tecnología y Psy para técnicas mixtas. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Interpreta diagramas de interfaz arcana compatibles</td></tr><tr><td>Oportunidades</td><td>Laboratorios, maestros; requiere tecnología y Psy para técnicas mixtas</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Circuitos arcanos</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al analizar interacción tecnología-Psy</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "1ceffb8640cf88bc",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Circuitos arcanos</td><td>Estudio y práctica de circuitos arcanos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Interfaces Psy</td><td>Estudio y práctica de interfaces psy</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Reactores híbridos</td><td>Estudio y práctica de reactores híbridos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Drones arcanos</td><td>Estudio y práctica de drones arcanos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Barreras energéticas</td><td>Estudio y práctica de barreras energéticas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Sensores</td><td>Estudio y práctica de sensores</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Armamento arcanotecnológico</td><td>Estudio y práctica de armamento arcanotecnológico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Redes de maná</td><td>Estudio y práctica de redes de maná</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Diagnóstico híbrido</td><td>Estudio y práctica de diagnóstico híbrido</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación tecnomágica</td><td>Estudio y práctica de investigación tecnomágica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "40b0d1c6a1a21cb4",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al analizar interacción tecnología-Psy</td></tr><tr><td>Dominio</td><td>Circuitos arcanos</td></tr><tr><td>Posibilidad ofensiva</td><td>Dron de descarga</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.5b4ca54a372fc10a]{Circuitos arcanos} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "9946ce4c96a001a7",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de laboratorios, maestros; requiere tecnología y psy para técnicas mixtas. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Analizar un dispositivo arcanotecnológico, estudiar su afinidad y comprobar el suministro de Éter.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "ed630d3ab95e4f17",
+    "name": "Soldado",
+    "pages": [
+      {
+        "_id": "372586300011017f",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Soldado\" src=\"systems/horizonte-estelar/assets/retratos/emblema-soldado.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.7db17f6c0c28b879]{Soldado}</p><h2>Perfil profesional</h2><p>Soldado: formación profesional abierta. Conoce señales tácticas de su organización. Oportunidades: Fuerzas armadas, seguridad, instructores. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Conoce señales tácticas de su organización</td></tr><tr><td>Oportunidades</td><td>Fuerzas armadas, seguridad, instructores</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Tiro disciplinado</td></tr><tr><td>Aptitud orientativa</td><td>+1 Impacto a distancia con arma entrenada</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "78281a2aa803c2d2",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Armas de servicio</td><td>Estudio y práctica de armas de servicio</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Tiro disciplinado</td><td>Estudio y práctica de tiro disciplinado</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Formación de unidad</td><td>Estudio y práctica de formación de unidad</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Logística</td><td>Estudio y práctica de logística</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Comunicaciones</td><td>Estudio y práctica de comunicaciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Defensa de posiciones</td><td>Estudio y práctica de defensa de posiciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Reconocimiento</td><td>Estudio y práctica de reconocimiento</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Movilidad táctica</td><td>Estudio y práctica de movilidad táctica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Auxilio de campaña</td><td>Estudio y práctica de auxilio de campaña</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Operaciones de rescate</td><td>Estudio y práctica de operaciones de rescate</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "d5b731de5a67e034",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 Impacto a distancia con arma entrenada</td></tr><tr><td>Dominio</td><td>Tiro disciplinado</td></tr><tr><td>Posibilidad ofensiva</td><td>Tiro coordinado</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.15e87370094dac6d]{Tiro disciplinado} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7fe9f06c8d055906",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de fuerzas armadas, seguridad, instructores. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Preparar equipo, reconocer la cobertura y coordinar la actuación de una unidad.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "96d9424d7903cf87",
+    "name": "Operador táctico",
+    "pages": [
+      {
+        "_id": "d7b87789145b0d82",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Operador táctico\" src=\"systems/horizonte-estelar/assets/retratos/emblema-operador-tactico.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.893b4e0eb888a0b4]{Operador táctico}</p><h2>Perfil profesional</h2><p>Operador táctico: formación profesional abierta. Reconoce procedimientos de cobertura. Oportunidades: Seguridad, equipos de rescate; técnicas Percepción si habilitada. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce procedimientos de cobertura</td></tr><tr><td>Oportunidades</td><td>Seguridad, equipos de rescate; técnicas Percepción si habilitada</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Coordinación táctica</td></tr><tr><td>Aptitud orientativa</td><td>+1 Iniciativa en situaciones previamente evaluadas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "166597fc5d8bf685",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Evaluación de amenazas</td><td>Estudio y práctica de evaluación de amenazas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Coordinación</td><td>Estudio y práctica de coordinación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cobertura</td><td>Estudio y práctica de cobertura</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Vigilancia</td><td>Estudio y práctica de vigilancia</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Comunicaciones</td><td>Estudio y práctica de comunicaciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protección de terceros</td><td>Estudio y práctica de protección de terceros</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Rescate</td><td>Estudio y práctica de rescate</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Reconocimiento técnico</td><td>Estudio y práctica de reconocimiento técnico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Gestión de crisis</td><td>Estudio y práctica de gestión de crisis</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Planificación de operaciones</td><td>Estudio y práctica de planificación de operaciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "067c7fe6f26779b4",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 Iniciativa en situaciones previamente evaluadas</td></tr><tr><td>Dominio</td><td>Coordinación táctica</td></tr><tr><td>Posibilidad ofensiva</td><td>Ataque de cobertura</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.cabeb69fd0c0a9d2]{Coordinación táctica} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "4516a1c42482c88a",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de seguridad, equipos de rescate; técnicas percepción si habilitada. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Examinar un mapa, asignar funciones de equipo y planificar un objetivo con las condiciones disponibles.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "0ccad2b3c88f8b59",
+    "name": "Ingeniero",
+    "pages": [
+      {
+        "_id": "5df059af68e8117c",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Ingeniero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-ingeniero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.66cee7b0402e2f95]{Ingeniero}</p><h2>Perfil profesional</h2><p>Ingeniero: formación profesional abierta. Lee documentación técnica compatible. Oportunidades: Astilleros, plantas, talleres. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Lee documentación técnica compatible</td></tr><tr><td>Oportunidades</td><td>Astilleros, plantas, talleres</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Ingeniería de sistemas</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar maquinaria conocida</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "8276a23d7298aaf8",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Estructuras</td><td>Estudio y práctica de estructuras</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Mecánica</td><td>Estudio y práctica de mecánica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Electrónica</td><td>Estudio y práctica de electrónica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Energía</td><td>Estudio y práctica de energía</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Robótica</td><td>Estudio y práctica de robótica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Propulsión</td><td>Estudio y práctica de propulsión</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Hábitats</td><td>Estudio y práctica de hábitats</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Sistemas de soporte vital</td><td>Estudio y práctica de sistemas de soporte vital</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Mantenimiento</td><td>Estudio y práctica de mantenimiento</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Diseño de sistemas</td><td>Estudio y práctica de diseño de sistemas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "ee8e280a03a770d6",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar maquinaria conocida</td></tr><tr><td>Dominio</td><td>Ingeniería de sistemas</td></tr><tr><td>Posibilidad ofensiva</td><td>Dispositivo de pulso</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.dee2e50851933b60]{Ingeniería de sistemas} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "dd8fd476dce96f59",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de astilleros, plantas, talleres. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Diagnosticar una máquina, documentar sus averías y organizar un proyecto de reparación.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "603accb011b5b77d",
+    "name": "Médico",
+    "pages": [
+      {
+        "_id": "b2a0285a93e5df30",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Médico\" src=\"systems/horizonte-estelar/assets/retratos/emblema-medico.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.2197ce4d00883466]{Médico}</p><h2>Perfil profesional</h2><p>Médico: formación profesional abierta. Reconoce protocolos clínicos familiares. Oportunidades: Hospitales, clínicas, formación. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce protocolos clínicos familiares</td></tr><tr><td>Oportunidades</td><td>Hospitales, clínicas, formación</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Cirugía de precisión</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar pacientes de biología estudiada</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "284202e048a89cdb",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Diagnóstico</td><td>Estudio y práctica de diagnóstico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cirugía</td><td>Estudio y práctica de cirugía</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Farmacología</td><td>Estudio y práctica de farmacología</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Medicina interna</td><td>Estudio y práctica de medicina interna</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Urgencias</td><td>Estudio y práctica de urgencias</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Infectología</td><td>Estudio y práctica de infectología</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Rehabilitación</td><td>Estudio y práctica de rehabilitación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Medicina multiespecie</td><td>Estudio y práctica de medicina multiespecie</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Prótesis clínicas</td><td>Estudio y práctica de prótesis clínicas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación clínica</td><td>Estudio y práctica de investigación clínica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "e65bb1c4cbe84fe4",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al diagnosticar pacientes de biología estudiada</td></tr><tr><td>Dominio</td><td>Cirugía de precisión</td></tr><tr><td>Posibilidad ofensiva</td><td>Dardo inhibidor ficticio</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.7d4e52ce8659d7dd]{Cirugía de precisión} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "0130058681d10434",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de hospitales, clínicas, formación. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Evaluar un paciente, comprobar su biología y registrar el tratamiento y el seguimiento.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "2bca244757f68452",
+    "name": "Piloto",
+    "pages": [
+      {
+        "_id": "16ee642a48c7c4d7",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Piloto\" src=\"systems/horizonte-estelar/assets/retratos/emblema-piloto.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.c59331eaf91e562f]{Piloto}</p><h2>Perfil profesional</h2><p>Piloto: formación profesional abierta. Interpreta instrumental de modelos conocidos. Oportunidades: Transportistas, hangares, compañías. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Interpreta instrumental de modelos conocidos</td></tr><tr><td>Oportunidades</td><td>Transportistas, hangares, compañías</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Pilotaje de emergencia</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES en maniobras con vehículos entrenados</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2450ff1bd9e7a75f",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Pilotaje terrestre</td><td>Estudio y práctica de pilotaje terrestre</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Pilotaje aéreo</td><td>Estudio y práctica de pilotaje aéreo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Pilotaje marítimo</td><td>Estudio y práctica de pilotaje marítimo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Pilotaje espacial</td><td>Estudio y práctica de pilotaje espacial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Maniobras evasivas</td><td>Estudio y práctica de maniobras evasivas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Navegación instrumental</td><td>Estudio y práctica de navegación instrumental</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Emergencias</td><td>Estudio y práctica de emergencias</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Operación de carga</td><td>Estudio y práctica de operación de carga</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Vuelo atmosférico</td><td>Estudio y práctica de vuelo atmosférico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Pruebas de vehículos</td><td>Estudio y práctica de pruebas de vehículos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "b4979a3cd2dc1e3a",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES en maniobras con vehículos entrenados</td></tr><tr><td>Dominio</td><td>Pilotaje de emergencia</td></tr><tr><td>Posibilidad ofensiva</td><td>Maniobra ofensiva vehicular</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.f4649e52f7cc07c8]{Pilotaje de emergencia} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "8832525842a43926",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de transportistas, hangares, compañías. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Comprobar autonomía, clima y vehículo, asumir la estación de pilotaje y registrar una ruta.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "284daf4a1816b2a5",
+    "name": "Navegante estelar",
+    "pages": [
+      {
+        "_id": "5e3b4755f2ce2158",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Navegante estelar\" src=\"systems/horizonte-estelar/assets/retratos/emblema-navegante-estelar.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.b7387c4195c5136d]{Navegante estelar}</p><h2>Perfil profesional</h2><p>Navegante estelar: formación profesional abierta. Interpreta cartas estelares compatibles. Oportunidades: Puertos, exploradores, tripulaciones. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Interpreta cartas estelares compatibles</td></tr><tr><td>Oportunidades</td><td>Puertos, exploradores, tripulaciones</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Cartografía estelar</td></tr><tr><td>Aptitud orientativa</td><td>+1 AST al planificar rutas con datos suficientes</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "eaa1fd234e1384cf",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Cartografía estelar</td><td>Estudio y práctica de cartografía estelar</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Astrometría</td><td>Estudio y práctica de astrometría</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Rutas interestelares</td><td>Estudio y práctica de rutas interestelares</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Fenómenos cósmicos</td><td>Estudio y práctica de fenómenos cósmicos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Navegación gravitacional</td><td>Estudio y práctica de navegación gravitacional</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Exploración de rutas</td><td>Estudio y práctica de exploración de rutas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Sensores de largo alcance</td><td>Estudio y práctica de sensores de largo alcance</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Aproximaciones orbitales</td><td>Estudio y práctica de aproximaciones orbitales</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Registro de anomalías</td><td>Estudio y práctica de registro de anomalías</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Planificación de expediciones</td><td>Estudio y práctica de planificación de expediciones</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7256ee31c51528b6",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 AST al planificar rutas con datos suficientes</td></tr><tr><td>Dominio</td><td>Cartografía estelar</td></tr><tr><td>Posibilidad ofensiva</td><td>Marcación ofensiva</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.5a1377ff912a1917]{Cartografía estelar} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "e84375bc2ae7c3df",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de puertos, exploradores, tripulaciones. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Comparar rutas estelares, revisar sensores, permisos y escalas antes de planificar un viaje.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "5b60c124e15ccfc4",
+    "name": "Minero",
+    "pages": [
+      {
+        "_id": "ca33915ba54f07a8",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Minero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-minero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.d63eff0b68677d06]{Minero}</p><h2>Perfil profesional</h2><p>Minero: formación profesional abierta. Reconoce indicios de inestabilidad minera. Oportunidades: Minas, contratistas, mercados. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce indicios de inestabilidad minera</td></tr><tr><td>Oportunidades</td><td>Minas, contratistas, mercados</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Prospección</td></tr><tr><td>Aptitud orientativa</td><td>+1 VIT en jornadas de extracción compatibles</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "d1dde8d1af4c028a",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Prospección</td><td>Estudio y práctica de prospección</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Extracción manual</td><td>Estudio y práctica de extracción manual</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Excavación mecanizada</td><td>Estudio y práctica de excavación mecanizada</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Mineralogía</td><td>Estudio y práctica de mineralogía</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Minería espacial</td><td>Estudio y práctica de minería espacial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Seguridad de galerías</td><td>Estudio y práctica de seguridad de galerías</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Procesamiento de mineral</td><td>Estudio y práctica de procesamiento de mineral</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Gestión de residuos</td><td>Estudio y práctica de gestión de residuos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Logística minera</td><td>Estudio y práctica de logística minera</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Extracción en entornos extremos</td><td>Estudio y práctica de extracción en entornos extremos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "82df8e75563e8b3d",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 VIT en jornadas de extracción compatibles</td></tr><tr><td>Dominio</td><td>Prospección</td></tr><tr><td>Posibilidad ofensiva</td><td>Impacto de herramienta</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.da8bdf3d58e2ec8c]{Prospección} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "02e1bbfb9fa478b7",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de minas, contratistas, mercados. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Identificar un depósito, consultar su ficha ambiental y registrar cantidad extraída y herramientas.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "ccc34865203e2700",
+    "name": "Comerciante",
+    "pages": [
+      {
+        "_id": "552ad8bb5fbeda72",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Comerciante\" src=\"systems/horizonte-estelar/assets/retratos/emblema-comerciante.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.de205f18623216f4]{Comerciante}</p><h2>Perfil profesional</h2><p>Comerciante: formación profesional abierta. Identifica canales comerciales habituales. Oportunidades: Mercaderes, proveedores, clientes. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Identifica canales comerciales habituales</td></tr><tr><td>Oportunidades</td><td>Mercaderes, proveedores, clientes</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Tasación comercial</td></tr><tr><td>Aptitud orientativa</td><td>+1 CAR al negociar bienes de su mercado conocido</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "9baea178fa7ec366",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Tasación</td><td>Estudio y práctica de tasación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Negociación</td><td>Estudio y práctica de negociación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Mercados locales</td><td>Estudio y práctica de mercados locales</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Comercio interestelar</td><td>Estudio y práctica de comercio interestelar</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Logística comercial</td><td>Estudio y práctica de logística comercial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Finanzas</td><td>Estudio y práctica de finanzas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Contratos</td><td>Estudio y práctica de contratos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Redes de proveedores</td><td>Estudio y práctica de redes de proveedores</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Gestión de tiendas</td><td>Estudio y práctica de gestión de tiendas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Subastas</td><td>Estudio y práctica de subastas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "c9e8750e9b6e0b58",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 CAR al negociar bienes de su mercado conocido</td></tr><tr><td>Dominio</td><td>Tasación comercial</td></tr><tr><td>Posibilidad ofensiva</td><td>Defensa de caravana</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.6505820d88ae6584]{Tasación comercial} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "3ce3cc4c14e0a1d1",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de mercaderes, proveedores, clientes. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Comprobar precios y moneda de un mercado, pactar una transacción y registrar existencias.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "b80113fb8338e1bd",
+    "name": "Diplomático",
+    "pages": [
+      {
+        "_id": "eacb8d58a59ceadf",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Diplomático\" src=\"systems/horizonte-estelar/assets/retratos/emblema-diplomatico.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.7612d3dd1787e27e]{Diplomático}</p><h2>Perfil profesional</h2><p>Diplomático: formación profesional abierta. Reconoce normas diplomáticas conocidas. Oportunidades: Gobiernos, embajadas, mediadores. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce normas diplomáticas conocidas</td></tr><tr><td>Oportunidades</td><td>Gobiernos, embajadas, mediadores</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Etiqueta intercultural</td></tr><tr><td>Aptitud orientativa</td><td>+1 CAR en negociaciones de protocolo aprendido</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7da146ac5f5dd08b",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Etiqueta intercultural</td><td>Estudio y práctica de etiqueta intercultural</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Mediación</td><td>Estudio y práctica de mediación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Idiomas diplomáticos</td><td>Estudio y práctica de idiomas diplomáticos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Negociación</td><td>Estudio y práctica de negociación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Tratados</td><td>Estudio y práctica de tratados</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Protocolo institucional</td><td>Estudio y práctica de protocolo institucional</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Análisis político</td><td>Estudio y práctica de análisis político</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Primer contacto</td><td>Estudio y práctica de primer contacto</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Resolución de crisis</td><td>Estudio y práctica de resolución de crisis</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Relaciones públicas</td><td>Estudio y práctica de relaciones públicas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "e496478cc5e1577d",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 CAR en negociaciones de protocolo aprendido</td></tr><tr><td>Dominio</td><td>Etiqueta intercultural</td></tr><tr><td>Posibilidad ofensiva</td><td>Distracción coordinada</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.4198318779cd7c0a]{Etiqueta intercultural} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "486e4e23bb866592",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de gobiernos, embajadas, mediadores. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Estudiar las normas de una sociedad, preparar una audiencia y registrar acuerdos y obligaciones.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "53f7d9d95fb20eab",
+    "name": "Investigador",
+    "pages": [
+      {
+        "_id": "07d63679721f358f",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Investigador\" src=\"systems/horizonte-estelar/assets/retratos/emblema-investigador.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.c910baba83673b2d]{Investigador}</p><h2>Perfil profesional</h2><p>Investigador: formación profesional abierta. Organiza evidencias y fuentes de forma metódica. Oportunidades: Academias, laboratorios, archivos. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Organiza evidencias y fuentes de forma metódica</td></tr><tr><td>Oportunidades</td><td>Academias, laboratorios, archivos</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Análisis documental</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al analizar datos de su disciplina</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2294f78806cbd7b7",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Método científico</td><td>Estudio y práctica de método científico</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Análisis de datos</td><td>Estudio y práctica de análisis de datos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Trabajo de campo</td><td>Estudio y práctica de trabajo de campo</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Experimentación</td><td>Estudio y práctica de experimentación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Documentación</td><td>Estudio y práctica de documentación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Arqueología</td><td>Estudio y práctica de arqueología</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Xenobiología</td><td>Estudio y práctica de xenobiología</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Investigación energética</td><td>Estudio y práctica de investigación energética</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Revisión de evidencias</td><td>Estudio y práctica de revisión de evidencias</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Publicación y enseñanza</td><td>Estudio y práctica de publicación y enseñanza</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "abc23c692fbe567c",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al analizar datos de su disciplina</td></tr><tr><td>Dominio</td><td>Análisis documental</td></tr><tr><td>Posibilidad ofensiva</td><td>Prototipo ofensivo</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.6f4636db9812ad24]{Análisis documental} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "9658cc7ba36b7119",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de academias, laboratorios, archivos. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Formular una pregunta, reunir datos verificables y documentar sus conclusiones y límites.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "b742c2ff23ecc785",
+    "name": "Cocinero",
+    "pages": [
+      {
+        "_id": "7204d83bfb8f0c75",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Cocinero\" src=\"systems/horizonte-estelar/assets/retratos/emblema-cocinero.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.91d049b7b0da0e2b]{Cocinero}</p><h2>Perfil profesional</h2><p>Cocinero: formación profesional abierta. Reconoce técnicas de conservación familiares. Oportunidades: Tabernas, restaurantes, naves. No concede atributos ni técnicas automáticamente.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce técnicas de conservación familiares</td></tr><tr><td>Oportunidades</td><td>Tabernas, restaurantes, naves</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Dominio opcional</td><td>Cocina de expedición</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES al elaborar recetas conocidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "f2cd2d0014d7a236",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Cocina cotidiana</td><td>Estudio y práctica de cocina cotidiana</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Alta cocina</td><td>Estudio y práctica de alta cocina</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cocina de expedición</td><td>Estudio y práctica de cocina de expedición</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Conservación</td><td>Estudio y práctica de conservación</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Panadería</td><td>Estudio y práctica de panadería</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Bebidas</td><td>Estudio y práctica de bebidas</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Nutrición multiespecie</td><td>Estudio y práctica de nutrición multiespecie</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Ingredientes exóticos</td><td>Estudio y práctica de ingredientes exóticos</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Cocina ceremonial</td><td>Estudio y práctica de cocina ceremonial</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr><tr><td>Gestión gastronómica</td><td>Estudio y práctica de gestión gastronómica</td><td>Maestro, manual o práctica significativa; requisitos por capacidad.</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "5e616e9010f96d0d",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES al elaborar recetas conocidas</td></tr><tr><td>Dominio</td><td>Cocina de expedición</td></tr><tr><td>Posibilidad ofensiva</td><td>Preparado irritante ficticio</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><h2>Repertorio vinculado</h2><ul><li>@UUID[Compendium.horizonte-estelar.aptitudes.Item.568de6fecc7ea711]{Cocina de expedición} — Opcional</li></ul>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "296e3e1804e6bbab",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de tabernas, restaurantes, naves. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Organizar raciones de una expedición, evaluar conservación y preparar un alimento con insumos disponibles.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "a6882c9aedcf6c5e",
+    "name": "Ocupaciones del mundo real",
+    "pages": [
+      {
+        "_id": "fc08ec3339fff8bb",
+        "name": "Principios",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<h2>5.1. Ocupaciones del mundo real</h2>\n<p>El mundo real utiliza ocupaciones principalmente narrativas: estudiante, universitario, deportista, artista o idol, streamer, médico, arquitecto, programador, empresario, trabajador independiente, desempleado, jubilado y otras. No conceden puntos de atributo, rasgos escalables ni bonificaciones mecánicas propias de las profesiones virtuales. Pueden aportar particularidades pequeñas, aptitudes de dominio de alcance cotidiano, conocimientos, acceso a instalaciones, obligaciones, relaciones e ingresos según la historia. Un estudiante con familia adinerada puede disponer de una mesada mayor; la ocupación no determina por sí sola el patrimonio familiar. El uso y entrenamiento significativo de atributos conserva las reglas de XP general y específica, sin premios automáticos duplicados por la ocupación. Las cifras de ingresos, precios y patrimonio se definirán en economía; no se presume transferencia automática al avatar.</p>\n"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "a5e97c03ac80730b",
+        "name": "Ejemplos",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<p>Estudiante, trabajador de construcción, médico, docente, programador, deportista, artista, comerciante, investigador y conductor. Remuneración y formación según historia; no otorgan atributos gratuitos.</p>\n"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "a6767972cc13bfbb",
+        "name": "Elección de ocupación",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Historia y vida cotidiana</h2><p>Elige una ocupación acorde con la educación, edad, circunstancias y tiempo disponible del personaje. El trabajo puede proporcionar ingresos, contactos y acceso narrativo a instalaciones. No concede bonos permanentes de atributos ni transfiere dinero al avatar.</p><table><thead><tr><th>Ocupación</th><th>Aspectos de historia</th></tr></thead><tbody><tr><td>Estudiante</td><td>Estudios, horarios, familia y compañeros</td></tr><tr><td>Profesional</td><td>Formación, empleo, clientes y obligaciones</td></tr><tr><td>Artista o deportista</td><td>Entrenamiento, actuaciones, contratos y reputación</td></tr><tr><td>Independiente</td><td>Proyectos, gastos y clientela</td></tr><tr><td>Desempleado o jubilado</td><td>Tiempo, recursos y redes personales</td></tr></tbody></table>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "d0eb583e81b1e79b",
+    "name": "Cartógrafo",
+    "pages": [
+      {
+        "_id": "7779d1bf814fc20f",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Cartógrafo\" src=\"systems/horizonte-estelar/assets/retratos/emblema-cartografo.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.e4326534a36e03ba]{Cartógrafo}</p><h2>Perfil profesional</h2><p>Profesión de cartografía, con formación abierta.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce procedimientos de cartografía</td></tr><tr><td>Oportunidades</td><td>Cartografía</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Dominio opcional</td><td>Topografía</td></tr><tr><td>Aptitud orientativa</td><td>+1 AST al interpretar rutas cartográficas conocidas</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "e99d628bb0807d11",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Topografía</td><td>Estudio y práctica de topografía</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Navegación</td><td>Estudio y práctica de navegación</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Mapas estelares</td><td>Estudio y práctica de mapas estelares</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Cartografía de ruinas</td><td>Estudio y práctica de cartografía de ruinas</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Geodesia</td><td>Estudio y práctica de geodesia</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Mapas submarinos</td><td>Estudio y práctica de mapas submarinos</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Orientación</td><td>Estudio y práctica de orientación</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Registro de rutas</td><td>Estudio y práctica de registro de rutas</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Atlas planetario</td><td>Estudio y práctica de atlas planetario</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Interpretación de sensores</td><td>Estudio y práctica de interpretación de sensores</td><td>Maestro, manual o práctica significativa</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "044e713597e11911",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 AST al interpretar rutas cartográficas conocidas</td></tr><tr><td>Dominio</td><td>Topografía</td></tr><tr><td>Posibilidad ofensiva</td><td>Técnica profesional aprendida</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><p>Selecciona una aptitud, técnica, libro o plano compatible con la disciplina y acuerda su fuente de enseñanza.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "1505570908d45056",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de cartografía. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Registrar regiones, revisar mapas y documentar cambios de una ruta mediante observaciones.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "91585166e1134024",
+    "name": "Ecólogo",
+    "pages": [
+      {
+        "_id": "6030718e964a11ed",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Ecólogo\" src=\"systems/horizonte-estelar/assets/retratos/emblema-ecologo.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.f8aeb0356dac3dec]{Ecólogo}</p><h2>Perfil profesional</h2><p>Profesión de medio ambiente, con formación abierta.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce procedimientos de medio ambiente</td></tr><tr><td>Oportunidades</td><td>Medio ambiente</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Dominio opcional</td><td>Botánica</td></tr><tr><td>Aptitud orientativa</td><td>+1 INT al identificar organismos de un entorno estudiado</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7bee9c099838ef7b",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Botánica</td><td>Estudio y práctica de botánica</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Zoología</td><td>Estudio y práctica de zoología</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Microbiología</td><td>Estudio y práctica de microbiología</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Climatología</td><td>Estudio y práctica de climatología</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Conservación</td><td>Estudio y práctica de conservación</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Biomas extremos</td><td>Estudio y práctica de biomas extremos</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Muestreo</td><td>Estudio y práctica de muestreo</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Restauración</td><td>Estudio y práctica de restauración</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Seguimiento</td><td>Estudio y práctica de seguimiento</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Impacto ambiental</td><td>Estudio y práctica de impacto ambiental</td><td>Maestro, manual o práctica significativa</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "406a20935ce8fdd8",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 INT al identificar organismos de un entorno estudiado</td></tr><tr><td>Dominio</td><td>Botánica</td></tr><tr><td>Posibilidad ofensiva</td><td>Técnica profesional aprendida</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><p>Selecciona una aptitud, técnica, libro o plano compatible con la disciplina y acuerda su fuente de enseñanza.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2f3917bf9344b420",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de medio ambiente. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Identificar especies, describir su hábitat y registrar riesgos y métodos de observación.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "3eeca691e2817851",
+    "name": "Restaurador",
+    "pages": [
+      {
+        "_id": "04e0ab6b1d434fc6",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Restaurador\" src=\"systems/horizonte-estelar/assets/retratos/emblema-restaurador.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.e57e71e66e9c5d75]{Restaurador}</p><h2>Perfil profesional</h2><p>Profesión de patrimonio, con formación abierta.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce procedimientos de patrimonio</td></tr><tr><td>Oportunidades</td><td>Patrimonio</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Dominio opcional</td><td>Conservación de libros</td></tr><tr><td>Aptitud orientativa</td><td>+1 DES al conservar objetos de materiales conocidos</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "294cdabc4d083f05",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Conservación de libros</td><td>Estudio y práctica de conservación de libros</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Restauración textil</td><td>Estudio y práctica de restauración textil</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Cerámica</td><td>Estudio y práctica de cerámica</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Pintura</td><td>Estudio y práctica de pintura</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Cristales</td><td>Estudio y práctica de cristales</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Metal</td><td>Estudio y práctica de metal</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Archivo</td><td>Estudio y práctica de archivo</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Ruinas</td><td>Estudio y práctica de ruinas</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Diagnóstico</td><td>Estudio y práctica de diagnóstico</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Documentación</td><td>Estudio y práctica de documentación</td><td>Maestro, manual o práctica significativa</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "7d935b6c22d0acec",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 DES al conservar objetos de materiales conocidos</td></tr><tr><td>Dominio</td><td>Conservación de libros</td></tr><tr><td>Posibilidad ofensiva</td><td>Técnica profesional aprendida</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><p>Selecciona una aptitud, técnica, libro o plano compatible con la disciplina y acuerda su fuente de enseñanza.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "f4c7a9f0289aa194",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de patrimonio. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Evaluar un objeto antiguo, conservar su procedencia y planificar su restauración con herramientas compatibles.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  },
+  {
+    "_id": "8cec311833af0e5f",
+    "name": "Logista",
+    "pages": [
+      {
+        "_id": "64ddffac2aa54110",
+        "name": "Descripción y oportunidades",
+        "type": "text",
+        "sort": 100000,
+        "text": {
+          "format": 1,
+          "content": "<p><img alt=\"Logista\" src=\"systems/horizonte-estelar/assets/retratos/emblema-logista.webp\" style=\"max-width:100%;height:auto;\" width=\"280\"/></p><p>@UUID[Compendium.horizonte-estelar.profesiones.Item.096cad2c56e57ecf]{Logista}</p><h2>Perfil profesional</h2><p>Profesión de transporte y comercio, con formación abierta.</p><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Ámbito</td><td>Universo virtual</td></tr><tr><td>Formación fundamental</td><td>Reconoce procedimientos de transporte y comercio</td></tr><tr><td>Oportunidades</td><td>Transporte y comercio</td></tr><tr><td>Fuentes</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Dominio opcional</td><td>Almacenes</td></tr><tr><td>Aptitud orientativa</td><td>+1 AST al organizar suministros de una ruta conocida</td></tr></tbody></table><p>La profesión describe formación y acceso al trabajo; no concede automáticamente atributos, equipo ni el repertorio completo. La remuneración se pacta mediante un trabajo o contrato.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "2319d5458c8b634c",
+        "name": "Disciplinas",
+        "type": "text",
+        "sort": 200000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Caminos de formación</h2><p>Cada disciplina es una especialización abierta. Se aprende mediante enseñanza, libros o práctica significativa. El director verifica requisitos, instalaciones y tecnología; no se adquieren niveles de profesión.</p><table><thead><tr><th>Disciplina</th><th>Ámbito de estudio</th><th>Fuente de aprendizaje</th></tr></thead><tbody><tr><td>Almacenes</td><td>Estudio y práctica de almacenes</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Rutas</td><td>Estudio y práctica de rutas</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Abastecimiento</td><td>Estudio y práctica de abastecimiento</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Inventario</td><td>Estudio y práctica de inventario</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Mercados</td><td>Estudio y práctica de mercados</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Negociación</td><td>Estudio y práctica de negociación</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Flotas</td><td>Estudio y práctica de flotas</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Suministros</td><td>Estudio y práctica de suministros</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Rescate</td><td>Estudio y práctica de rescate</td><td>Maestro, manual o práctica significativa</td></tr><tr><td>Gestión de riesgo</td><td>Estudio y práctica de gestión de riesgo</td><td>Maestro, manual o práctica significativa</td></tr></tbody></table><h2>Aplicación</h2><p>Escoge una disciplina acorde con la actividad, identifica un maestro o material de estudio, cumple los requisitos y registra el progreso. La formación no garantiza éxito sin la tirada correspondiente.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "5780c8a575ebcdfd",
+        "name": "Aptitudes y combate",
+        "type": "text",
+        "sort": 300000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Aptitudes y técnicas</h2><table><thead><tr><th>Campo</th><th>Información</th></tr></thead><tbody><tr><td>Aptitud orientativa</td><td>+1 AST al organizar suministros de una ruta conocida</td></tr><tr><td>Dominio</td><td>Almacenes</td></tr><tr><td>Posibilidad ofensiva</td><td>Técnica profesional aprendida</td></tr></tbody></table><p>Una aptitud se aplica cuando está adquirida y cumple su condición. Las técnicas requieren acceso, aprendizaje, recursos y equipo compatible. Una posibilidad ofensiva no concede un ataque gratuito.</p><p>Selecciona una aptitud, técnica, libro o plano compatible con la disciplina y acuerda su fuente de enseñanza.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      },
+      {
+        "_id": "22152800e50d1bd8",
+        "name": "Aprendizaje y trabajo",
+        "type": "text",
+        "sort": 400000,
+        "text": {
+          "format": 1,
+          "content": "<h2>Formación práctica</h2><ul><li>Definir la disciplina y el objetivo de aprendizaje.</li><li>Identificar una fuente de enseñanza, un maestro o práctica documentada.</li><li>Verificar requisitos y herramientas de la actividad.</li><li>Registrar el progreso de la aptitud o técnica en Formación.</li><li>Aplicar el beneficio adquirido únicamente en su ámbito.</li></ul><h2>Ejemplo de contrato</h2><p>Una organización ofrece un encargo de transporte y comercio. El profesional acuerda el resultado, tiempo, recursos, remuneración y condiciones antes de trabajar. La mesa resuelve las etapas necesarias.</p><h2>Consulta</h2><p>@UUID[Compendium.horizonte-estelar.manual.JournalEntry.f12a862d9a5ce4d4]{05 · Capítulo V — Trabajos, educación, profesiones y trasfondos} · @UUID[Compendium.horizonte-estelar.manual.JournalEntry.2381479ab97c399f]{08 · Capítulo VIII — Fabricación y producción}</p><h2>Ejercicio de aplicación</h2><p>Organizar suministros, capacidades de transporte, costes y plazos de una ruta conocida.</p>"
+        },
+        "ownership": {
+          "default": -1
+        }
+      }
+    ],
+    "ownership": {
+      "default": 2
+    }
+  }
+]

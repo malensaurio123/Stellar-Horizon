@@ -1,0 +1,110 @@
+# bosque templado
+Ciervo de vidrio|0|animal|dócil|herbívoro de cornamenta translúcida que dispersa luz entre los árboles|bosque|Brillo de alarma|asta translúcida|sí
+Lobo gris|2|animal|depredador|cazador social que se comunica mediante aullidos y rastrea por olor|bosque|Cerco de manada|pelaje gris|condicionada
+Zorro de bruma|1|animal|tímido|pequeño cánido que se confunde con la niebla del amanecer|bosque|Ocultación en bruma|pelaje de bruma|no
+Oso musgoso|3|animal|territorial|plantas simbióticas cubren su lomo y amortiguan impactos|bosque|Zarpazo de defensa|musgo simbiótico|condicionada
+Jabalí de raíz|2|animal|defensivo|remueve tierra con colmillos duros y dispersa semillas|bosque|Embestida|colmillo de raíz|no
+Lechuza prismática|1|animal|curioso|ave de ojos múltiples que distingue destellos energéticos|bosque|Vigilancia crepuscular|pluma prismática|no
+Ciervo coraza|3|animal|defensivo|ungulado de placas óseas que protege a las crías|bosque|Guardia de cornamenta|placa ósea|sí
+Ent de la umbría|5|vegetal|territorial|árbol ambulante que protege claros antiguos|bosque|Raíces de contención|madera viva|no
+Araña de seda lunar|3|animal|depredador|teje redes luminosas entre ramas altas|bosque|Red de inmovilización|seda lunar|no
+Coloso de raíces|8|vegetal|defensivo|masa forestal ambulante cuyo núcleo comunica raíces distantes|bosque|Bosque móvil|núcleo lignario|no
+# glaciar
+Liebre nival|0|animal|tímido|excava galerías aislantes bajo nieve compacta|glaciar|Salto nival|pelaje nival|no
+Foca de cristal|1|animal|dócil|mamífero acuático que rompe hielo delgado con su hocico|glaciar|Inmersión fría|grasa aislante|no
+Reno auroral|2|animal|dócil|sus astas sensibles orientan manadas bajo auroras|glaciar|Orientación polar|asta auroral|sí
+Lobo de escarcha|3|animal|depredador|respira vapor helado y rastrea calor corporal|glaciar|Aliento frío|piel de escarcha|condicionada
+Escarabajo criolita|1|animal|curioso|insecto que se alimenta de sales bajo hielo|glaciar|Caparazón térmico|quitina fría|no
+Mamut de ventisca|5|animal|defensivo|enorme herbívoro que abre caminos durante tormentas|glaciar|Pisotón de nieve|lana de mamut|sí
+Serpiente de hielo|4|animal|depredador|se mueve bajo lagos congelados y emerge al detectar vibraciones|glaciar|Acecho bajo hielo|escama criogénica|no
+Gólem de permafrost|6|elemental|territorial|masa mineral animada por un núcleo criogénico|glaciar|Muro congelado|núcleo de permafrost|no
+Vyrak astral|8|animal|territorial|dragón de hielo luminoso que planea sobre cordilleras orbitales|glaciar|Aliento de escarcha|escama astral|condicionada
+Leviatán boreal|9|animal|defensivo|gigante submarino cuyos cantos alteran plataformas glaciares|glaciar|Onda boreal|membrana boreal|no
+# desierto
+Lagarto de arena|0|animal|tímido|reptil pequeño que se entierra al mediodía|desierto|Enterramiento|escama arenosa|no
+Zancudo solar|1|animal|curioso|ave de patas largas que recoge semillas entre dunas|desierto|Carrera de dunas|pluma solar|no
+Camélido de cuarzo|2|animal|dócil|almacena agua en tejidos resistentes a la sequedad|desierto|Marcha de caravana|lana seca|sí
+Escorpión de bronce|3|animal|defensivo|artrópodo de pinzas metálicas que se oculta bajo piedras|desierto|Pinza defensiva|quitina bronce|no
+Gusano de sílice|4|animal|depredador|excava galerías al percibir pasos en la arena|desierto|Irrupción de arena|mandíbula silícea|no
+Mantis solar|3|animal|depredador|cazadora de extremidades reflectantes|desierto|Corte solar|lámina reflectante|no
+Fénix de arena|6|elemental|territorial|ave energética que levanta corrientes calientes|desierto|Remolino cálido|pluma ígnea|condicionada
+Titán de dunas|8|elemental|defensivo|entidad mineral que se desplaza como una colina|desierto|Marea de arena|núcleo de duna|no
+Dromón de obsidiana|5|animal|territorial|reptil blindado de llanuras volcánicas secas|desierto|Carga de obsidiana|placa oscura|sí
+Devorador de oasis|9|aberrante|depredador|organismo subterráneo que altera acuíferos completos|desierto|Hundimiento de terreno|glándula desecante|no
+# selva
+Mariposa de neón|0|animal|curioso|polinizador de flores bioluminiscentes|selva|Destello de fuga|polvo luminoso|no
+Mono de lianas|1|animal|curioso|primate que utiliza ramas como herramientas simples|selva|Balanceo|fibra recolectada|no
+Felino esmeralda|3|animal|depredador|cazador arbóreo de pelaje verde oscuro|selva|Salto de copa|pelaje esmeralda|condicionada
+Rana de esporas|1|animal|defensivo|anfibio que aloja hongos en su piel|selva|Nube de aviso|gel de espora|no
+Escarabajo titán|4|animal|defensivo|insecto grande que transporta troncos caídos|selva|Empuje acorazado|quitina densa|sí
+Serpiente orquídea|3|animal|depredador|se oculta entre flores imitando pétalos|selva|Sujeción floral|escama floral|no
+Hidra de manglar|6|animal|territorial|reptil de varios cuellos que custodia aguas profundas|selva|Barrido de cuellos|membrana hidra|no
+Orquídea cazadora|4|vegetal|depredador|planta móvil que atrapa presas pequeñas|selva|Lianas adhesivas|resina adhesiva|no
+Reina de colmena verde|7|animal|defensivo|organismo central de una colonia de insectos constructores|selva|Llamado de colonia|jalea de colmena|no
+Corazón de la selva|10|vegetal|territorial|red vegetal titánica que comparte señales a escala regional|selva|Despertar de raíces|semilla ancestral|no
+# pantano toxico
+Caracol de filtro|0|animal|dócil|filtra microorganismos compatibles de aguas parasitarias|pantano|Cierre de concha|concha filtrante|no
+Mosquito ámbar|1|animal|depredador|insecto de humedales con caparazón brillante|pantano|Picadura irritante|resina ámbar|no
+Sapo de gas|2|animal|defensivo|anfibio que tolera nieblas tóxicas|pantano|Burbuja de niebla|gel anfibio|no
+Anguila parasol|2|animal|curioso|organismo acuático que atrae pequeños parásitos para alimentarse|pantano|Pulso de orientación|membrana parasol|no
+Caimán ferruginoso|4|animal|depredador|reptil con depósitos minerales en la espalda|pantano|Arrastre acuático|placa ferruginosa|no
+Hongo caminante|2|vegetal|curioso|colonia fúngica que se desplaza mediante filamentos|pantano|Nube de esporas|micelio vivo|no
+Sierpe de fango|5|animal|territorial|animal anfibio que altera canales de barro|pantano|Remolino de fango|piel impermeable|condicionada
+Mímico de turbera|4|aberrante|depredador|imita troncos flotantes para acercarse a presas|pantano|Camuflaje de turba|gel mimético|no
+Reina micelial|7|vegetal|defensivo|red fúngica que protege colonias simbióticas|pantano|Manto de esporas|micelio real|no
+Leviatán de Nethyra|9|animal|territorial|gigante anfibio adaptado a aguas incompatibles con humanos|pantano|Oleada parasitaria|membrana de Nethyra|no
+# océano
+Pez linterna|0|animal|curioso|pequeño pez que utiliza luz para agruparse|océano|Señal luminosa|escama luminosa|no
+Tortuga de arrecife|1|animal|dócil|alberga organismos coralinos sobre su concha|océano|Retracción|fragmento coralino|no
+Delfín de eco|2|animal|curioso|cetáceo que se comunica mediante pulsos sónicos|océano|Mapa de ecos|membrana de eco|condicionada
+Medusa prismal|2|animal|defensivo|organismo gelatinoso de tentáculos luminosos|océano|Pulso eléctrico|gel prismal|no
+Tiburón de riel|4|animal|depredador|pez de placas longitudinales y gran velocidad|océano|Embestida acuática|placa de riel|no
+Manta de corriente|3|animal|dócil|planea bajo el agua aprovechando corrientes cálidas|océano|Planeo acuático|membrana de manta|sí
+Pulpo abisal|5|animal|territorial|cefalópodo inteligente que construye refugios|océano|Nube de ocultación|tinta abisal|no
+Cangrejo de presión|5|animal|defensivo|crustáceo de fosas profundas con blindaje mineral|océano|Pinza de presión|caparazón abisal|no
+Dragón de mareas|8|animal|territorial|gran reptil marino que cambia las corrientes cercanas|océano|Marea inversa|escama de marea|condicionada
+Kraken de las fosas|10|animal|depredador|cefalópodo titánico que ocupa una red de cañones|océano|Cerco abisal|núcleo de presión|no
+# volcánico
+Salamandra de ceniza|1|animal|tímido|pequeño reptil de grietas calientes|volcánico|Escondite térmico|piel ceniza|no
+Polilla de lava|0|animal|curioso|polinizador de líquenes termófilos|volcánico|Planeo térmico|polvo térmico|no
+Cabra de basalto|2|animal|dócil|ungulado de pezuñas resistentes a roca irregular|volcánico|Escalada|fibra basáltica|sí
+Perro de azufre|3|animal|territorial|cánido adaptado a gases irritantes de fumarolas|volcánico|Ladrido de alarma|pelaje sulfúrico|condicionada
+Elemental de brasas|4|elemental|defensivo|concentración móvil de energía térmica|volcánico|Oleada de brasas|ascua estable|no
+Saurio de magma|5|animal|depredador|reptil acorazado que descansa en roca caliente|volcánico|Aliento térmico|escama de magma|no
+Gólem de forja|6|elemental|territorial|constructo natural de metal y basalto|volcánico|Martillo mineral|núcleo de forja|no
+Fénix ígneo|7|elemental|defensivo|ave energética cuya forma se renueva en calor intenso|volcánico|Renovación de llamas|pluma de ascua|condicionada
+Dragón de caldera|8|animal|territorial|gran bestia alada que vigila lagos de magma|volcánico|Vórtice térmico|placa de caldera|no
+Titán del manto|10|elemental|territorial|masa mineral titánica vinculada a actividad geotérmica|volcánico|Despertar geotérmico|núcleo del manto|no
+# montaña y caverna
+Murciélago de eco|1|animal|tímido|pequeño volador que navega sin luz|subterráneo|Ecolocalización|membrana acústica|no
+Topo cristalino|0|animal|dócil|excava túneles y se alimenta de raíces profundas|subterráneo|Excavación|fragmento de cuarzo|no
+Cabra de cumbre|2|animal|defensivo|animal de patas precisas en laderas escarpadas|montaña|Salto de roca|cuerno de cumbre|sí
+Grifo de altiplano|4|animal|territorial|bestia alada que anida en riscos de gran altura|montaña|Picado|pluma de cumbre|sí
+Basilisco cavernario|5|animal|depredador|reptil de ojos sensibles y movimientos pausados|subterráneo|Mirada desorientadora|escama cavernaria|no
+Araña geoda|3|animal|depredador|artrópodo que recubre sus refugios con cristales|subterráneo|Red mineral|hilo de geoda|no
+Troll de granito|5|animal|territorial|humanoide bestial que usa rocas como herramientas|montaña|Golpe de granito|placa de granito|no
+Planeador de tormentas|8|animal|territorial|ave colosal de alas eléctricas y vuelo en tormentas|montaña|Descarga eléctrica|pluma de tormenta|no
+Serpiente tectónica|9|animal|defensivo|organismo mineralizado que abre enormes galerías|subterráneo|Sacudida tectónica|vértebra mineral|no
+Coloso de cordillera|10|elemental|dócil|entidad de piedra móvil comparable a una fortaleza|montaña|Marcha sísmica|corazón de cordillera|no
+# espacial
+Polvo errante|0|espiritual|curioso|pequeña agrupación de partículas luminosas|espacio|Dispersión|polvo resonante|no
+Medusa orbital|2|animal|dócil|organismo que se desplaza mediante membranas de energía|espacio|Planeo de vacío|gel orbital|no
+Escarabajo de casco|1|animal|curioso|se alimenta de residuos minerales en chatarra espacial|espacio|Adhesión|quitina de casco|no
+Manta solar|4|animal|dócil|gran organismo de membranas que aprovecha radiación|espacio|Vela biológica|membrana solar|sí
+Espectro de radio|3|espiritual|territorial|presencia energética asociada a señales perdidas|espacio|Eco de señal|residuo etérico|no
+Cazador de cometas|5|animal|depredador|bestia veloz que se oculta en campos de hielo|espacio|Carrera cometaria|escama cometaria|no
+Guardían de vacío|6|artificial|defensivo|constructo abandonado que vigila una estación|espacio|Campo de custodia|circuito antiguo|no
+Serafín gravitacional|8|espiritual|territorial|entidad alada de campos gravitacionales variables|espacio|Distorsión local|fragmento gravitacional|no
+Leviatán de anillos|9|animal|dócil|organismo colosal que migra por anillos planetarios|espacio|Marea de polvo|membrana de anillo|no
+Devorador de estrellas|10|aberrante|depredador|entidad capital que absorbe energía en regiones fronterizas|espacio|Absorción estelar|núcleo estelar|no
+# artificial y anomalías
+Autómata de jardín|0|artificial|dócil|pequeño robot que mantiene cultivos y jardines|urbano|Cuidado de plantas|módulo de riego|no
+Gólem de arcilla|1|artificial|dócil|constructo de barro animado para transportar objetos|urbano|Carga auxiliar|núcleo de arcilla|no
+Sabueso mecánico|3|artificial|defensivo|cuadrúpedo construido para búsqueda y vigilancia|urbano|Rastreo de señal|sensor canino|condicionada
+Centinela de ruinas|4|artificial|territorial|robot antiguo con protocolos de custodia|ruinas|Bloqueo de paso|placa de centinela|no
+Esfera de reconocimiento|2|artificial|curioso|dron flotante equipado para cartografía|ruinas|Barrido de sensores|sensor esférico|no
+Gólem de cristal|5|artificial|defensivo|constructo ensamblado con cristales resonantes|ruinas|Barrera resonante|núcleo cristalino|no
+Quimera de laboratorio|6|híbrida|depredador|organismo artificial de extremidades adaptativas|ruinas|Cambio de postura|tejido adaptativo|no
+Espectro de memoria|5|espiritual|curioso|entidad que reproduce ecos de acontecimientos antiguos|ruinas|Eco ilusorio|residuo de memoria|no
+Custodio del umbral|8|artificial|territorial|máquina de defensa que protege un acceso abandonado|ruinas|Cierre del umbral|procesador de custodia|no
+Arca viviente|10|artificial|defensivo|estructura móvil de escala capital con sistemas autónomos|espacio|Reconfiguración estructural|núcleo de arca|no

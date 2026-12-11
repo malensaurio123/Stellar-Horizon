@@ -1,0 +1,5 @@
+OK: 26 profesiones y 260 disciplinas, edición aislada, referencias sin otorgamiento, requisitos, trabajo, conservación de datos y validación de registros.
+OK: datos anteriores, materiales y coste de ejemplo 140 X, lotes, requisitos, etapas, calidad, edición aislada y plantilla intacta fuera de Plano.
+OK · 26 profesiones, Cazador, taser, condición, probabilidad, tiradas básicas, cambio y eliminación de trabajo.
+OK: 23 paquetes; 479 documentos; {'JournalEntry': 86, 'Item': 262, 'Actor': 131} ; 376 rutas de imagen distintas existentes; manifest y estructura de HBS comprobados.
+No se ha probado el render ni la ejecución del sistema dentro de Foundry VTT.

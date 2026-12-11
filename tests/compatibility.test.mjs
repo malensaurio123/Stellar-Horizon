@@ -1,0 +1,22 @@
+// Simulación de la selección de API; no sustituye una ejecución de Foundry.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const manifest=JSON.parse(fs.readFileSync(new URL('../system.json',import.meta.url)));
+assert.deepEqual(manifest.compatibility,{minimum:'12',verified:'14'});
+assert.equal(manifest.type,'system');assert.equal(manifest.id,'horizonte-estelar');
+assert.equal(manifest.version,'0.1.37');
+assert.ok(fs.existsSync(new URL('../'+manifest.background.replace('systems/horizonte-estelar/',''),import.meta.url)));
+const actorTypes=Object.keys(manifest.documentTypes.Actor),itemTypes=Object.keys(manifest.documentTypes.Item);
+class DocumentSheetV2{};class ActorSheetV2 extends DocumentSheetV2{};class ItemSheetV2 extends DocumentSheetV2{};
+const calls=[];const registerSheet=(doc,scope,sheet,options)=>calls.push({doc,scope,sheet,options});
+class Actor{};class Item{};
+globalThis.CONFIG={Actor:{documentClass:Actor},Item:{documentClass:Item}};
+globalThis.DocumentSheetConfig={registerSheet};
+globalThis.foundry={applications:{api:{DocumentSheetV2,HandlebarsApplicationMixin:base=>class extends base{}}}};
+let {registerSheets}=await import('../scripts/sheets.mjs?generation=12');registerSheets(actorTypes,itemTypes);
+assert.equal(calls.length,2);assert.ok(calls[0].sheet.prototype instanceof DocumentSheetV2);assert.ok(calls[1].sheet.prototype instanceof DocumentSheetV2);assert.equal(calls[0].doc,Actor);assert.equal(calls[1].doc,Item);assert.deepEqual(calls[0].options.types,actorTypes);
+calls.length=0;delete globalThis.DocumentSheetConfig;
+foundry.applications.sheets={ActorSheetV2,ItemSheetV2};foundry.applications.apps={DocumentSheetConfig:{registerSheet}};
+({registerSheets}=await import('../scripts/sheets.mjs?generation=14'));registerSheets(actorTypes,itemTypes);
+assert.equal(calls.length,2);assert.ok(calls[0].sheet.prototype instanceof ActorSheetV2);assert.ok(calls[1].sheet.prototype instanceof ItemSheetV2);assert.deepEqual(calls[1].options.types,itemTypes);
+console.log('OK: manifiesto y selección de API de fichas con mocks de V12 y V13/V14. No es una prueba de Foundry real.');

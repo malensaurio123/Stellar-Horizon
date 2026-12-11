@@ -1,0 +1,177 @@
+[
+  {
+    "name": "manual",
+    "label": "Spanish Rulebook · 13 chapters",
+    "type": "JournalEntry",
+    "count": 13,
+    "secret": false
+  },
+  {
+    "name": "registros",
+    "label": "Galactic Cartography and Records",
+    "type": "JournalEntry",
+    "count": 45,
+    "secret": false
+  },
+  {
+    "name": "trabajos",
+    "label": "Jobs and Disciplines Guide",
+    "type": "JournalEntry",
+    "count": 27,
+    "secret": false
+  },
+  {
+    "name": "razas",
+    "label": "Playable Species · 40",
+    "type": "Item",
+    "count": 40,
+    "secret": false
+  },
+  {
+    "name": "profesiones",
+    "label": "Professions",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "trasfondos",
+    "label": "Backgrounds",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "aptitudes",
+    "label": "Aptitudes",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "tecnicas",
+    "label": "Techniques",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "materiales",
+    "label": "Materials",
+    "type": "Item",
+    "count": 32,
+    "secret": false
+  },
+  {
+    "name": "armas",
+    "label": "Weapons",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "armaduras",
+    "label": "Armor and Clothing",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "consumibles",
+    "label": "Consumables and Ammunition",
+    "type": "Item",
+    "count": 90,
+    "secret": false
+  },
+  {
+    "name": "equipo",
+    "label": "Equipment and Tools",
+    "type": "Item",
+    "count": 60,
+    "secret": false
+  },
+  {
+    "name": "contenedores",
+    "label": "Containers",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "componentes",
+    "label": "Components and Upgrades",
+    "type": "Item",
+    "count": 60,
+    "secret": false
+  },
+  {
+    "name": "recetas",
+    "label": "Blueprints",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "bestiario",
+    "label": "Bestiary · 100 species",
+    "type": "Actor",
+    "count": 100,
+    "secret": false
+  },
+  {
+    "name": "vehiculos",
+    "label": "Vehicles and Starships",
+    "type": "Actor",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "robots",
+    "label": "Robots and AI Assistants",
+    "type": "Actor",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "ejemplos",
+    "label": "Characters and Contacts",
+    "type": "Actor",
+    "count": 3,
+    "secret": false
+  },
+  {
+    "name": "planetas",
+    "label": "Planets · 40 worlds",
+    "type": "Actor",
+    "count": 40,
+    "secret": false
+  },
+  {
+    "name": "secretos",
+    "label": "Bestiary · GM Information",
+    "type": "JournalEntry",
+    "count": 1,
+    "secret": true
+  },
+  {
+    "name": "libros",
+    "label": "Books and Manuals",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "objetos",
+    "label": "Generic Items",
+    "type": "Item",
+    "count": 30,
+    "secret": false
+  },
+  {
+    "name": "manual-en",
+    "label": "English Rulebook · 13 chapters",
+    "type": "JournalEntry",
+    "count": 13,
+    "secret": false
+  }
+]

@@ -1,0 +1,4614 @@
+{
+  "razas": [
+    {
+      "id": "23af3d1881c28165",
+      "old": "systems/horizonte-estelar/assets/retratos/humano-virtual-225f1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "087b966f44d0b6b3",
+      "old": "systems/horizonte-estelar/assets/retratos/elfo-32011.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7630ed7b2142f68b",
+      "old": "systems/horizonte-estelar/assets/retratos/enano-44a9e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8cad839d27edf19e",
+      "old": "systems/horizonte-estelar/assets/retratos/mediano-cd981.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9a79a983aa0a550c",
+      "old": "systems/horizonte-estelar/assets/retratos/gnomo-10999.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "205ed9f8ae1f8eb3",
+      "old": "systems/horizonte-estelar/assets/retratos/orco-727cd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5238837486d11ee7",
+      "old": "systems/horizonte-estelar/assets/retratos/gigante-jotnar-19650.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "20b1df39e037d817",
+      "old": "systems/horizonte-estelar/assets/retratos/draekari-5eec0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "66fe3c2d48ca6995",
+      "old": "systems/horizonte-estelar/assets/retratos/ssakari-reptiloide-6d96e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d04c4c537100018e",
+      "old": "systems/horizonte-estelar/assets/retratos/felari-b504b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fa8edafadaca8439",
+      "old": "systems/horizonte-estelar/assets/retratos/luphar-70cae.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4ae8cda347e72764",
+      "old": "systems/horizonte-estelar/assets/retratos/avarin-598ad.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "64ef0de44c0c8d15",
+      "old": "systems/horizonte-estelar/assets/retratos/nerathi-daa25.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6d911ae43d44468b",
+      "old": "systems/horizonte-estelar/assets/retratos/karkh-b27f0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f0fd9741a8517921",
+      "old": "systems/horizonte-estelar/assets/retratos/myrmion-03eeb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1384ea882420fae6",
+      "old": "systems/horizonte-estelar/assets/retratos/thalox-0c738.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4a97b21230ec9cd0",
+      "old": "systems/horizonte-estelar/assets/retratos/solariano-32bff.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a6e2ff81769d9ff4",
+      "old": "systems/horizonte-estelar/assets/retratos/nocthyr-d2f26.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a9dae232fc098ca6",
+      "old": "systems/horizonte-estelar/assets/retratos/pyraxi-0437f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "74b2c5a57a900437",
+      "old": "systems/horizonte-estelar/assets/retratos/cryovari-759dd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "24e09180d665b645",
+      "old": "systems/horizonte-estelar/assets/retratos/fulgar-c905f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "438801b32530edf8",
+      "old": "systems/horizonte-estelar/assets/retratos/gravari-309b0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "67a3d1885a71ff1d",
+      "old": "systems/horizonte-estelar/assets/retratos/eolyth-7968d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ec874606698b8c75",
+      "old": "systems/horizonte-estelar/assets/retratos/luminari-92c93.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "07b46e0288201c17",
+      "old": "systems/horizonte-estelar/assets/retratos/noetari-cerebro-flotante-90438.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c81f0ef225a593ef",
+      "old": "systems/horizonte-estelar/assets/retratos/oculon-5e6c9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5fa3c92ad65f558c",
+      "old": "systems/horizonte-estelar/assets/retratos/sonari-d510c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "bc1c6a5a03c152e4",
+      "old": "systems/horizonte-estelar/assets/retratos/synthera-ba55c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8306d7de1e44bd44",
+      "old": "systems/horizonte-estelar/assets/retratos/mycelari-8b1b1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "409b5a33f07f7737",
+      "old": "systems/horizonte-estelar/assets/retratos/verdal-b4e43.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "193524ac8b74ca99",
+      "old": "systems/horizonte-estelar/assets/retratos/silicari-38600.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "411dbd45da8cbcd5",
+      "old": "systems/horizonte-estelar/assets/retratos/golemita-d4a36.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "599921be4f62306b",
+      "old": "systems/horizonte-estelar/assets/retratos/ferron-90c61.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "bd670370d4f6c519",
+      "old": "systems/horizonte-estelar/assets/retratos/amorfi-53d6e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6398a53145722e1c",
+      "old": "systems/horizonte-estelar/assets/retratos/quitron-74a18.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fe6711070aabc232",
+      "old": "systems/horizonte-estelar/assets/retratos/automata-nexari-4a2d7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "41d22cfdd7da2996",
+      "old": "systems/horizonte-estelar/assets/retratos/cybion-90efe.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b04a19f36444c44a",
+      "old": "systems/horizonte-estelar/assets/retratos/nanari-e70db.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8ca344836f151498",
+      "old": "systems/horizonte-estelar/assets/retratos/vespari-329f3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "13657f154d1e9629",
+      "old": "systems/horizonte-estelar/assets/retratos/astralita-fd186.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "profesiones": [
+    {
+      "id": "3cfb7e8859a06faa",
+      "old": "systems/horizonte-estelar/assets/retratos/guerrero-5d6d8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ad7135bc7ed24ffc",
+      "old": "systems/horizonte-estelar/assets/retratos/barbaro-b624e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "931322527021f990",
+      "old": "systems/horizonte-estelar/assets/retratos/caballero-daee2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "da1bda213e4e1a4b",
+      "old": "systems/horizonte-estelar/assets/retratos/monje-marcial-b804a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7a8cd2d52f0fb017",
+      "old": "systems/horizonte-estelar/assets/retratos/picaro-2b364.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ccf2298efcc5e973",
+      "old": "systems/horizonte-estelar/assets/retratos/explorador-d5120.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cc45fca3859b2ab8",
+      "old": "systems/horizonte-estelar/assets/retratos/cazador-b75a9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "47c4c112f0d5de02",
+      "old": "systems/horizonte-estelar/assets/retratos/bardo-8f720.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4f60303f75f87d7b",
+      "old": "systems/horizonte-estelar/assets/retratos/mago-444f3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1dbf7cb62e950eb5",
+      "old": "systems/horizonte-estelar/assets/retratos/hechicero-5e672.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f336e2923447efaf",
+      "old": "systems/horizonte-estelar/assets/retratos/sanador-35eed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "79ab6e07f9c8361d",
+      "old": "systems/horizonte-estelar/assets/retratos/alquimista-6be6e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "36accc363f971c4b",
+      "old": "systems/horizonte-estelar/assets/retratos/herrero-0b1d8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "317435db9d46c6b9",
+      "old": "systems/horizonte-estelar/assets/retratos/artifice-717be.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "55f13cfb1349a0ca",
+      "old": "systems/horizonte-estelar/assets/retratos/tecnomante-185f9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7db17f6c0c28b879",
+      "old": "systems/horizonte-estelar/assets/retratos/soldado-68fe5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "893b4e0eb888a0b4",
+      "old": "systems/horizonte-estelar/assets/retratos/operador-tactico-6d118.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "66cee7b0402e2f95",
+      "old": "systems/horizonte-estelar/assets/retratos/ingeniero-2b294.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2197ce4d00883466",
+      "old": "systems/horizonte-estelar/assets/retratos/medico-72c50.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c59331eaf91e562f",
+      "old": "systems/horizonte-estelar/assets/retratos/piloto-939bc.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b7387c4195c5136d",
+      "old": "systems/horizonte-estelar/assets/retratos/navegante-estelar-2ced8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d63eff0b68677d06",
+      "old": "systems/horizonte-estelar/assets/retratos/minero-f358e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "de205f18623216f4",
+      "old": "systems/horizonte-estelar/assets/retratos/comerciante-185b9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7612d3dd1787e27e",
+      "old": "systems/horizonte-estelar/assets/retratos/diplomatico-4b7d6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c910baba83673b2d",
+      "old": "systems/horizonte-estelar/assets/retratos/investigador-9ea25.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "91d049b7b0da0e2b",
+      "old": "systems/horizonte-estelar/assets/retratos/cocinero-67ca3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e4326534a36e03ba",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e4326534a36e03ba.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f8aeb0356dac3dec",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f8aeb0356dac3dec.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e57e71e66e9c5d75",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e57e71e66e9c5d75.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "096cad2c56e57ecf",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-096cad2c56e57ecf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "trasfondos": [
+    {
+      "id": "4241f0b2bb785341",
+      "old": "systems/horizonte-estelar/assets/retratos/inventor-a3506.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cb064b45f03e8c6c",
+      "old": "systems/horizonte-estelar/assets/retratos/erudito-a2f41.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d7218e39efe8cf75",
+      "old": "systems/horizonte-estelar/assets/retratos/noble-190d3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "223126ea8d464389",
+      "old": "systems/horizonte-estelar/assets/retratos/heredero-0e37a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0ae5dd9e41e5730a",
+      "old": "systems/horizonte-estelar/assets/retratos/huerfano-de-las-calles-00ee8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7f7ee2f4610d474f",
+      "old": "systems/horizonte-estelar/assets/retratos/colono-7ba15.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7cda80ec4c7f4587",
+      "old": "systems/horizonte-estelar/assets/retratos/veterano-900b6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6dc541a9877dcc72",
+      "old": "systems/horizonte-estelar/assets/retratos/peregrino-4b1f1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e5658d1bb1da48ab",
+      "old": "systems/horizonte-estelar/assets/retratos/artesano-de-familia-50c0c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "efc9e2f5d89e72c8",
+      "old": "systems/horizonte-estelar/assets/retratos/naufrago-1eab1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8681b7547bae7329",
+      "old": "systems/horizonte-estelar/assets/retratos/contrabandista-1d767.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f5bfcf552f770489",
+      "old": "systems/horizonte-estelar/assets/retratos/refugiado-0c4a2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "820288aa181e1141",
+      "old": "systems/horizonte-estelar/assets/retratos/explorador-de-ruinas-f6821.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "747256f0f00a22e5",
+      "old": "systems/horizonte-estelar/assets/retratos/habitante-de-estacion-ba50c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9767732ecabb3cc1",
+      "old": "systems/horizonte-estelar/assets/retratos/discipulo-9ca88.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "89dca070fa60976f",
+      "old": "systems/horizonte-estelar/assets/retratos/comerciante-itinerante-f7c2c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0216de37f8157c44",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0216de37f8157c44.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2695ad7dcc0b2c9c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2695ad7dcc0b2c9c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "39c6fd5d94e546fa",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-39c6fd5d94e546fa.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7aab0bf486f7cc4b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7aab0bf486f7cc4b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "74d906a02f623ba7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-74d906a02f623ba7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7532da451ba891cf",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7532da451ba891cf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4ee91f3c87b8e3d4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4ee91f3c87b8e3d4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fb9db4717fde0448",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fb9db4717fde0448.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "60e7c404633da287",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-60e7c404633da287.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "07bdc76a72f695b5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-07bdc76a72f695b5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fb2d2c47c0a5faea",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fb2d2c47c0a5faea.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d0e9fbc3044afbb9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d0e9fbc3044afbb9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a1343330e9a71d46",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a1343330e9a71d46.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e0a7af1de153fd32",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e0a7af1de153fd32.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "aptitudes": [
+    {
+      "id": "77f330a6ebf9e3d6",
+      "old": "systems/horizonte-estelar/assets/retratos/duelista-5b3ed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "915db16076900610",
+      "old": "systems/horizonte-estelar/assets/retratos/superviviente-agreste-7ddbe.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d2547b04aeb0558a",
+      "old": "systems/horizonte-estelar/assets/retratos/escolta-juramentado-d579d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c6b5b5df28777836",
+      "old": "systems/horizonte-estelar/assets/retratos/combate-desarmado-7682b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "32cc9115bd33826b",
+      "old": "systems/horizonte-estelar/assets/retratos/cerrajero-sigiloso-bde71.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "68afc35b836ae3fb",
+      "old": "systems/horizonte-estelar/assets/retratos/rastreador-37441.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6dca8950484405a2",
+      "old": "systems/horizonte-estelar/assets/retratos/asesino-de-lobos-b9d02.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1c5d5fa1f7a19480",
+      "old": "systems/horizonte-estelar/assets/retratos/interprete-musical-acbae.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ad11868e8d5deb58",
+      "old": "systems/horizonte-estelar/assets/retratos/control-elemental-estudio-96de1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5a561a8529ebd637",
+      "old": "systems/horizonte-estelar/assets/retratos/improvisacion-arcana-6d98b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5abdb6e1d73451db",
+      "old": "systems/horizonte-estelar/assets/retratos/primeros-auxilios-944da.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3e89895d910c2b32",
+      "old": "systems/horizonte-estelar/assets/retratos/destilacion-1f686.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "861ebf54d4bb8de3",
+      "old": "systems/horizonte-estelar/assets/retratos/forja-de-armas-03a32.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d3a377c1ec8f368c",
+      "old": "systems/horizonte-estelar/assets/retratos/ensamblaje-fino-3aaa1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5b4ca54a372fc10a",
+      "old": "systems/horizonte-estelar/assets/retratos/circuitos-arcanos-f4a51.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "15e87370094dac6d",
+      "old": "systems/horizonte-estelar/assets/retratos/tiro-disciplinado-70e92.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cabeb69fd0c0a9d2",
+      "old": "systems/horizonte-estelar/assets/retratos/coordinacion-tactica-02aa8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "dee2e50851933b60",
+      "old": "systems/horizonte-estelar/assets/retratos/ingenieria-de-sistemas-ed675.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7d4e52ce8659d7dd",
+      "old": "systems/horizonte-estelar/assets/retratos/cirugia-de-precision-0e490.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f4649e52f7cc07c8",
+      "old": "systems/horizonte-estelar/assets/retratos/pilotaje-de-emergencia-fb269.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5a1377ff912a1917",
+      "old": "systems/horizonte-estelar/assets/retratos/cartografia-estelar-b15ed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "da8bdf3d58e2ec8c",
+      "old": "systems/horizonte-estelar/assets/retratos/prospeccion-abee6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6505820d88ae6584",
+      "old": "systems/horizonte-estelar/assets/retratos/tasacion-comercial-9f8a0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4198318779cd7c0a",
+      "old": "systems/horizonte-estelar/assets/retratos/etiqueta-intercultural-23698.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6f4636db9812ad24",
+      "old": "systems/horizonte-estelar/assets/retratos/analisis-documental-c4e22.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "568de6fecc7ea711",
+      "old": "systems/horizonte-estelar/assets/retratos/cocina-de-expedicion-9e295.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b3b72914bec9df7d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b3b72914bec9df7d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1992c96647fa4a4c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1992c96647fa4a4c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "777d4dafde58b6ce",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-777d4dafde58b6ce.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ebcfbffcf614e048",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ebcfbffcf614e048.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "tecnicas": [
+    {
+      "id": "20f548afa52e66a7",
+      "old": "systems/horizonte-estelar/assets/retratos/proyeccion-de-fuerza-db22c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "68339cba8b7f296d",
+      "old": "systems/horizonte-estelar/assets/retratos/barrera-de-mana-bdc76.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e1bf6e290ecdfcaa",
+      "old": "systems/horizonte-estelar/assets/retratos/impulso-corporal-42a34.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0b7d9d730443458f",
+      "old": "systems/horizonte-estelar/assets/retratos/golpe-de-ki-8fcd4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2aa9f406d8f99a26",
+      "old": "systems/horizonte-estelar/assets/retratos/anticipacion-d0f42.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5e176ec1902ca9e3",
+      "old": "systems/horizonte-estelar/assets/retratos/lectura-de-anomalias-a3e81.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e4092f5f457be176",
+      "old": "systems/horizonte-estelar/assets/retratos/flecha-consagrada-2f045.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ed6cf5ab86a865ba",
+      "old": "systems/horizonte-estelar/assets/retratos/onda-sonica-5ba81.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "403ec5e79d3a005d",
+      "old": "systems/horizonte-estelar/assets/retratos/restauracion-vital-7c3b6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "016a266355f25370",
+      "old": "systems/horizonte-estelar/assets/retratos/bomba-acida-10cb0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "75d4c494d7a74ece",
+      "old": "systems/horizonte-estelar/assets/retratos/intercepcion-vehicular-3d8b2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "dce0bca8976b8f2d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-dce0bca8976b8f2d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cc29c37a6ccf3177",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-cc29c37a6ccf3177.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7aba7ca0bead5c56",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7aba7ca0bead5c56.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "45235f26e6e0d05b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-45235f26e6e0d05b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ceb3b253016b1fc6",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ceb3b253016b1fc6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "71662a53ba775cdd",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-71662a53ba775cdd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "644577e296df0a5d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-644577e296df0a5d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4c30b8e518aa0a60",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4c30b8e518aa0a60.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c9d0ae1fff8c6e48",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c9d0ae1fff8c6e48.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f4a8acab4b6f4a4a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f4a8acab4b6f4a4a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "00030f0b1d0e9827",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-00030f0b1d0e9827.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "54ebc67e3df928cd",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-54ebc67e3df928cd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b452572e955f60c5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b452572e955f60c5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7a5691af701ee77d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7a5691af701ee77d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "73a203c302723d35",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-73a203c302723d35.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7153b8f4e8c13979",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7153b8f4e8c13979.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6ac01365bf09c717",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6ac01365bf09c717.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f17123981f39c217",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f17123981f39c217.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ec6ee53bec4debb5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ec6ee53bec4debb5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "materiales": [
+    {
+      "id": "6b37bc6ffad17435",
+      "old": "systems/horizonte-estelar/assets/retratos/hierro-62500.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0e6d48651be0f731",
+      "old": "systems/horizonte-estelar/assets/retratos/cobre-037fe.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6dbae798a060f9b6",
+      "old": "systems/horizonte-estelar/assets/retratos/acero-templado-e2fcb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "58ad39828bc2ecba",
+      "old": "systems/horizonte-estelar/assets/retratos/aleacion-de-titanio-24709.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6d60ad2b34d30e86",
+      "old": "systems/horizonte-estelar/assets/retratos/aleacion-gravitonica-36044.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e28fa95f35b4f2d8",
+      "old": "systems/horizonte-estelar/assets/retratos/piedra-basaltica-9c718.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a604401e3d232f69",
+      "old": "systems/horizonte-estelar/assets/retratos/cuarzo-8a237.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e697d4f6a3a00df6",
+      "old": "systems/horizonte-estelar/assets/retratos/crysalita-437f9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c7c7160a8ad1ab6f",
+      "old": "systems/horizonte-estelar/assets/retratos/prismalita-9e5c5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c8a2b0f0b1995f1a",
+      "old": "systems/horizonte-estelar/assets/retratos/cristal-de-vacio-dbdd3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4fbf014fbf654be2",
+      "old": "systems/horizonte-estelar/assets/retratos/algodon-e37ce.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5f82d5cc9199fcb3",
+      "old": "systems/horizonte-estelar/assets/retratos/lana-aislante-77345.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "122dedb76a9da7a2",
+      "old": "systems/horizonte-estelar/assets/retratos/fibra-de-karkh-7b637.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9c7eb2d3bfe37353",
+      "old": "systems/horizonte-estelar/assets/retratos/seda-astral-d778e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9cf96177dc7ef9d3",
+      "old": "systems/horizonte-estelar/assets/retratos/cuero-animal-be6cf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d32ac638711a1357",
+      "old": "systems/horizonte-estelar/assets/retratos/madera-de-veta-densa-42d6e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b5544e71215de392",
+      "old": "systems/horizonte-estelar/assets/retratos/hierba-de-recuperacion-e4a7e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2b4f97216937c949",
+      "old": "systems/horizonte-estelar/assets/retratos/gel-simbiotico-3dc91.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "98a67d1cd6a7f89b",
+      "old": "systems/horizonte-estelar/assets/retratos/agua-purificada-8c81c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "77b66aafa837a6fb",
+      "old": "systems/horizonte-estelar/assets/retratos/resina-de-sellado-04f84.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fe1b346e682dbe5a",
+      "old": "systems/horizonte-estelar/assets/retratos/reactivo-de-corrosion-ficticio-d2e0a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f315c36f4eb975c8",
+      "old": "systems/horizonte-estelar/assets/retratos/fluido-disipador-f5b42.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c9aa7cf459b55b3b",
+      "old": "systems/horizonte-estelar/assets/retratos/gas-inerte-industrial-d76c4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6fd2caf6199508b3",
+      "old": "systems/horizonte-estelar/assets/retratos/gas-de-flotacion-vespari-67bd4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e57ec0a4ccf60171",
+      "old": "systems/horizonte-estelar/assets/retratos/vapor-eterico-d9b20.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c84c954863cc77c3",
+      "old": "systems/horizonte-estelar/assets/retratos/celda-energetica-basica-37608.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "595e19d33f1d45d5",
+      "old": "systems/horizonte-estelar/assets/retratos/malla-cinetica-31f5f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ff2f1478429898a6",
+      "old": "systems/horizonte-estelar/assets/retratos/microcircuito-de-precision-9d6c2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4a48294201df6d4c",
+      "old": "systems/horizonte-estelar/assets/retratos/nucleo-de-estrella-condensada-eb2d5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d23c3aca09c63c27",
+      "old": "systems/horizonte-estelar/assets/retratos/fragmento-de-reliquia-consagrada-d90d2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "45f9b17336394cf5",
+      "old": "systems/horizonte-estelar/assets/retratos/polvo-de-resonancia-psy-654c6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c6675c8291ecbe31",
+      "old": "systems/horizonte-estelar/assets/retratos/nucleo-de-eter-estable-f8f53.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "armas": [
+    {
+      "id": "b18c98d4091bc082",
+      "old": "systems/horizonte-estelar/assets/retratos/daga-de-hierro-ea2d7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2cb4877aacc836ae",
+      "old": "systems/horizonte-estelar/assets/retratos/espada-de-acero-templado-998fc.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "318bb77e1f800bb5",
+      "old": "systems/horizonte-estelar/assets/retratos/espadon-de-hierro-09313.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fcc86e01df7f41f0",
+      "old": "systems/horizonte-estelar/assets/retratos/hacha-de-guerra-ece0d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "142e5fe77bf342a5",
+      "old": "systems/horizonte-estelar/assets/retratos/martillo-de-combate-3e6b1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3f0d334e0c1046cc",
+      "old": "systems/horizonte-estelar/assets/retratos/lanza-de-fresno-9737e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a11b1b644339ec80",
+      "old": "systems/horizonte-estelar/assets/retratos/baston-de-viaje-1506e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2c7d69cea7550d38",
+      "old": "systems/horizonte-estelar/assets/retratos/arco-corto-12dbc.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "59e4097bd11f76ca",
+      "old": "systems/horizonte-estelar/assets/retratos/arco-compuesto-409e6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a408428925479fb3",
+      "old": "systems/horizonte-estelar/assets/retratos/ballesta-ligera-efa64.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "67f04e1990e425b6",
+      "old": "systems/horizonte-estelar/assets/retratos/pistola-convencional-c890b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e3c8f280d8fe72ad",
+      "old": "systems/horizonte-estelar/assets/retratos/carabina-de-exploracion-0045a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f12432c540f0ff79",
+      "old": "systems/horizonte-estelar/assets/retratos/pistola-de-luz-pulsada-6b9ae.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "81b636c7797f7062",
+      "old": "systems/horizonte-estelar/assets/retratos/rifle-de-fotones-b0260.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e8604c06c03381e3",
+      "old": "systems/horizonte-estelar/assets/retratos/baston-de-crysalita-5efd2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9e97c90197a70fd9",
+      "old": "systems/horizonte-estelar/assets/retratos/hoja-de-fase-0a750.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "14081871f0a83999",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-14081871f0a83999.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "54dfdf2b1da13841",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-54dfdf2b1da13841.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "13b4686811a8667b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-13b4686811a8667b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "569cdbb08caa25b9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-569cdbb08caa25b9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "54c11c1103fc2909",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-54c11c1103fc2909.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3758e10a037d3be8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3758e10a037d3be8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c9b38a6feea7c3c1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c9b38a6feea7c3c1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "98f876433eaa4929",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-98f876433eaa4929.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b8a36a4887db96d4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b8a36a4887db96d4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6b94977aa9929b36",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6b94977aa9929b36.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "60f3539e1dc34249",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-60f3539e1dc34249.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a239c81b5b0df2b3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a239c81b5b0df2b3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "67ef2a9f02d8f8c1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-67ef2a9f02d8f8c1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b2e366131feb732c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b2e366131feb732c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "armaduras": [
+    {
+      "id": "c963e1c14d66c17c",
+      "old": "systems/horizonte-estelar/assets/retratos/ropa-cotidiana-eb9f3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "353614cfd6152601",
+      "old": "systems/horizonte-estelar/assets/retratos/casco-de-cuero-35dac.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b280f1e0ecd5e8b4",
+      "old": "systems/horizonte-estelar/assets/retratos/casco-de-acero-b0f29.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3ee23a886c140d34",
+      "old": "systems/horizonte-estelar/assets/retratos/cuero-reforzado-b4200.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a8e9d1b41f77b975",
+      "old": "systems/horizonte-estelar/assets/retratos/cota-metalica-af7ae.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e1126cdd3ab8b4db",
+      "old": "systems/horizonte-estelar/assets/retratos/tunica-de-fibra-tecnica-3eda0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "eadcc142179fdc5f",
+      "old": "systems/horizonte-estelar/assets/retratos/placa-compuesta-aa6f2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "21e48d0ea5a9fb52",
+      "old": "systems/horizonte-estelar/assets/retratos/brazal-de-acero-c02c8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e36c28e60ba065f3",
+      "old": "systems/horizonte-estelar/assets/retratos/greba-compuesta-cb45b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ef9f40cdded2dc2b",
+      "old": "systems/horizonte-estelar/assets/retratos/botas-de-expedicion-de750.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cd6448c858bfa6fa",
+      "old": "systems/horizonte-estelar/assets/retratos/traje-ambiental-sellado-1069f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "62646cd3497b04ab",
+      "old": "systems/horizonte-estelar/assets/retratos/abrigo-polar-09533.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "92a4feb0119de471",
+      "old": "systems/horizonte-estelar/assets/retratos/escudo-de-madera-be394.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a348aadf2e21acea",
+      "old": "systems/horizonte-estelar/assets/retratos/escudo-compuesto-9ad38.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c3e5343bb8ca365c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c3e5343bb8ca365c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f53d7aeb47efa31f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f53d7aeb47efa31f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1e0e9867990944ac",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1e0e9867990944ac.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fa44079b91b92c07",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fa44079b91b92c07.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "77bd590d832838cb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-77bd590d832838cb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1a1110471ed60e07",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1a1110471ed60e07.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a6be5506e337e1fa",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a6be5506e337e1fa.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1bee41d89a2b1927",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1bee41d89a2b1927.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ac7850e935d2382c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ac7850e935d2382c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "105e2cd362fa6a00",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-105e2cd362fa6a00.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9d42e1c06a21ce43",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9d42e1c06a21ce43.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "45e813bb0e656e8e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-45e813bb0e656e8e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f9627e1b86409888",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f9627e1b86409888.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "46abec7cc7ad0fc9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-46abec7cc7ad0fc9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d88fde9275e7adb6",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d88fde9275e7adb6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f23ac982bbdc4d6e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f23ac982bbdc4d6e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "consumibles": [
+    {
+      "id": "59b8dc3c6d5cb2ba",
+      "old": "systems/horizonte-estelar/assets/retratos/vendaje-limpio-42ffb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cae15cee5963ef82",
+      "old": "systems/horizonte-estelar/assets/retratos/pocion-de-recuperacion-f6ff0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2b5e54ce1359df3c",
+      "old": "systems/horizonte-estelar/assets/retratos/gel-de-recuperacion-19809.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fc88eb5ecd39bbf2",
+      "old": "systems/horizonte-estelar/assets/retratos/antidoto-basico-1844d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "04f3f7c675e0924f",
+      "old": "systems/horizonte-estelar/assets/retratos/bomba-acida-convencional-9aa27.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fef2a49c6e2d5729",
+      "old": "systems/horizonte-estelar/assets/retratos/bomba-de-corrosion-avanzada-9d3a6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "195ca7b94f578b6d",
+      "old": "systems/horizonte-estelar/assets/retratos/racion-de-viaje-c0412.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0f4922f98dda4594",
+      "old": "systems/horizonte-estelar/assets/retratos/agua-potable-c81d1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "aa71905d1a0b995a",
+      "old": "systems/horizonte-estelar/assets/retratos/filtro-respiratorio-a15e1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "09c7dd812c7f6792",
+      "old": "systems/horizonte-estelar/assets/retratos/celda-de-soporte-vital-d9b95.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7bbc30c62b63af7f",
+      "old": "systems/horizonte-estelar/assets/retratos/flecha-de-hierro-0a27c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "090c8487f5989fa1",
+      "old": "systems/horizonte-estelar/assets/retratos/virote-de-ballesta-bd50e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0dfa4453e2c07f30",
+      "old": "systems/horizonte-estelar/assets/retratos/municion-convencional-36df4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b898da5011028b82",
+      "old": "systems/horizonte-estelar/assets/retratos/celda-de-luz-pulsada-4408b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f4f93b9e745a4642",
+      "old": "systems/horizonte-estelar/assets/retratos/cartucho-cinetico-mk-i-035fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a707a889394b5bd3",
+      "old": "systems/horizonte-estelar/assets/retratos/cartucho-cinetico-mk-ii-bbd9f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "07235d7bbeafc636",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-07235d7bbeafc636.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "300950fb2814065f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-300950fb2814065f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "71865d43ec217dac",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-71865d43ec217dac.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3a9cf7a835080960",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3a9cf7a835080960.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fb451c059b0e23d7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fb451c059b0e23d7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "68b01614ef1a4b52",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-68b01614ef1a4b52.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1cbc3e5fab7141a9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1cbc3e5fab7141a9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "249beb24726369fb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-249beb24726369fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "30121ba651218b2b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-30121ba651218b2b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "babbe43847a881af",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-babbe43847a881af.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d4fce643eceee07b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d4fce643eceee07b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2a7fa90f2adc09df",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2a7fa90f2adc09df.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ae7a8af7766503c1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ae7a8af7766503c1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f4ea0d67999d55c3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f4ea0d67999d55c3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f0c75919dc7115a9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f0c75919dc7115a9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "51c6233540cb9710",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-51c6233540cb9710.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d634c5426102667e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d634c5426102667e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3f2915a21e305d55",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3f2915a21e305d55.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a8ec687329ebc823",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a8ec687329ebc823.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "20ab79086577392b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-20ab79086577392b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d9fb2a52e6d95d4e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d9fb2a52e6d95d4e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2496923d3e95e245",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2496923d3e95e245.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "514eae82fb13aca4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-514eae82fb13aca4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "66933cdb04dc43c8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-66933cdb04dc43c8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "98115127a3bb21a2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-98115127a3bb21a2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b784536ed073614d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b784536ed073614d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a162cfbad6aca1d1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a162cfbad6aca1d1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cba5466f921286f4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-cba5466f921286f4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ee432ceebfdd057e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ee432ceebfdd057e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "57251da4bc3fdaf4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-57251da4bc3fdaf4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7763c2e56926226b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7763c2e56926226b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5db13b068b8ea65d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5db13b068b8ea65d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9559a57ee3e09d4e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9559a57ee3e09d4e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c8d50f78041c345a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c8d50f78041c345a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "76e764fd0653e55e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-76e764fd0653e55e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b6b69b4975afda18",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b6b69b4975afda18.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "933ccd9290a318fd",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-933ccd9290a318fd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "29a70b16e0769f8a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-29a70b16e0769f8a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d5daa735a4286f3f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d5daa735a4286f3f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3be22d0ce5400b87",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3be22d0ce5400b87.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4652899eb4c7681b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4652899eb4c7681b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e73c793da9b952b7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e73c793da9b952b7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1125fbe379e7d8d2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1125fbe379e7d8d2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "282461a226ad1adb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-282461a226ad1adb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ff670b55e5b3a8ac",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ff670b55e5b3a8ac.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "685094c05058c435",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-685094c05058c435.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d84eea0d1cf02bd3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d84eea0d1cf02bd3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "eb9f84dc38deb1ec",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-eb9f84dc38deb1ec.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2cad26b2e4840724",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2cad26b2e4840724.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8129f30351198084",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8129f30351198084.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "569417db1a8c16ab",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-569417db1a8c16ab.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "96bbda727f4bf779",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-96bbda727f4bf779.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9dec74324bd29fbd",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9dec74324bd29fbd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cd4d05b1b086891b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-cd4d05b1b086891b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5ec9c6e721dc1994",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5ec9c6e721dc1994.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4a583230e9a0e853",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4a583230e9a0e853.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "01dc0db855eb49f8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-01dc0db855eb49f8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "233effb342da7841",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-233effb342da7841.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d7de1da56ead609e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d7de1da56ead609e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6bf5bb453d975ef0",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6bf5bb453d975ef0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "571bf6f814799d30",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-571bf6f814799d30.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "44cc54c09d335348",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-44cc54c09d335348.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e10a595065570008",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e10a595065570008.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9c70e07997e1e251",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9c70e07997e1e251.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a8d45fd3fadb96e9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a8d45fd3fadb96e9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8f17fbab4c98f010",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8f17fbab4c98f010.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3e718cb48b1ca488",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3e718cb48b1ca488.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "25206543ff57e3f3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-25206543ff57e3f3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fe58ce3b467a0679",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fe58ce3b467a0679.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0285997524d17761",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0285997524d17761.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "40bcf8ece4c4dc6a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-40bcf8ece4c4dc6a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7c89c9196081a60d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7c89c9196081a60d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d1ffd764526ac41e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d1ffd764526ac41e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c3ad9e9f0a14900d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c3ad9e9f0a14900d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "equipo": [
+    {
+      "id": "e47738e714537ba3",
+      "old": "systems/horizonte-estelar/assets/retratos/brazalete-cinetico-mk-i-05b67.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d2d0c184a706dccd",
+      "old": "systems/horizonte-estelar/assets/retratos/respirador-de-expedicion-8f974.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "328d1bfbfee75e93",
+      "old": "systems/horizonte-estelar/assets/retratos/linterna-de-campo-4ced8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "dd7cc20848b090a7",
+      "old": "systems/horizonte-estelar/assets/retratos/cuerda-de-exploracion-e14c9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e53b06376b0078d4",
+      "old": "systems/horizonte-estelar/assets/retratos/kit-de-primeros-auxilios-81ba0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c3a673af06274e38",
+      "old": "systems/horizonte-estelar/assets/retratos/pico-minero-5cdaf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "44d61cd4d1388110",
+      "old": "systems/horizonte-estelar/assets/retratos/extractor-laser-4b147.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1d9fc61ba4f26193",
+      "old": "systems/horizonte-estelar/assets/retratos/kit-de-herreria-d8289.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5c321fb87c52037a",
+      "old": "systems/horizonte-estelar/assets/retratos/instrumental-de-artifice-a3eea.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4560fb528e400b6c",
+      "old": "systems/horizonte-estelar/assets/retratos/kit-de-alquimia-fb669.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5f9a7c276c63acd0",
+      "old": "systems/horizonte-estelar/assets/retratos/herramientas-de-mecanico-f428a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8c5a9df03d572527",
+      "old": "systems/horizonte-estelar/assets/retratos/escaner-ambiental-profesional-c5aa3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "548b891fd72d9928",
+      "old": "systems/horizonte-estelar/assets/retratos/baliza-de-rescate-77491.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d4bc9dba03b0cdce",
+      "old": "systems/horizonte-estelar/assets/retratos/arnes-de-montura-8d6a1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d800ec7f4aab8823",
+      "old": "systems/horizonte-estelar/assets/retratos/tienda-de-campana-eaf45.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "60ea55db197d10db",
+      "old": "systems/horizonte-estelar/assets/retratos/instrumento-musical-de-viaje-ab901.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ab7a25e51051253f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ab7a25e51051253f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5534a05f688efe91",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5534a05f688efe91.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "211e78be4966335d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-211e78be4966335d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "48b7d72600212aed",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-48b7d72600212aed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "699618d6871db60f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-699618d6871db60f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "38d521de6fc25027",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-38d521de6fc25027.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c5a94fc1cff8d4a7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c5a94fc1cff8d4a7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4326cc2828e7bae2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4326cc2828e7bae2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3c524cbee0dbeb57",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3c524cbee0dbeb57.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "72b2bcb68c65731c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-72b2bcb68c65731c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3eed38176ea3fe9d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3eed38176ea3fe9d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "34842205b97850ed",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-34842205b97850ed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9f4335691b987bb2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9f4335691b987bb2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0337ffd38def57fe",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0337ffd38def57fe.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cefc476d2c95c686",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-cefc476d2c95c686.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c11fcc5d93620833",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c11fcc5d93620833.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "68afb23843844d00",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-68afb23843844d00.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "62d61f3ce96df2b0",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-62d61f3ce96df2b0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7f29b543130006a4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7f29b543130006a4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "23a9491b4b3df0ab",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-23a9491b4b3df0ab.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f459fc1ac4d8ab1f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f459fc1ac4d8ab1f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "06e0861269d08a77",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-06e0861269d08a77.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c14536aadf289fdc",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c14536aadf289fdc.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b246614cdbc21265",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b246614cdbc21265.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8fcdacac7c08a519",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8fcdacac7c08a519.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2deb0b18d0164aff",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2deb0b18d0164aff.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "92b0f1d475ea52d6",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-92b0f1d475ea52d6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ccfc890cff2a4607",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ccfc890cff2a4607.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "57a107d0e0fcdd42",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-57a107d0e0fcdd42.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "acfb653cb1262ba1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-acfb653cb1262ba1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "74e9922916269f25",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-74e9922916269f25.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "67c159acde51265c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-67c159acde51265c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b107b8626aa8b180",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b107b8626aa8b180.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b84160f376bc7540",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b84160f376bc7540.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "bdc71b249cd103bb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-bdc71b249cd103bb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "87933072538838ae",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-87933072538838ae.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "37759f67d1c0daee",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-37759f67d1c0daee.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f3b609ea5863ebfa",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f3b609ea5863ebfa.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "89a9a1a32d567a34",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-89a9a1a32d567a34.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4aeed23fb6ee3a88",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4aeed23fb6ee3a88.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8f674ee496fc1f18",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8f674ee496fc1f18.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7c34b44817f33980",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7c34b44817f33980.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c7cdd5b4720f9848",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c7cdd5b4720f9848.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "contenedores": [
+    {
+      "id": "c737ee0e10c67fed",
+      "old": "systems/horizonte-estelar/assets/retratos/bolso-de-cintura-1d61b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ccbdb07ac66dc791",
+      "old": "systems/horizonte-estelar/assets/retratos/morral-960bb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9a36267f7c05d5ce",
+      "old": "systems/horizonte-estelar/assets/retratos/mochila-pequena-ec465.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "56a173373ad569a9",
+      "old": "systems/horizonte-estelar/assets/retratos/mochila-de-exploracion-ad615.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e4c19f920f988d86",
+      "old": "systems/horizonte-estelar/assets/retratos/mochila-de-carga-82bb1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "14c447e8b26a019f",
+      "old": "systems/horizonte-estelar/assets/retratos/estuche-de-pociones-1fe12.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d267ff77f52d6621",
+      "old": "systems/horizonte-estelar/assets/retratos/caja-reforzada-21202.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2c8eb7af097f61c1",
+      "old": "systems/horizonte-estelar/assets/retratos/cofre-98a4f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7dd020cb9b847663",
+      "old": "systems/horizonte-estelar/assets/retratos/funda-de-arma-44fa5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9b5b3bb597b9762f",
+      "old": "systems/horizonte-estelar/assets/retratos/contenedor-refrigerado-02a23.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1b50b551328eb77b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1b50b551328eb77b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "72bd965ed2597097",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-72bd965ed2597097.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "156002b8bb206824",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-156002b8bb206824.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "38409a092a29767d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-38409a092a29767d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5bb31c08080fe872",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5bb31c08080fe872.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4ab32260261943e6",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4ab32260261943e6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "06dc2c376c452004",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-06dc2c376c452004.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "565d07d31e1e933c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-565d07d31e1e933c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "18e28aa45cd2ddcc",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-18e28aa45cd2ddcc.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fb07a39336110c36",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fb07a39336110c36.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0fc6f801d2e3bf48",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0fc6f801d2e3bf48.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5df12e8a745e0256",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5df12e8a745e0256.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5f9394232274a053",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5f9394232274a053.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d064d1522e25e831",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d064d1522e25e831.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "663ac1671ba6da38",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-663ac1671ba6da38.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "99e70db13d161fb1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-99e70db13d161fb1.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "be93a9df68de088c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-be93a9df68de088c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "740f0490c2e0d406",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-740f0490c2e0d406.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "501bfb27c6478580",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-501bfb27c6478580.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "833b740b4ebcf2f5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-833b740b4ebcf2f5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "componentes": [
+    {
+      "id": "f890379e83361fda",
+      "old": "systems/horizonte-estelar/assets/retratos/anillo-de-flotacion-ligero-fb615.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b6ec02857f18c1a1",
+      "old": "systems/horizonte-estelar/assets/retratos/propulsor-orbital-basico-26f98.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "88a58bc13ae8701a",
+      "old": "systems/horizonte-estelar/assets/retratos/reactor-compacto-876cd.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "79aa9db6016e7d49",
+      "old": "systems/horizonte-estelar/assets/retratos/generador-de-escudos-ligero-a054f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e250bdc674f9fac5",
+      "old": "systems/horizonte-estelar/assets/retratos/sensor-de-navegacion-c351f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ab5af61fb3505a8d",
+      "old": "systems/horizonte-estelar/assets/retratos/soporte-vital-compacto-6a63a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b40a0e140c324038",
+      "old": "systems/horizonte-estelar/assets/retratos/rueda-de-carreta-77ded.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d2061111c888b381",
+      "old": "systems/horizonte-estelar/assets/retratos/optica-de-precision-7acf9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a93e7e340be91332",
+      "old": "systems/horizonte-estelar/assets/retratos/forro-termico-d4c40.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "41a31327a3e5e7e9",
+      "old": "systems/horizonte-estelar/assets/retratos/modulo-nexo-cinetico-521b6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "abbff00f3dc0222e",
+      "old": "systems/horizonte-estelar/assets/retratos/modulo-de-ia-orion-e1067.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "076f28c484481436",
+      "old": "systems/horizonte-estelar/assets/retratos/placa-de-blindaje-ligera-1676c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "dba6ac92afa1265a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-dba6ac92afa1265a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ee2ca2001f0765d3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ee2ca2001f0765d3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b805a2db303c2df0",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b805a2db303c2df0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "02c7bb1181c9111a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-02c7bb1181c9111a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9c5e5148b8cb276d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9c5e5148b8cb276d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "50e80e3995e88d22",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-50e80e3995e88d22.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1539fc931e5c29a7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1539fc931e5c29a7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ff8ac6a5e5307f55",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ff8ac6a5e5307f55.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f0e037d874d95fe2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f0e037d874d95fe2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5501cbfaca5125a3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5501cbfaca5125a3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "05cadc7b0917dc41",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-05cadc7b0917dc41.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a32919d4981a3527",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a32919d4981a3527.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d6b46cb6f6094948",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d6b46cb6f6094948.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2f38347a5f817a37",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2f38347a5f817a37.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9ff746d2a4b71028",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9ff746d2a4b71028.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b9f93625db94d01b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b9f93625db94d01b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "60e26f441f627832",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-60e26f441f627832.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c36acf82253b342b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c36acf82253b342b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "642e04e787970d0e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-642e04e787970d0e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b556f1f21ce52020",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b556f1f21ce52020.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6f2dde3d10cfe67b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6f2dde3d10cfe67b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c773ba54a2b4f6f3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c773ba54a2b4f6f3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "578fc06486788f86",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-578fc06486788f86.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f9b224c077213e66",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f9b224c077213e66.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e46e11aa04e101fb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e46e11aa04e101fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b3bf18a3b03da431",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b3bf18a3b03da431.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e177b55b1500c4c2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e177b55b1500c4c2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2f3d6e78eb28c7e6",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2f3d6e78eb28c7e6.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6c690c07043f419b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6c690c07043f419b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2dcaccf172824d58",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2dcaccf172824d58.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9844e32733965f7f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9844e32733965f7f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "76e52092ea78a1fb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-76e52092ea78a1fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "99559c6784dc028d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-99559c6784dc028d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "524b7e98cd44b8ea",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-524b7e98cd44b8ea.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1641654153aed597",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1641654153aed597.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9f9d52e8554da4d8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9f9d52e8554da4d8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ab9b156bb7f24423",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ab9b156bb7f24423.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4774db4c58cdf72a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4774db4c58cdf72a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1c28a2995c3943fb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1c28a2995c3943fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8f8b291e9f760253",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8f8b291e9f760253.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "41a866a82703e595",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-41a866a82703e595.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0cd9c86d2131fe3d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0cd9c86d2131fe3d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "02ae4e9203a3a18a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-02ae4e9203a3a18a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fbecfafdb0c6dbd8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fbecfafdb0c6dbd8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e8dbc19981f48bb4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e8dbc19981f48bb4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4b291972f2c3d400",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4b291972f2c3d400.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ad8a4e3bd84ff969",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ad8a4e3bd84ff969.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "8ac3209e5966f8a5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8ac3209e5966f8a5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "recetas": [
+    {
+      "id": "1dcffc93fb611742",
+      "old": "systems/horizonte-estelar/assets/retratos/plano-de-antorcha-73999.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "78a969ca5343e48c",
+      "old": "systems/horizonte-estelar/assets/retratos/receta-de-vendaje-3c44c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2c2e5e081100a7ed",
+      "old": "systems/horizonte-estelar/assets/retratos/plano-de-espada-templada-031cf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e35d0ce7292f334f",
+      "old": "systems/horizonte-estelar/assets/retratos/receta-de-cartucho-cinetico-mk-i-8b7f2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fd4fe41b331d1b1a",
+      "old": "systems/horizonte-estelar/assets/retratos/plano-de-nexo-xr-7-48de8.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "630cd9e82b92cac5",
+      "old": "systems/horizonte-estelar/assets/retratos/plano-de-anillo-de-flotacion-c04aa.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "df84f0f9d5f23674",
+      "old": "systems/horizonte-estelar/assets/retratos/plano-de-nave-exploradora-e363d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3aac058b20444419",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3aac058b20444419.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "4821b6338f69959c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4821b6338f69959c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d4fa97a144265d27",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d4fa97a144265d27.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "414cd0ea7cbdf485",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-414cd0ea7cbdf485.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c65db836d1c4a465",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c65db836d1c4a465.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "42c49ead737b6110",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-42c49ead737b6110.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "09bcb5c35f0acd9e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-09bcb5c35f0acd9e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "44f4a3c60bf86a76",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-44f4a3c60bf86a76.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9de192f3a1b3e1da",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9de192f3a1b3e1da.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2616a21e93022647",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2616a21e93022647.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6c028fdb691e18b9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6c028fdb691e18b9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "84c1aa3e902567ba",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-84c1aa3e902567ba.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b2345f3905ad7b8e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b2345f3905ad7b8e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ce2d375d9cbdd665",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ce2d375d9cbdd665.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b73ec7b0cebe4cf9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b73ec7b0cebe4cf9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6af5c5252c4dd9ab",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6af5c5252c4dd9ab.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7146a3e90f13e057",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7146a3e90f13e057.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a981c24fd0a3cfed",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a981c24fd0a3cfed.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1c327326940e71d7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1c327326940e71d7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d8f461f174d05c6f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d8f461f174d05c6f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "41817549b35c8ecb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-41817549b35c8ecb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a18930618868eab4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a18930618868eab4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3bbaa46b3ce0d60b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3bbaa46b3ce0d60b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "bestiario": [
+    {
+      "id": "8ee4861cfabd3ead",
+      "old": "systems/horizonte-estelar/assets/retratos/ciervo-de-vidrio-1ae74.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/8ee4861cfabd3ead.webp",
+      "token": true
+    },
+    {
+      "id": "10a4f37ce6f0fb7f",
+      "old": "systems/horizonte-estelar/assets/retratos/lobo-gris-b4e0e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fa0a6f8ebb45347d",
+      "old": "systems/horizonte-estelar/assets/retratos/zorro-de-bruma-4e331.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "55998dd486e6a0db",
+      "old": "systems/horizonte-estelar/assets/retratos/oso-musgoso-17cfb.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "44ac261bb1ece333",
+      "old": "systems/horizonte-estelar/assets/retratos/jabali-de-raiz-d1d26.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "87685e70568ee4c4",
+      "old": "systems/horizonte-estelar/assets/retratos/lechuza-prismatica-a8b02.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "c954f719175877b4",
+      "old": "systems/horizonte-estelar/assets/retratos/ciervo-coraza-711b6.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/c954f719175877b4.webp",
+      "token": true
+    },
+    {
+      "id": "99897e4393f61c8f",
+      "old": "systems/horizonte-estelar/assets/retratos/ent-de-la-umbria-d3e3e.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/99897e4393f61c8f.webp",
+      "token": true
+    },
+    {
+      "id": "e136ef8e471873a8",
+      "old": "systems/horizonte-estelar/assets/retratos/arana-de-seda-lunar-68c89.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/e136ef8e471873a8.webp",
+      "token": true
+    },
+    {
+      "id": "8e6eb015aa182289",
+      "old": "systems/horizonte-estelar/assets/retratos/coloso-de-raices-06d68.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/8e6eb015aa182289.webp",
+      "token": true
+    },
+    {
+      "id": "744682355c1a69da",
+      "old": "systems/horizonte-estelar/assets/retratos/liebre-nival-08bbe.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "c31aa79b359ca4d9",
+      "old": "systems/horizonte-estelar/assets/retratos/foca-de-cristal-3586f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e3eb8507a34b1ac2",
+      "old": "systems/horizonte-estelar/assets/retratos/reno-auroral-25c74.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "7aec54d271fbce09",
+      "old": "systems/horizonte-estelar/assets/retratos/lobo-de-escarcha-f8552.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "1993605defbd6449",
+      "old": "systems/horizonte-estelar/assets/retratos/escarabajo-criolita-6de4e.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/1993605defbd6449.webp",
+      "token": true
+    },
+    {
+      "id": "c426f0b495c22183",
+      "old": "systems/horizonte-estelar/assets/retratos/mamut-de-ventisca-443a6.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e7a2d9ca57d583c3",
+      "old": "systems/horizonte-estelar/assets/retratos/serpiente-de-hielo-4e875.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "5c0950ca6e729bb7",
+      "old": "systems/horizonte-estelar/assets/retratos/golem-de-permafrost-19bf5.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "c4775822594e968a",
+      "old": "systems/horizonte-estelar/assets/retratos/leviatan-boreal-f9c36.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "edc20f243e151567",
+      "old": "systems/horizonte-estelar/assets/retratos/lagarto-de-arena-151b6.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "40bf61ec2b8bd66d",
+      "old": "systems/horizonte-estelar/assets/retratos/zancudo-solar-f7e7f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "f4e4cc8b8be98160",
+      "old": "systems/horizonte-estelar/assets/retratos/camelido-de-cuarzo-d015f.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/f4e4cc8b8be98160.webp",
+      "token": true
+    },
+    {
+      "id": "b0d0639c00cf38bb",
+      "old": "systems/horizonte-estelar/assets/retratos/escorpion-de-bronce-c3bb4.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/b0d0639c00cf38bb.webp",
+      "token": true
+    },
+    {
+      "id": "ca69fcf878bd4cea",
+      "old": "systems/horizonte-estelar/assets/retratos/gusano-de-silice-d51dc.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "17ebfd8cc77875b6",
+      "old": "systems/horizonte-estelar/assets/retratos/mantis-solar-92854.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "462aa6efbea5ed65",
+      "old": "systems/horizonte-estelar/assets/retratos/fenix-de-arena-5b74c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "6cc189e31efc153e",
+      "old": "systems/horizonte-estelar/assets/retratos/titan-de-dunas-09e52.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "13c4926d32fe6899",
+      "old": "systems/horizonte-estelar/assets/retratos/dromon-de-obsidiana-c04fb.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/13c4926d32fe6899.webp",
+      "token": true
+    },
+    {
+      "id": "eea00e6d1b352426",
+      "old": "systems/horizonte-estelar/assets/retratos/devorador-de-oasis-18096.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/eea00e6d1b352426.webp",
+      "token": true
+    },
+    {
+      "id": "230cd6fda6fb5941",
+      "old": "systems/horizonte-estelar/assets/retratos/mariposa-de-neon-51396.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "0bbb2fdb11a00ef2",
+      "old": "systems/horizonte-estelar/assets/retratos/mono-de-lianas-f7371.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2a116ed85c88508d",
+      "old": "systems/horizonte-estelar/assets/retratos/felino-esmeralda-5d918.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "925fa8733af6a6b6",
+      "old": "systems/horizonte-estelar/assets/retratos/rana-de-esporas-e73ab.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e3c6ca8b038311df",
+      "old": "systems/horizonte-estelar/assets/retratos/escarabajo-titan-e99b3.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/e3c6ca8b038311df.webp",
+      "token": true
+    },
+    {
+      "id": "896e954ce146df8a",
+      "old": "systems/horizonte-estelar/assets/retratos/serpiente-orquidea-f3d6a.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "0e24f60f4cab6e34",
+      "old": "systems/horizonte-estelar/assets/retratos/hidra-de-manglar-c1c8c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3df87eca614aed9e",
+      "old": "systems/horizonte-estelar/assets/retratos/orquidea-cazadora-25f46.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "420bb55c83e1cd12",
+      "old": "systems/horizonte-estelar/assets/retratos/reina-de-colmena-verde-b22a9.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "6cc7318f8b4414ef",
+      "old": "systems/horizonte-estelar/assets/retratos/corazon-de-la-selva-a688d.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/6cc7318f8b4414ef.webp",
+      "token": true
+    },
+    {
+      "id": "551abac330340d19",
+      "old": "systems/horizonte-estelar/assets/retratos/caracol-de-filtro-8459c.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/551abac330340d19.webp",
+      "token": true
+    },
+    {
+      "id": "dc53801a62665501",
+      "old": "systems/horizonte-estelar/assets/retratos/mosquito-ambar-8b2bc.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4ad1b47df70db01f",
+      "old": "systems/horizonte-estelar/assets/retratos/sapo-de-gas-110eb.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3893cf250a18b1dd",
+      "old": "systems/horizonte-estelar/assets/retratos/anguila-parasol-59492.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/3893cf250a18b1dd.webp",
+      "token": true
+    },
+    {
+      "id": "5f72de5b70ebdc35",
+      "old": "systems/horizonte-estelar/assets/retratos/caiman-ferruginoso-5cec0.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/5f72de5b70ebdc35.webp",
+      "token": true
+    },
+    {
+      "id": "2af8bc86816c0d32",
+      "old": "systems/horizonte-estelar/assets/retratos/hongo-caminante-bd35c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2da1874d757e91e4",
+      "old": "systems/horizonte-estelar/assets/retratos/sierpe-de-fango-16c7f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "806205a266e27032",
+      "old": "systems/horizonte-estelar/assets/retratos/mimico-de-turbera-a8f6a.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4d58a796cf95fff6",
+      "old": "systems/horizonte-estelar/assets/retratos/reina-micelial-32aa3.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "0cb38dec94e16e81",
+      "old": "systems/horizonte-estelar/assets/retratos/leviatan-de-nethyra-f3891.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "823edcb21d79a877",
+      "old": "systems/horizonte-estelar/assets/retratos/pez-linterna-d0d9b.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ded85a67aa83a18d",
+      "old": "systems/horizonte-estelar/assets/retratos/tortuga-de-arrecife-c3334.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "400429c0bf621be9",
+      "old": "systems/horizonte-estelar/assets/retratos/delfin-de-eco-f2416.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/400429c0bf621be9.webp",
+      "token": true
+    },
+    {
+      "id": "b5e80a3f4a2673de",
+      "old": "systems/horizonte-estelar/assets/retratos/medusa-prismal-47801.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fb0c5d2e10362364",
+      "old": "systems/horizonte-estelar/assets/retratos/tiburon-de-riel-a00d2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ce3fc1765c008900",
+      "old": "systems/horizonte-estelar/assets/retratos/manta-de-corriente-ede73.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "54b2b9dd41ecb6f3",
+      "old": "systems/horizonte-estelar/assets/retratos/pulpo-abisal-3659a.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fc9665c8b2ce2ea9",
+      "old": "systems/horizonte-estelar/assets/retratos/cangrejo-de-presion-68ee0.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/fc9665c8b2ce2ea9.webp",
+      "token": true
+    },
+    {
+      "id": "28213d5434883c34",
+      "old": "systems/horizonte-estelar/assets/retratos/dragon-de-mareas-15efc.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/28213d5434883c34.webp",
+      "token": true
+    },
+    {
+      "id": "19a483660567be2b",
+      "old": "systems/horizonte-estelar/assets/retratos/kraken-de-las-fosas-07906.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "5d4da4ff3368963f",
+      "old": "systems/horizonte-estelar/assets/retratos/salamandra-de-ceniza-28d9f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2d196eb1e4be9afc",
+      "old": "systems/horizonte-estelar/assets/retratos/polilla-de-lava-38119.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "0e884191626fe39f",
+      "old": "systems/horizonte-estelar/assets/retratos/cabra-de-basalto-78678.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/0e884191626fe39f.webp",
+      "token": true
+    },
+    {
+      "id": "9b16b813edb6541d",
+      "old": "systems/horizonte-estelar/assets/retratos/perro-de-azufre-3bdd1.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "23e03661bb0bc825",
+      "old": "systems/horizonte-estelar/assets/retratos/elemental-de-brasas-37e04.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/23e03661bb0bc825.webp",
+      "token": true
+    },
+    {
+      "id": "116f478697b8c27c",
+      "old": "systems/horizonte-estelar/assets/retratos/saurio-de-magma-79f71.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2635164a7b4921b4",
+      "old": "systems/horizonte-estelar/assets/retratos/golem-de-forja-1c825.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "df108958d9d8a8a2",
+      "old": "systems/horizonte-estelar/assets/retratos/fenix-igneo-8ceba.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "93c2e2230ec18fb4",
+      "old": "systems/horizonte-estelar/assets/retratos/dragon-de-caldera-c8397.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/93c2e2230ec18fb4.webp",
+      "token": true
+    },
+    {
+      "id": "7772610bde6eda06",
+      "old": "systems/horizonte-estelar/assets/retratos/titan-del-manto-a3934.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3fba72f76da0a7fc",
+      "old": "systems/horizonte-estelar/assets/retratos/murcielago-de-eco-9adb3.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "1f497f3f1cdf8f8a",
+      "old": "systems/horizonte-estelar/assets/retratos/topo-cristalino-616ce.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "1f3cdf63d4b16814",
+      "old": "systems/horizonte-estelar/assets/retratos/cabra-de-cumbre-0f153.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/1f3cdf63d4b16814.webp",
+      "token": true
+    },
+    {
+      "id": "468fdb3db24be092",
+      "old": "systems/horizonte-estelar/assets/retratos/grifo-de-altiplano-29211.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "c967627e06453451",
+      "old": "systems/horizonte-estelar/assets/retratos/basilisco-cavernario-09cf1.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/c967627e06453451.webp",
+      "token": true
+    },
+    {
+      "id": "76edd5be8b408cec",
+      "old": "systems/horizonte-estelar/assets/retratos/arana-geoda-a70ef.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/76edd5be8b408cec.webp",
+      "token": true
+    },
+    {
+      "id": "01df622374e66527",
+      "old": "systems/horizonte-estelar/assets/retratos/troll-de-granito-7b30e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "a794763c1391e2f5",
+      "old": "systems/horizonte-estelar/assets/retratos/planeador-de-tormentas-8d27c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "87b76608fceba4b6",
+      "old": "systems/horizonte-estelar/assets/retratos/serpiente-tectonica-04a91.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "deb396f7f43f6ef1",
+      "old": "systems/horizonte-estelar/assets/retratos/coloso-de-cordillera-dea2a.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/deb396f7f43f6ef1.webp",
+      "token": true
+    },
+    {
+      "id": "8b4f6de26380b172",
+      "old": "systems/horizonte-estelar/assets/retratos/polvo-errante-ff310.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "30dd7590c441e5a5",
+      "old": "systems/horizonte-estelar/assets/retratos/medusa-orbital-7dc4f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "624a4d4988b6add7",
+      "old": "systems/horizonte-estelar/assets/retratos/escarabajo-de-casco-a932f.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/624a4d4988b6add7.webp",
+      "token": true
+    },
+    {
+      "id": "bdae67624292bdce",
+      "old": "systems/horizonte-estelar/assets/retratos/manta-solar-53633.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ed347d21b6c5bd4d",
+      "old": "systems/horizonte-estelar/assets/retratos/espectro-de-radio-bb69f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "db902739005836db",
+      "old": "systems/horizonte-estelar/assets/retratos/cazador-de-cometas-11d09.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/db902739005836db.webp",
+      "token": true
+    },
+    {
+      "id": "4918c9ae13d78fe7",
+      "old": "systems/horizonte-estelar/assets/retratos/guardian-de-vacio-6941c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4e49a62b2a7a6ce3",
+      "old": "systems/horizonte-estelar/assets/retratos/serafin-gravitacional-6fd1e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "34aa5e89def92af3",
+      "old": "systems/horizonte-estelar/assets/retratos/leviatan-de-anillos-e1a75.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "6750b550632be619",
+      "old": "systems/horizonte-estelar/assets/retratos/devorador-de-estrellas-a98e8.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/6750b550632be619.webp",
+      "token": true
+    },
+    {
+      "id": "e18d3f0e4105a601",
+      "old": "systems/horizonte-estelar/assets/retratos/automata-de-jardin-644aa.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/e18d3f0e4105a601.webp",
+      "token": true
+    },
+    {
+      "id": "897404d479cb999f",
+      "old": "systems/horizonte-estelar/assets/retratos/golem-de-arcilla-f76a0.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e04de64d555dd8c0",
+      "old": "systems/horizonte-estelar/assets/retratos/sabueso-mecanico-a20bd.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "1dec0f0daa80fc48",
+      "old": "systems/horizonte-estelar/assets/retratos/centinela-de-ruinas-bfb31.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/1dec0f0daa80fc48.webp",
+      "token": true
+    },
+    {
+      "id": "d036f09dd5b2a569",
+      "old": "systems/horizonte-estelar/assets/retratos/esfera-de-reconocimiento-ef79c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "bfe23154fa2c8873",
+      "old": "systems/horizonte-estelar/assets/retratos/golem-de-cristal-51bd2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "752e4ad9642dbcb1",
+      "old": "systems/horizonte-estelar/assets/retratos/quimera-de-laboratorio-3b776.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "5e82453d6239e65f",
+      "old": "systems/horizonte-estelar/assets/retratos/espectro-de-memoria-9269c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "b85f2d1e47d8d22f",
+      "old": "systems/horizonte-estelar/assets/retratos/custodio-del-umbral-898ef.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/b85f2d1e47d8d22f.webp",
+      "token": true
+    },
+    {
+      "id": "90fec8c192ef43d4",
+      "old": "systems/horizonte-estelar/assets/retratos/arca-viviente-7c285.webp",
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/90fec8c192ef43d4.webp",
+      "token": true
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": "1d64a1c7c9c2395c",
+      "old": "systems/horizonte-estelar/assets/retratos/carreta-de-viaje-18900.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fd746d39931637ff",
+      "old": "systems/horizonte-estelar/assets/retratos/bote-de-vela-c3fb8.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "37b5f9e4b652ea15",
+      "old": "systems/horizonte-estelar/assets/retratos/motociclo-de-frontera-1e053.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "419c93dd72bcdb1a",
+      "old": "systems/horizonte-estelar/assets/retratos/transporte-terrestre-ashlarot-t-4-400c2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "50a0463141bd7f7a",
+      "old": "systems/horizonte-estelar/assets/retratos/aerodeslizador-nimbo-d3a89.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "61380e43d96d13a2",
+      "old": "systems/horizonte-estelar/assets/retratos/aeronave-alcion-bd84f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "86e810101372ea0f",
+      "old": "systems/horizonte-estelar/assets/retratos/caza-lince-orbital-abff7.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "db13526912d42d94",
+      "old": "systems/horizonte-estelar/assets/retratos/carguero-mercurio-cdbda.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3723f371d69b6053",
+      "old": "systems/horizonte-estelar/assets/retratos/lanzadera-medica-selene-8293c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "32f69ecd97d4d352",
+      "old": "systems/horizonte-estelar/assets/retratos/submarino-coral-abc27.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "04a4d2c253bfd3d7",
+      "old": "systems/horizonte-estelar/assets/retratos/crucero-de-frontera-bastion-88871.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "bb57e58fb219badd",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-bb57e58fb219badd.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "d85d13d5428056d2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d85d13d5428056d2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ce350b4da545b1ae",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ce350b4da545b1ae.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e6985f406f27cd6c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e6985f406f27cd6c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3e879340fc931554",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3e879340fc931554.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "bcaca89e11961ee9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-bcaca89e11961ee9.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "d6c68dc2060b7a61",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d6c68dc2060b7a61.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "9f87e33df2dd5781",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9f87e33df2dd5781.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "015416ecdec35eb8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-015416ecdec35eb8.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "96e1f1a36b50d219",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-96e1f1a36b50d219.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ba08f6f8eef758cf",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ba08f6f8eef758cf.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "714dd152cdc5b7aa",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-714dd152cdc5b7aa.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "059141b875b23b61",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-059141b875b23b61.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2f25741e4f7cf993",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2f25741e4f7cf993.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "7f89409b7eddf78d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7f89409b7eddf78d.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "24cc2b197e9ea3a5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-24cc2b197e9ea3a5.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "96f879fe36b11d52",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-96f879fe36b11d52.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "867d9514a9bacd48",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-867d9514a9bacd48.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    }
+  ],
+  "robots": [
+    {
+      "id": "3ca921e9f72e8573",
+      "old": "systems/horizonte-estelar/assets/retratos/orion-v4-3-0edb4.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "8b077d98e21738c5",
+      "old": "systems/horizonte-estelar/assets/retratos/lumen-s-9f09e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "869e0b97c3b87771",
+      "old": "systems/horizonte-estelar/assets/retratos/vigia-2-41875.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "951fb867bb0f329b",
+      "old": "systems/horizonte-estelar/assets/retratos/metrica-7-2a488.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "87b63a44ec16b5df",
+      "old": "systems/horizonte-estelar/assets/retratos/rob-01-tecnico-b1480.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "25f750a8a63fdce6",
+      "old": "systems/horizonte-estelar/assets/retratos/rob-02-logi-250e9.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "d04761dc8afd7956",
+      "old": "systems/horizonte-estelar/assets/retratos/med-3-09bbb.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e60bc66788432bf8",
+      "old": "systems/horizonte-estelar/assets/retratos/drn-4-278d8.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "424bcad1f4625d3c",
+      "old": "systems/horizonte-estelar/assets/retratos/sent-5-ba3ed.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "869dd02224659985",
+      "old": "systems/horizonte-estelar/assets/retratos/mula-6-d6002.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    }
+  ],
+  "ejemplos": [
+    {
+      "id": "a5dc1e5b8eb8262e",
+      "old": "systems/horizonte-estelar/assets/retratos/mara-herrera-3e3fa.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "cc715e83f3283fea",
+      "old": "systems/horizonte-estelar/assets/retratos/ivo-piloto-45896.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "f48464f28d1819ae",
+      "old": "systems/horizonte-estelar/assets/retratos/nara-alquimista-272f8.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    }
+  ],
+  "planetas": [
+    {
+      "id": "83c544e3bf7a946b",
+      "old": "systems/horizonte-estelar/assets/retratos/nethyra-iv-c30a0.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "825118e6d22e8d67",
+      "old": "systems/horizonte-estelar/assets/retratos/crysal-i-d956e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "3caed7d03c43530a",
+      "old": "systems/horizonte-estelar/assets/retratos/arenis-bbcc1.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "1d16837d87be470d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1d16837d87be470d.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "564e52968f7480e3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-564e52968f7480e3.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "da45ffe842c5027b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-da45ffe842c5027b.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "607d8e35b2bb6e74",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-607d8e35b2bb6e74.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "be8275d062c023b7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-be8275d062c023b7.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "ef5e9360095b773b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ef5e9360095b773b.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "0ccd7bf1013a535e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0ccd7bf1013a535e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "acb7fe6394648a12",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-acb7fe6394648a12.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "46dbfe113602a379",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-46dbfe113602a379.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "8868d93d376a0177",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-8868d93d376a0177.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "10457d74778de8e3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-10457d74778de8e3.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fcdedaf796efbed9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fcdedaf796efbed9.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "a4b96a5fad18609a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a4b96a5fad18609a.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4131912eb4ff0a5b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4131912eb4ff0a5b.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4e00890426c516b7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4e00890426c516b7.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "a3e0526b57aa5de7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a3e0526b57aa5de7.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "eb68094b65e0be43",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-eb68094b65e0be43.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fc0d845c372104ef",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fc0d845c372104ef.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "6ef75f21ccbdbc5e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6ef75f21ccbdbc5e.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "832cffa73ea332db",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-832cffa73ea332db.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "11bf1eaee53542c8",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-11bf1eaee53542c8.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "a9396fe6f04e6ba2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a9396fe6f04e6ba2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "4dd8f0dfb3a91a1f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4dd8f0dfb3a91a1f.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "b766de3feba18796",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b766de3feba18796.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "b6d60b6adc9ab35c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b6d60b6adc9ab35c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "01010bfb6a288050",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-01010bfb6a288050.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "41886fabe55a885d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-41886fabe55a885d.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "eb105ec39decba5c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-eb105ec39decba5c.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "2e6b671824b36f23",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2e6b671824b36f23.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e0a62d34d4874d31",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e0a62d34d4874d31.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "bb8bd7196d850cd1",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-bb8bd7196d850cd1.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "b7b5573ca251760a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b7b5573ca251760a.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "fe518d07d85f1285",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fe518d07d85f1285.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "59300a18521b0ada",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-59300a18521b0ada.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "c5a7501dba766a5d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c5a7501dba766a5d.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "e2a2939d6123a0f2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e2a2939d6123a0f2.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    },
+    {
+      "id": "acfed211bb31b2db",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-acfed211bb31b2db.webp",
+      "img": "icons/svg/mystery-man.svg",
+      "token": true
+    }
+  ],
+  "libros": [
+    {
+      "id": "9f75f79c6a7e370b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9f75f79c6a7e370b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b0f85497d046b3d7",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b0f85497d046b3d7.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "20b3c8d0435202bf",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-20b3c8d0435202bf.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "6b4e2fb379581b76",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-6b4e2fb379581b76.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ce508e34e700278f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ce508e34e700278f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "86c2604dc7d85287",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-86c2604dc7d85287.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a6ce10903bf90a1e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a6ce10903bf90a1e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c8e56fd4fa642178",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c8e56fd4fa642178.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e30587f5214400ee",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e30587f5214400ee.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "df3b9a4915d5c030",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-df3b9a4915d5c030.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f368937d36a1478d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f368937d36a1478d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "24a0d86647629641",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-24a0d86647629641.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "e2f8239003874dc3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-e2f8239003874dc3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "523c7221f6a86bd3",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-523c7221f6a86bd3.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "d5a6e445e68d0224",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-d5a6e445e68d0224.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "64ba84a124ce7cdb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-64ba84a124ce7cdb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0d95b44d8fab8d93",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0d95b44d8fab8d93.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a8189c92321a8a2d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a8189c92321a8a2d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b1f1b058e702a86b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b1f1b058e702a86b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "654c380b37cd416e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-654c380b37cd416e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1754d1b79e291e21",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1754d1b79e291e21.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2465cfb06a92f991",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2465cfb06a92f991.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f149d84fd47c27fb",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f149d84fd47c27fb.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "88b08576e125756b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-88b08576e125756b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1e23521e468ef10d",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1e23521e468ef10d.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "3c7ae6f0ab803140",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-3c7ae6f0ab803140.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "fd06390dbf663e97",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-fd06390dbf663e97.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "0fdd2612d4bda04e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-0fdd2612d4bda04e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "b5f666ef002b3794",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-b5f666ef002b3794.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "499a7a11b3dd09a0",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-499a7a11b3dd09a0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ],
+  "objetos": [
+    {
+      "id": "4a2fc438f52fcdad",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-4a2fc438f52fcdad.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "56c5f50f83d03ed0",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-56c5f50f83d03ed0.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "407da80d588a35ef",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-407da80d588a35ef.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "aafb2b76948dbf3a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-aafb2b76948dbf3a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "169fa81bd162ecef",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-169fa81bd162ecef.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "00abdfdc14d9c63a",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-00abdfdc14d9c63a.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5801339e6612832e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5801339e6612832e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "f94399e44f9a3e31",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-f94399e44f9a3e31.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "45477bd4dad49f36",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-45477bd4dad49f36.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "cb5b527a42750b11",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-cb5b527a42750b11.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "dca2f3e8bd72b047",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-dca2f3e8bd72b047.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7a4423682d6fe6fe",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7a4423682d6fe6fe.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c43f2b1bf512e1c5",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c43f2b1bf512e1c5.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "89b6738440b6355f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-89b6738440b6355f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "74b367b7a3328d76",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-74b367b7a3328d76.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "1ea3b98376adee10",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-1ea3b98376adee10.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "acec53523b70dc02",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-acec53523b70dc02.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "68f060fb7896578f",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-68f060fb7896578f.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a77ab2ae48be4855",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a77ab2ae48be4855.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "7a503a4e36bd8f9b",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-7a503a4e36bd8f9b.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ddbd1e012b85dc49",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ddbd1e012b85dc49.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "5445d43b7b01b73c",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-5445d43b7b01b73c.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "a360007ee1656df9",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-a360007ee1656df9.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "442a94f16c1e4b56",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-442a94f16c1e4b56.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "9bedeebe5e3ada25",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-9bedeebe5e3ada25.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "c5b2e1a95d4d614e",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-c5b2e1a95d4d614e.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "af7594013a67b793",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-af7594013a67b793.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "bd37219d3ebe26d4",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-bd37219d3ebe26d4.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "2493b4589f7ae0e2",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-2493b4589f7ae0e2.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    },
+    {
+      "id": "ee471d55e3c5ed07",
+      "old": "systems/horizonte-estelar/assets/retratos/catalogo-ee471d55e3c5ed07.webp",
+      "img": "icons/svg/item-bag.svg",
+      "token": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {professionData,professionChanges,professionReference,professionRemove,PROFESSION_SECTIONS} from '../scripts/professions.mjs';
+const defs=JSON.parse(fs.readFileSync('data/profesiones.json'));
+assert.equal(defs.length,26);assert.equal(defs.reduce((n,p)=>n+professionData(p).disciplines.length,0),260);
+for(const p of defs){const d=professionData(p);assert.equal(d.scope,'Virtual');assert.equal(d.disciplines.length,10);assert.ok(d.training.fundamentals);assert.ok(d.work.jobs);assert.ok(d.work.offense);assert.ok(d.initial);assert.ok(d.domain);assert.equal(p.system.physical,false);}
+const p=structuredClone(defs[0]),original=structuredClone(p.system.details),apply=x=>p.system.details.profession=x['system.details.profession'];
+apply(professionChanges(p,'profile',{category:'Marcial',society:'Órdenes',technology:'Variada',tags:'Guardia'}));
+assert.equal(professionData(p).profile.category,'Marcial');assert.equal(professionData(p).training.fundamentals,original.propiedades['Formación fundamental']);
+apply(professionChanges(p,'training',{...professionData(p).training,requirements:'Formación aprobada'}));
+apply(professionChanges(p,'work',{...professionData(p).work,income:'Xenny o bienes'}));
+assert.equal(professionData(p).training.requirements,'Formación aprobada');assert.equal(professionData(p).work.income,'Xenny o bienes');
+apply(professionChanges(p,'disciplines',{name:'Esgrima gravitacional',professions:'Guerrero y tecnomante'}));
+const id=professionData(p).disciplines.at(-1).id;assert.equal(professionData(p).disciplines.length,11);assert.throws(()=>professionChanges(p,'disciplines',{name:'esgrima'}));
+apply(professionChanges(p,'disciplines',{name:'Esgrima de gravedad'},id));assert.equal(professionData(p).disciplines.at(-1).id,id);
+const doc={type:'aptitude',name:'Dominio',uuid:'Compendium.horizonte-estelar.aptitudes.Item.test'};
+apply(professionReference(p,doc,{discipline:id,availability:'Opcional',requirements:'DES 3',source:'Maestro'}));
+assert.equal(professionData(p).references[0].disciplineName,'Esgrima de gravedad');assert.equal(professionData(p).disciplines.at(-1).referenceCount,1);
+assert.throws(()=>professionReference(p,doc,{discipline:id,availability:'Opcional'}));assert.throws(()=>professionReference(p,{...doc,type:'weapon'},{discipline:id,availability:'Opcional'}));assert.throws(()=>professionReference(p,doc,{discipline:'no-existe',availability:'Opcional'}));assert.throws(()=>professionRemove(p,'disciplines',id));
+apply(professionReference(p,doc,{discipline:'',availability:'Avanzada'},0));assert.equal(professionData(p).references[0].disciplineName,'General');
+apply(professionRemove(p,'disciplines',id));assert.equal(professionData(p).disciplines.length,10);apply(professionRemove(p,'references',0));assert.equal(professionData(p).references.length,0);
+const {profession,...rest}=p.system.details;assert.deepEqual(rest,original);assert.equal(p.system.physical,false);assert.deepEqual(p.effects,[]);assert.throws(()=>professionChanges({type:'generic'},'profile',{}));
+const s=fs.readFileSync('scripts/sheets.mjs','utf8');assert.match(s,/heProfessionConfig:configureProfession/);assert.match(s,/item-068.hbs/);assert.match(s,/showRecord:app.document.type!=='blueprint'&&app.document.type!=='profession'/);
+console.log('OK: 26 profesiones y 260 disciplinas, edición aislada, referencias sin otorgamiento, requisitos, trabajo, conservación de datos y validación de registros.');

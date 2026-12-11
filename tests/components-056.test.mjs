@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {componentData,componentPropertyChanges,componentCraftChanges,componentMaterial,componentPart,vehicleComponent} from '../scripts/components.mjs';
+import {weaponTotals} from '../scripts/weapons.mjs';
+import {armorData} from '../scripts/armors.mjs';
+import {vehicleStats,validateVehicleRecord} from '../scripts/vehicles.mjs';
+const originals=JSON.parse(fs.readFileSync('data/componentes.json')).filter(i=>i.type==='component');
+for(const i of originals){const c=componentData(i);assert.equal(c.current,i.system.durability.value);assert.equal(c.function,i.system.details.propiedades.Función);assert.equal(c.bonus,0);assert.equal(c.impact,0);if(['Universal / por diseño','Vehículo'].includes(c.target))assert.ok(validateVehicleRecord('parts',vehicleComponent(i)));else assert.throws(()=>vehicleComponent(i),/incompatible/);}
+assert.equal(componentData(originals.find(i=>i.name==='Rueda de carreta')).repair,'Sencilla');
+const item={type:'component',name:'Pieza de prueba',uuid:'Item.test',documentName:'Item',isOwner:true,system:{physical:true,details:{},durability:{value:0,max:0},weight:2,price:100},async update(changes){for(const [p,v] of Object.entries(changes)){const keys=p.split('.');let x=this;for(const k of keys.slice(0,-1))x=x[k]??={};x[keys.at(-1)]=v;}}};
+let response={target:'Universal / por diseño',role:'Mejora',function:'Refuerzo',compatibility:'Por diseño',slot:'Refuerzo',max:'20',current:'20',technology:'',dimensions:'',volume:'',effect:'Efecto',failure:'',dependencies:'',impact:'1',damage:'2',absorption:'10',block:'1',stat:'MAN',bonus:'2',threshold:'0',armor:'0',armorMax:'0',access:'Accesible'};
+assert.throws(()=>componentPropertyChanges(item,{...response,current:'21'}));
+class Sheet{};globalThis.foundry={applications:{api:{DocumentSheetV2:Sheet,HandlebarsApplicationMixin:B=>class extends B{},DialogV2:{prompt:async()=>response}}}};globalThis.game={user:{isGM:true},packs:new Map(),i18n:{localize:x=>x}};globalThis.ui={notifications:{warn:e=>{throw Error(e)}}};
+const {itemContext,configureComponent,componentDrop}=await import('../scripts/sheets.mjs');const app={document:item,_heEditMode:true,async render(){}};const ev={preventDefault(){}};
+assert.ok(itemContext(app).component);await configureComponent.call(app,ev,{dataset:{section:'propiedades'}});assert.equal(componentData(item).role,'Mejora');assert.equal(componentData(item).pct,100);
+assert.throws(()=>componentPart(item,'Arma',''));assert.throws(()=>componentPart(item,'Arma','Otra'));
+const wp=componentPart(item,'Arma','Refuerzo'),ap=componentPart(item,'Armadura','Refuerzo');
+assert.equal(weaponTotals({system:{details:{propiedades:{Daño:'1d6'},weaponParts:[wp]}}}).finalDamage,'1d6+2');assert.equal(weaponTotals({system:{details:{weaponParts:[wp]}}}).impact,1);assert.equal(armorData({system:{details:{armorParts:[ap]},durability:{value:20,max:20}}}).absorption,90);
+const v=validateVehicleRecord('parts',vehicleComponent(item));assert.equal(v.bonus,2);assert.equal(vehicleStats({details:{vehicleProfile:{MAN:3,parts:[v]}}}).MAN,5);assert.equal(vehicleStats({details:{vehicleProfile:{MAN:3,parts:[{...v,current:0}]}}}).MAN,1);
+response={complexity:'Profesional',repair:'Especializada',recipe:'Plano A',requirements:'',workshop:'Profesional',tools:'Torno',professional:'Artífice',time:'2 h',stages:'2',dc:'16',attribute:'des',minimum:'3',special:'Ninguno',specialMin:'0',repairRequirements:'Taller',repairTime:'1 h',repairCost:'20',labor:'30',facilityCost:'10',energyCost:'5',otherCost:'0'};
+await configureComponent.call(app,ev,{dataset:{section:'fabricacion'}});
+response={name:'Acero',unit:'kg',quantity:'0.5',price:'30',function:'Refuerzo',substitute:'Otro acero'};assert.throws(()=>componentMaterial({...response,quantity:0}));await configureComponent.call(app,ev,{dataset:{section:'material'}});assert.equal(componentData(item).totalCost,60);
+response={name:'Cobre',unit:'kg',quantity:'2',price:'12',function:'',substitute:''};await configureComponent.call(app,ev,{dataset:{section:'material'}});assert.equal(componentData(item).totalCost,84);response={};await configureComponent.call(app,ev,{dataset:{section:'delete',index:'0'}});assert.equal(componentData(item).totalCost,69);
+const weapon={...item,type:'weapon',system:{physical:true,details:{composicion:{Ranuras:['Refuerzo']},propiedades:{Daño:'1d6'}},durability:{value:20,max:20}}};globalThis.CONFIG={Item:{documentClass:{fromDropData:async()=>item}}};response={slot:'Refuerzo',approved:'on'};await componentDrop({document:weapon,_heEditMode:true,async render(){}},{preventDefault(){},stopImmediatePropagation(){},dataTransfer:{getData:()=>JSON.stringify({type:'Item'})}});assert.equal(weaponTotals(weapon).finalDamage,'1d6+2');
+item.system.details.componentProfile.target='Vehículo';assert.throws(()=>componentPart(item,'Arma','Refuerzo'));item.system.durability.value=0;assert.equal(componentData(item).status,'Inoperativo');
+console.log('OK: catálogo, propiedades, costes, materiales, requisitos, compatibilidad, importación, armas, armaduras y vehículos.');

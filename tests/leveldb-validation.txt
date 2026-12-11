@@ -1,0 +1,23 @@
+manual: 13 documentos, 176 registros binarios, CRC correcto
+registros: 45 documentos, 90 registros binarios, CRC correcto
+trabajos: 27 documentos, 107 registros binarios, CRC correcto
+razas: 40 documentos, 40 registros binarios, CRC correcto
+profesiones: 26 documentos, 26 registros binarios, CRC correcto
+trasfondos: 16 documentos, 16 registros binarios, CRC correcto
+aptitudes: 26 documentos, 26 registros binarios, CRC correcto
+tecnicas: 11 documentos, 11 registros binarios, CRC correcto
+materiales: 32 documentos, 32 registros binarios, CRC correcto
+armas: 16 documentos, 16 registros binarios, CRC correcto
+armaduras: 14 documentos, 14 registros binarios, CRC correcto
+consumibles: 16 documentos, 16 registros binarios, CRC correcto
+equipo: 17 documentos, 17 registros binarios, CRC correcto
+contenedores: 10 documentos, 10 registros binarios, CRC correcto
+componentes: 12 documentos, 12 registros binarios, CRC correcto
+recetas: 7 documentos, 7 registros binarios, CRC correcto
+bestiario: 100 documentos, 100 registros binarios, CRC correcto
+vehiculos: 12 documentos, 12 registros binarios, CRC correcto
+robots: 10 documentos, 10 registros binarios, CRC correcto
+ejemplos: 5 documentos, 5 registros binarios, CRC correcto
+planetas: 4 documentos, 4 registros binarios, CRC correcto
+secretos: 1 documentos, 41 registros binarios, CRC correcto
+22 bases; 788 registros LevelDB validados por lectura propia.

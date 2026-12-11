@@ -1,0 +1,1 @@
+0.1.66: 37/57 pruebas históricas pasan tanto en 0.1.65 como en 0.1.66; los mismos 20 fallos históricos. Nueva prueba techniques-072.test.mjs superada. Validación de JSON/HBS, 23 compendios / 479 documentos. Sin prueba en Foundry real; sin migración de documentos Receta importados a mundos.

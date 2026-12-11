@@ -1,0 +1,4 @@
+/* --- Compatibilidad de componentes --- */
+/* --- Tipos de objeto --- */
+export function hideLegacyModification(app,html){const root=html?.[0]??html??app?.element;if(!root?.querySelectorAll)return;for(const select of root.querySelectorAll('select[name="type"]')){if(!Array.from(select.options).some(o=>o.value==='component'))continue;const old=Array.from(select.options).find(o=>o.value==='modification');if(old){if(select.value==='modification')select.value='component';old.remove();}}}
+export function registerLegacyComponents(Hooks){for(const event of ['renderDialog','renderDialogV2','renderApplicationV2'])Hooks.on(event,hideLegacyModification);Hooks.on('preCreateItem',(item,data)=>{if((data?.type??item.type)!=='modification')return;ui.notifications.warn('Modificación es un tipo retirado. Crea un Componente de tipo Mejora o Módulo funcional.');return false;});}

@@ -1,0 +1,148 @@
+{
+  "bestiario": [
+    {
+      "id": "b5e80a3f4a2673de",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/medusa-prismal-47801.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/b5e80a3f4a2673de.webp",
+      "token": true
+    },
+    {
+      "id": "0bbb2fdb11a00ef2",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/mono-de-lianas-f7371.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/0bbb2fdb11a00ef2.webp",
+      "token": true
+    },
+    {
+      "id": "dc53801a62665501",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/mosquito-ambar-8b2bc.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/dc53801a62665501.webp",
+      "token": true
+    },
+    {
+      "id": "3fba72f76da0a7fc",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/murcielago-de-eco-9adb3.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/3fba72f76da0a7fc.webp",
+      "token": true
+    },
+    {
+      "id": "806205a266e27032",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/mimico-de-turbera-a8f6a.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/806205a266e27032.webp",
+      "token": true
+    },
+    {
+      "id": "3df87eca614aed9e",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/orquidea-cazadora-25f46.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/3df87eca614aed9e.webp",
+      "token": true
+    },
+    {
+      "id": "55998dd486e6a0db",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/oso-musgoso-17cfb.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/55998dd486e6a0db.webp",
+      "token": true
+    },
+    {
+      "id": "9b16b813edb6541d",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/perro-de-azufre-3bdd1.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/9b16b813edb6541d.webp",
+      "token": true
+    },
+    {
+      "id": "823edcb21d79a877",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/pez-linterna-d0d9b.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/823edcb21d79a877.webp",
+      "token": true
+    },
+    {
+      "id": "a794763c1391e2f5",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/planeador-de-tormentas-8d27c.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/a794763c1391e2f5.webp",
+      "token": true
+    },
+    {
+      "id": "2d196eb1e4be9afc",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/polilla-de-lava-38119.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/2d196eb1e4be9afc.webp",
+      "token": true
+    },
+    {
+      "id": "8b4f6de26380b172",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/polvo-errante-ff310.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/8b4f6de26380b172.webp",
+      "token": true
+    },
+    {
+      "id": "54b2b9dd41ecb6f3",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/pulpo-abisal-3659a.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/54b2b9dd41ecb6f3.webp",
+      "token": true
+    },
+    {
+      "id": "752e4ad9642dbcb1",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/quimera-de-laboratorio-3b776.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/752e4ad9642dbcb1.webp",
+      "token": true
+    },
+    {
+      "id": "925fa8733af6a6b6",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/rana-de-esporas-e73ab.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/925fa8733af6a6b6.webp",
+      "token": true
+    },
+    {
+      "id": "420bb55c83e1cd12",
+      "old": [
+        "icons/svg/mystery-man.svg",
+        "systems/horizonte-estelar/assets/retratos/reina-de-colmena-verde-b22a9.webp"
+      ],
+      "img": "systems/horizonte-estelar/assets/arte/bestiario/420bb55c83e1cd12.webp",
+      "token": true
+    }
+  ]
+}

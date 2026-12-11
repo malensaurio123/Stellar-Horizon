@@ -1,0 +1,4 @@
+0.1.57 — Libros y manuales
+Node 22.16.0: books-063.test.mjs OK. Simulación de Foundry: requisitos, contenido, referencias, comprensión, desarrollo, cancelación, progreso persistente por lector, copia de fuente, descubrimiento sin grado, chat, sin consumo. 
+Pruebas globales: 49 suites de archivos, 30 pasan, 19 fallan. Base 0.1.56: 48, 29 pasan, mismos 19 fallos por nombre. Plantillas: balance de bloques comprobado; no se ejecutó Foundry.
+Compendios: 69 archivos de 23 directorios de packs iguales por SHA-256 a 0.1.56.

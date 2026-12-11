@@ -1,0 +1,1 @@
+OK: manifiesto y selección de API de fichas con mocks de V12 y V13/V14. No es una prueba de Foundry real.

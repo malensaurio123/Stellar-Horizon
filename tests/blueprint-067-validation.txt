@@ -1,0 +1,3 @@
+OK: datos anteriores, materiales y coste de ejemplo 140 X, lotes, requisitos, etapas, calidad, edición aislada y plantilla intacta fuera de Plano.
+OK: 23 paquetes; 479 documentos; {'JournalEntry': 86, 'Item': 262, 'Actor': 131} ; 376 rutas de imagen distintas existentes; manifest y estructura de HBS comprobados.
+No se ha probado el render ni la ejecución del sistema dentro de Foundry VTT.
